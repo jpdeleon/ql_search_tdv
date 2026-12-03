@@ -1,0 +1,54 @@
+{
+  "samples": {
+    "confirmed": {
+      "file": "confirmed.csv",
+      "kind": "confirmed_planets",
+      "selection": "confirmed transiting planets, one row per planet",
+      "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "query": "SELECT pl_name, hostname, ra, dec, tic_id, pl_orbper, pl_orbpererr1, pl_tranmid, pl_tranmiderr1, pl_trandur, pl_trandurerr1, pl_imppar, pl_ratdor, pl_rade, pl_orbeccen, st_teff, st_mass, st_masserr1, st_rad, st_raderr1, sy_tmag, sy_kepmag, ttv_flag, cb_flag FROM pscomppars WHERE tran_flag = 1 ORDER BY hostname, pl_orbper",
+      "retrieved_utc": "2026-12-03T02:03:42+00:00",
+      "rows": 4830,
+      "sha256": "0f3b4a5aee8e83b8b9bdfe436f0c6ff638fd4854ab378b5ea01c842b127a4cb6"
+    },
+    "koi_candidates": {
+      "file": "koi_candidates.csv",
+      "kind": "candidate_extension",
+      "selection": "Kepler Objects of Interest with candidate disposition",
+      "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "query": "SELECT kepid, kepoi_name, koi_disposition, ra, dec, koi_period, koi_time0bk, koi_duration, koi_impact, koi_srad, koi_smass, koi_kepmag FROM cumulative WHERE koi_disposition = 'CANDIDATE' ORDER BY kepoi_name",
+      "retrieved_utc": "2026-12-03T02:03:43+00:00",
+      "rows": 1977,
+      "sha256": "913a3f8dc8ed3682a9cdb42ae59cf782a721e1259a0709ab9253117cc4309a33"
+    },
+    "k2_candidates": {
+      "file": "k2_candidates.csv",
+      "kind": "candidate_extension",
+      "selection": "K2 candidates (default parameter set)",
+      "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "query": "SELECT pl_name, hostname, epic_hostname, epic_candname, tic_id, ra, dec, pl_orbper, pl_tranmid, pl_trandur, disposition, k2_campaigns FROM k2pandc WHERE disposition = 'CANDIDATE' AND default_flag = 1 ORDER BY pl_name",
+      "retrieved_utc": "2026-12-03T02:03:45+00:00",
+      "rows": 975,
+      "sha256": "57a59fbb66f96fc1ec39267fe282f09b9fdb46b51d54ac8befc704791b9399c9"
+    },
+    "toi_candidates": {
+      "file": "toi_candidates.csv",
+      "kind": "candidate_extension",
+      "selection": "TESS Objects of Interest with TFOPWG disposition PC or APC",
+      "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+      "query": "SELECT toi, tid, tfopwg_disp, ra, dec, pl_orbper, pl_tranmid, pl_trandurh, st_rad, st_tmag FROM toi WHERE tfopwg_disp IN ('PC', 'APC') ORDER BY toi",
+      "retrieved_utc": "2026-12-03T02:03:47+00:00",
+      "rows": 5322,
+      "sha256": "aa1a8dbf40e1f547ad5acb6ab1ddf251d41be271e54ce3a8f6b8cd18362c5b63"
+    },
+    "gallery_hot_star": {
+      "file": "gallery_hot_star.csv",
+      "kind": "historical_tess_comparison",
+      "selection": "confirmed transiting, Rp > 8 Re, P <= 10 d, Teff > 6500 K, TESS mag < 13, TOI sector span >= ~1 yr where known; one row per TIC",
+      "source": "precession_nexsci/targets.csv",
+      "source_sha256": "67efb23ca8d6d1c45b47914ee4c80977c589f238bad534ed77dcd8ab8b72422f",
+      "retrieved_utc": "2026-12-03T02:03:47+00:00",
+      "rows": 60,
+      "sha256": "52abe616b73ff70a0daf6cc7c9a52a881dc8312da0eb898a83d0027ec1a73799"
+    }
+  }
+}

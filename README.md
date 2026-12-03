@@ -15,6 +15,18 @@ The TESS benchmark recovered opposite-signed trends in TOI-1355 b and TOI-1518 b
 7. **Challenge apparent trends.** Compare aperture/crowding changes, flux fraction, cadence, scattered light, pulsations, starspot crossings, blending and eclipsing-binary diagnostics. Refit with alternative detrending windows and an independent extraction where available. Check sensitivity to limb darkening, stellar-density prior and eccentric geometry. Leave out one observing season at a time where feasible. For two epochs, record that either epoch controls the entire slope. Retain nonlinear or disappearing transits for individual modeling and document upper limits in later, adequately observed sectors.
 8. **Establish novelty and publish the ranking.** Search ADS and the primary literature by host, aliases and planet letter with “transit duration”, “impact parameter”, “nodal precession” and “disappearing transit”. Record search date, references and review decision. Separate published detections, previously proposed signals, unresolved identities and newly identified leads. Release the ranked table with the segment measurements and an accounting of all queried, covered, fitted, flagged and vetted planets.
 
+## Running the survey
+
+Each workflow step is a module in `tdvsurvey/`, run from the repository root in the Quicklook environment. Heavy runs use `nice -n 18` and at most 30 cores. Small tables and their provenance are kept in `survey/`; photometry (`data/`) and per-planet runs (`runs/`) stay local. `./test.sh` lints and tests the package (it needs `uv`; set `QUICKLOOK_VENV` if the environment is elsewhere).
+
+```bash
+py="nice -n 18 ../quicklook/.venv/bin/python"
+$py -m tdvsurvey.sample            # step 1: freeze the sample
+$py -m tdvsurvey.sample --verify   # check the frozen checksums
+```
+
+**Step 1, frozen sample.** [`survey/sample/manifest.json`](survey/sample/manifest.json) records each table's selection, query, retrieval time, row count and SHA-256. `confirmed.csv` has one row per confirmed transiting planet. KOI, K2 and TOI candidates are separate files labeled `candidate_extension`, and `gallery_hot_star.csv` is the historical 60-target TESS selection. A frozen directory is only replaced with `--refresh`.
+
 ## Targets from Agol & Fabrycky (2025)
 
 The survey includes the named systems in the local review, including objects missing from the confirmed-planet query. The CSV contains 69 entries keyed by the planet, candidate signal or host used in the discussion. Each row gives the review role and a line in `../metis/projects/precession_tdv/agol2025/agol2025.tex` for checking the interpretation. [Survey target list (CSV)](catalog/agol2025_targets.csv) · [Agol & Fabrycky review](https://britastro.org/wp-content/uploads/2022/11/Fabrycky_Agol_TTVs_2025.pdf)
