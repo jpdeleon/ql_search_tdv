@@ -197,9 +197,7 @@ def main(argv: list[str] | None = None) -> None:  # pragma: no cover - full run
     setup_logging()
     pool.lower_priority()
     table = inspect_all(args.runs, duration_cut(), args.workers)
-    table["run_directory"] = [
-        str(Path(p).relative_to(runner.ROOT)) for p in table.run_directory
-    ]
+    table["run_directory"] = [runner.relative_to_root(p) for p in table.run_directory]
     write_csv(table.sort_values("pl_name"), args.out / "summary.csv")
     LOG.info(
         "%d inspected, %d with a significant duration slope",

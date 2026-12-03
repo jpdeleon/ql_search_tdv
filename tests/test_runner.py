@@ -228,3 +228,62 @@ def test_planets_of_one_star_never_download_at_the_same_time(tmp_path):
         thread.join()
 
     assert overlaps == [0, 0, 0]
+
+
+def test_rate_limited_download_waits_longer_and_retries():
+    calls, waits = [], []
+
+    def flaky():
+        calls.append(1)
+        if len(calls) < 3:
+            raise OSError("429 Client Error: Too Many Requests")
+        return "files"
+
+    assert runner.with_backoff(flaky, sleep=waits.append) == "files"
+    assert len(waits) == 2 and waits[1] > waits[0]
+
+
+def test_other_errors_and_a_persistent_rate_limit_are_raised():
+    waits = []
+
+    def broken():
+        raise ValueError("corrupt file")
+
+    def always_limited():
+        raise OSError("429 Client Error")
+
+    with pytest.raises(ValueError):
+        runner.with_backoff(broken, sleep=waits.append)
+    assert waits == []
+    with pytest.raises(OSError, match="429"):
+        runner.with_backoff(always_limited, sleep=waits.append)
+    assert len(waits) == runner.DOWNLOAD_ATTEMPTS - 1
+
+
+def test_no_more_than_the_allowed_downloads_run_at_once(tmp_path):
+    import threading
+    import time
+
+    active, peak = [], []
+
+    def worker():
+        with runner.download_slot(tmp_path, slots=2, poll=0.01):
+            active.append(1)
+            peak.append(len(active))
+            time.sleep(0.05)
+            active.pop()
+
+    threads = [threading.Thread(target=worker) for _ in range(6)]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+
+    assert max(peak) == 2
+
+
+def test_relative_and_absolute_run_paths_give_the_same_repository_path(monkeypatch):
+    monkeypatch.chdir(runner.ROOT)
+
+    assert runner.relative_to_root("runs/a/b") == "runs/a/b"
+    assert runner.relative_to_root(runner.ROOT / "runs/a/b") == "runs/a/b"
