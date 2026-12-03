@@ -1,0 +1,3 @@
+pl_name,survives,failed_variants,n_refits,n_seasons,two_epoch_note,independent_reduction,independent_sigma,undetected_segments,odd_even_sigma,secondary_depth,secondary_sigma
+HAT-P-70 b,False,window_14;sap_flux;limb_dark_high;without_32;without_98,10,2,two epochs: either epoch controls the entire slope,,,,2.1067682518418316,7.784654758147269e-06,0.18127192075206047
+WASP-167 b,False,without_10;without_101+102;independent_SPOC_20,12,4,,independent_SPOC_20,1.4538208308814042,,-3.9321807619988816,0.00017613475997924066,4.807718836651667
