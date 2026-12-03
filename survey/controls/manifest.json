@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "confirmed": "0f3b4a5aee8e83b8b9bdfe436f0c6ff638fd4854ab378b5ea01c842b127a4cb6",
+    "agol2025": "52413ca87d05eff7d63683e60b82f72cc758f5535af7eb32df6615951fe355da",
+    "published": "81870baa9fdda442ad809b61b7250a4d6d0e98a0b4718578a36556fe0cb0dcd8"
+  },
+  "catalogs": {
+    "koi": {
+      "query": "SELECT kepid, kepoi_name, kepler_name, koi_period, ra, dec, koi_time0bk, koi_duration FROM cumulative ORDER BY kepoi_name",
+      "retrieved_utc": "2026-12-03T02:10:34+00:00",
+      "rows": 9564,
+      "sha256": "971b24a6326df0750bf2a67edba2cdd4b22ff4e4cc76f17a8d34e5183abdf6a3"
+    },
+    "k2": {
+      "query": "SELECT pl_name, hostname, epic_hostname, ra, dec, pl_orbper FROM k2pandc WHERE default_flag = 1 ORDER BY pl_name",
+      "retrieved_utc": "2026-12-03T02:10:36+00:00",
+      "rows": 1806,
+      "sha256": "95b1d426be8e9f8fd64cc9141829a60fbdb69fe3481810f59175ac62fe15fd5f"
+    }
+  }
+}
