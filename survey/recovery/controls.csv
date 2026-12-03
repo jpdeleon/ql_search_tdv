@@ -1,0 +1,14 @@
+signal,in_tdv_denominator,expected_sign_t14,published_db_dt,outcome,detail,period_consistent,fit,db_dt,db_dt_err,dt14_dt_min_yr,duration_sigma,is_candidate,fit_flags
+K2-146 c,True,1.0,,failed,K2-146 c: incomplete ephemeris,,,,,,,,
+KOI-120.01,True,-1.0,,no_trend_measurement,unusable b uncertainties,True,published,,,,,False,
+KOI-13 b,True,1.0,,no_trend_measurement,unusable b uncertainties,True,timed,,,,,False,
+KOI-142 b,True,,,no_trend_measurement,unusable b uncertainties,False,timed,,,,,False,
+Kepler-108 b,True,,,missed,"no significant trend (0.0 sigma, dBIC=-2.8)",True,timed,-3.607351735898091e-05,0.0019034344780862497,0.6153687913480291,0.3167547801251893,False,contamination_varies;t0_offset
+Kepler-108 c,True,,,detected_sign_unpublished,b drifts at 5.6 sigma (dBIC=29.3),True,timed,0.018986119143205048,0.0033983216822660784,-31.37557382469884,8.177687759390404,True,contamination_varies
+Kepler-117 b,False,,,missed,"no significant trend (1.0 sigma, dBIC=-1.8)",True,timed,-0.009608469561831074,0.009538703760037012,4.234262218020207,1.119062533817168,False,t0_offset
+Kepler-117 c,False,,,no_trend_measurement,"no significant trend (0.6 sigma, dBIC=-2.4)",True,timed,-0.003872068496462668,0.0064528040239023405,,,False,b_at_boundary;t0_offset
+TOI-1355 b,True,-1.0,0.01633,recovered,b drifts at 17.2 sigma (dBIC=294.7),True,published,0.014835314010891743,0.0008618285172953445,-5.332903673714172,18.442820330655273,True,contamination_varies
+TOI-1518 b,True,1.0,-0.0116,recovered,b drifts at 17.1 sigma (dBIC=979.1),True,published,-0.013112552745151988,0.0007646699198353864,3.305913025561623,23.278736644664537,True,nonlinear
+TOI-216.02,True,1.0,,no_trend_measurement,unusable b covariance,False,timed,,,,,False,
+TOI-2535 b,True,-1.0,0.16,recovered,b drifts at 6.3 sigma (dBIC=47.6),True,timed,0.11966674059551259,0.019074855743554206,-25.999829324778666,9.486315718107193,True,contamination_varies;t0_offset
+WASP-33 b,True,,,no_trend_measurement,unusable b uncertainties,True,published,,,,,False,
