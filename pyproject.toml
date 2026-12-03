@@ -1,0 +1,16 @@
+[project]
+name = "tdvsurvey"
+version = "0.1.0"
+description = "Quicklook survey for transit duration variations"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.coverage.run]
+source = ["tdvsurvey"]

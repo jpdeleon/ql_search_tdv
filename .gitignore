@@ -1,0 +1,7 @@
+__pycache__/
+.coverage
+.pytest_cache/
+.ruff_cache/
+# downloaded photometry and per-planet run directories
+data/
+runs/
