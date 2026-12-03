@@ -27,6 +27,7 @@ $py -m tdvsurvey.controls          # step 2: controls and identifiers
 $py -m tdvsurvey.baseline          # step 3: MAST inventory
 $py -m tdvsurvey.recovery          # step 4: control fits and injections
 $py -m tdvsurvey.search --targets survey/sample/gallery_hot_star.csv   # step 5: pilot
+$py -m tdvsurvey.diagnose          # step 6: plots and duration summary
 ```
 
 **Step 1, frozen sample.** [`survey/sample/manifest.json`](survey/sample/manifest.json) records each table's selection, query, retrieval time, row count and SHA-256. `confirmed.csv` has one row per confirmed transiting planet. KOI, K2 and TOI candidates are separate files labeled `candidate_extension`, and `gallery_hot_star.csv` is the historical 60-target TESS selection. A frozen directory is only replaced with `--refresh`.
@@ -38,6 +39,8 @@ $py -m tdvsurvey.search --targets survey/sample/gallery_hot_star.csv   # step 5:
 **Step 4, recovery and injections.** `tdvsurvey.recovery` fits the observable controls, then injects impact-parameter drifts into the rolled residuals of TOI-1518 b, TOI-1355 b, WASP-33 b and KOI-13 b and freezes the duration cut from the no-drift cases. In [`survey/recovery/injections.csv`](survey/recovery/injections.csv) (400 trials), none of the 80 no-drift injections raised a false alarm, so the cut is the 3σ floor. Detection is weak for WASP-33 b and for shallow, low-b transits. [`controls.csv`](survey/recovery/controls.csv) scores the fits: of the 11 signals in the TDV denominator, 3 are recovered (TOI-1355 b, TOI-1518 b, TOI-2535 b), Kepler-108 c shows a trend with no published sign to compare, Kepler-108 b is missed, 5 give no usable trend measurement (KOI-120.01, KOI-13 b, KOI-142 b, TOI-216.02, WASP-33 b) and K2-146 c fails for lack of an ephemeris. A null result from this survey therefore does not rule out a duration change. Downloads are limited to 4 at a time and retried when MAST rate-limits. `--injections-only` and `--reuse-injections` rerun one half without the other. On an idle server `SURVEY_MAX_CORES=50` raises the 30-CPU cap for one run.
 
 **Step 5, planet search.** `tdvsurvey.search` fits queued planets, resumes finished runs, retries failures and writes [`survey/search/ledger.csv`](survey/search/ledger.csv) with one row per confirmed planet. **Only a pilot has been run**: the 60-target hot-star list, of which 54 were fitted, 4 are controls, 1 has no products and 1 has too short a baseline. Of the 54 fits, 45 give a usable impact-parameter slope and 2 (WASP-167 b, HAT-P-70 b) are flagged for vetting; neither is a detection yet. The remaining planets are marked `pending` (see [`accounting.json`](survey/search/accounting.json)); the full search has not been run.
+
+**Step 6, inspection.** `tdvsurvey.diagnose` writes `folds.png`, `trends.png` and `inspection.json` into each local run directory and a [`survey/inspect/summary.csv`](survey/inspect/summary.csv) row per planet. A duration slope is significant at the cut frozen by step 4. In the pilot, 54 fits were inspected and 2 are significant: WASP-167 b (+0.81 ± 0.16 min/yr, 5 sectors) and HAT-P-70 b (+0.96 ± 0.32 min/yr, 2 sectors, at the 3σ cut). Both carry quality flags and await step 7. T14 and b come from the same shape fit, so they are not independent evidence.
 
 ## Targets from Agol & Fabrycky (2025)
 
