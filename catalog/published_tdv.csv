@@ -1,0 +1,15 @@
+planet,observable,db_dt,db_dt_err_lo,db_dt_err_hi,sign_b,sign_t14,in_tdv_denominator,epochs,reference,note
+TOI-1355 b,db_dt,0.01633,0.00076,0.00081,1,-1,true,TESS S16-18 24 57 58 77 78 (2019-2024),watanabe2026 doi:10.1093/pasj/psag103,gallery control
+TOI-1518 b,db_dt,-0.0116,0.0036,0.0036,-1,1,true,TESS and Doppler tomography,watanabe2024 doi:10.1093/pasj/psae019,gallery control; m2026 arXiv:2611.27589 gives db/dt=-0.01047(+0.00063/-0.00062)
+WASP-33 b,db_dt,,,,,,true,Doppler tomography 2008-2019 and CHEOPS,smith2024 doi:10.1051/0004-6361/202452151; 2022MNRAS.512.4404W,gallery control; slope and sign not transcribed
+Kepler-13 b,inclination_rate,,,,-1,1,true,Kepler 2009-2013,2015ApJ...805...28M; 2014MNRAS.437.1045S,d|cos i|/dt=(-7.0+/-0.4)e-6 per day
+Kepler-88 b,periodic_tdv,,,,,,true,Kepler,2013ApJ...777....3N,KOI-142; periodic TDV in phase with TTV; no secular sign
+Kepler-117 b,geometry,,,,,,false,Kepler,Almenara2015 as cited in agol2025,published geometry; duration slope not transcribed
+Kepler-117 c,geometry,,,,,,false,Kepler,Almenara2015 as cited in agol2025,published geometry; duration slope not transcribed
+Kepler-108 b,geometry,,,,,,true,Kepler,2017AJ....153...45M,mutually inclined pair; slope and sign not transcribed
+Kepler-108 c,geometry,,,,,,true,Kepler,2017AJ....153...45M,mutually inclined pair; slope and sign not transcribed
+KOI-120.01,disappearing_transits,,,,1,-1,true,Kepler,2020AJ....160..195J,transits vanish during the Kepler mission
+TOI-216 b,impact_parameter_steps,,,,-1,1,true,TESS years 1 3 5,mckee2022,b about 0.98 to 0.92 to 0.88; strong TTVs
+Kepler-46 b,null,,,,0,0,false,Kepler,2012Sci...336.1133N and agol2025,published absence of the TDV of the inclined solution
+TOI-2535 b,db_dt,0.16,0.01,0.01,1,-1,true,TESS over seven years,yee2026 arXiv:2611.13343,transits disappear; TTVs of +/-6 h
+K2-146 c,grazing_to_full,,,,-1,1,true,K2 over three years,Hamann2019 as cited in yee2026,transits went from grazing to full

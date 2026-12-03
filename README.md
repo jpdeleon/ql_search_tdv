@@ -23,9 +23,12 @@ Each workflow step is a module in `tdvsurvey/`, run from the repository root in 
 py="nice -n 18 ../quicklook/.venv/bin/python"
 $py -m tdvsurvey.sample            # step 1: freeze the sample
 $py -m tdvsurvey.sample --verify   # check the frozen checksums
+$py -m tdvsurvey.controls          # step 2: controls and identifiers
 ```
 
 **Step 1, frozen sample.** [`survey/sample/manifest.json`](survey/sample/manifest.json) records each table's selection, query, retrieval time, row count and SHA-256. `confirmed.csv` has one row per confirmed transiting planet. KOI, K2 and TOI candidates are separate files labeled `candidate_extension`, and `gallery_hot_star.csv` is the historical 60-target TESS selection. A frozen directory is only replaced with `--refresh`.
+
+**Step 2, controls.** [`survey/controls/controls.csv`](survey/controls/controls.csv) merges the review list, the gallery controls and [`catalog/published_tdv.csv`](catalog/published_tdv.csv), one row per planet signal. `identifiers.csv` gives KIC, EPIC and TIC for every confirmed planet, matched by name or by position (4″) with the period agreeing to 0.1%. The published table holds only values traced to a cited source; a slope or sign that was not transcribed is blank. `in_tdv_denominator` marks the 11 signals that count toward recovery. KOI-1822.02, PTFO 8-8695 and TOI-5404 b remain `unmatched`.
 
 ## Targets from Agol & Fabrycky (2025)
 
