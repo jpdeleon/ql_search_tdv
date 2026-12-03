@@ -1,19 +1,27 @@
-# A TESS survey for transit duration variations
+# Quicklook survey for transit duration variations with Kepler, K2, and TESS
 
 The science product is a **ranked list of transiting planets with previously unreported transit duration variations (TDVs)**. A planet can already be confirmed and still have a new TDV. The observable is the change in first-to-fourth-contact duration, T₁₄, measured in minutes per year. Quicklook's planetary `--precession-search` tests whether a changing impact parameter (b) accompanies the duration trend. At fixed orbital speed, a transit farther from the stellar center crosses a shorter chord. A duration trend merits follow-up even when the physical cause is uncertain.
 
-The benchmark below recovered opposite-signed trends in TOI-1355 b and TOI-1518 b and missed the known precession of WASP-33 b. The historical gallery also supplies three leads for reinspection. Their novelty and duration significance still need verification.
+The TESS benchmark recovered opposite-signed trends in TOI-1355 b and TOI-1518 b and missed the known precession of WASP-33 b. The historical gallery also supplies three leads for reinspection. Their novelty and duration significance still need verification.
 
 ## Survey workflow
 
-1. **Freeze the planet sample.** Query the NASA Exoplanet Archive (NExScI) for confirmed transiting planets. Keep one row per planet, including distinct planets around the same TIC. Start with the gallery's hot-star giant-planet sample to compare reductions, then extend to the remaining transiting planets with adequate coverage. Record each sample's selection, retrieval date, query and file checksum. Keep TOIs with candidate dispositions as a separately labeled extension.
-2. **Build the literature control list before ranking.** Crossmatch planet names, aliases, TIC and period. Record the published observable, epochs, sign, slope and uncertainty. Include both increasing and decreasing durations, difficult systems, and known TDVs outside the hot-star selection. Keep these objects in the recovery statistics and exclude them from the discovery list.
-3. **Measure the available baseline.** Inventory actual MAST products, including sector, cadence, pipeline and camera. Count sectors covering ingress and egress at the planet ephemeris. Run like-for-like cadences together. Two usable sectors at least a year apart qualify for screening. Prioritize three or more well-separated observing epochs for independent checks. Record missing photometry, gaps, loss of transits and rejected sectors separately.
+1. **Freeze the planet sample.** Query the NASA Exoplanet Archive (NExScI) for confirmed transiting planets. Keep one row per planet, including distinct planets around the same host. Query coverage for every target in all three missions, including planets with no TIC or TESS observations. Use the gallery hot-star sample to compare historical TESS reductions. Record each sample's selection, retrieval date, query and file checksum. Keep Kepler Objects of Interest, K2 candidates and TESS Objects of Interest with candidate dispositions as separately labeled extensions.
+2. **Build the literature control list before ranking.** Merge the Agol & Fabrycky target list below with the NExScI sample and gallery controls. Resolve KIC, EPIC and TIC identifiers using catalog aliases and sky coordinates, then confirm the planet by period. Record the published observable, epochs, sign, slope and uncertainty. Include both increasing and decreasing durations, difficult systems, and known TDVs outside the hot-star selection. Keep these objects in the recovery statistics and exclude them from the discovery list.
+3. **Measure the available baseline.** Inventory actual MAST products by Kepler quarter, K2 campaign and TESS sector. Record cadence, pipeline, aperture and detector. Count observing segments covering ingress and egress at the planet ephemeris. Run like-for-like cadences together. Two usable epochs at least a year apart qualify for screening. Prioritize three or more well-separated observing epochs for independent checks. Record missing photometry, gaps, loss of transits and rejected segments separately.
 4. **Recover the known systems.** Run the control cases below with the same settings intended for the survey. Verify the period first, then the sign and size of both slopes. Record misses even when another instrument detects precession. Test a constant-duration injection and both signs of injected duration drift in real residuals, preserving timestamps, gaps and dilution. Repeat over depth, impact parameter, baseline and cadence to measure completeness and false alarms before choosing release thresholds.
-5. **Run the planet search.** Use one directory per planet, ephemeris and reduction. Start with a TLS period search near the catalog period. Compare it with a run at the published ephemeris and inspect period aliases and other planets in the aperture. For timing-active systems, also fit with `--ttv-search --precession-search` so changing transit times cannot smear the sector folds into an apparent TDV. Save the command, Quicklook revision, stellar prior, input files, log, HDF5 and diagnostic plots.
-6. **Inspect the duration measurement.** Plot sector folds at common time and flux scales and examine first and fourth contact. Plot T₁₄, b, radius ratio, depth and timing offsets against epoch with uncertainties. Quicklook fits shared scaled semimajor axis and per-sector geometry. Its candidate flag tests the significance of the **impact-parameter** slope. Report the duration slope and uncertainty separately. Both observables come from the same shape fit and are statistically dependent. [Quicklook method and output fields](https://github.com/jpdeleon/quicklook/blob/4ba01b9/docs/precession-search.md)
+5. **Run the planet search.** Use one directory per planet, ephemeris and reduction. For Kepler and K2, fit the archive photometry at the catalog ephemeris as described below. For TESS, start with a TLS period search near the catalog period. Compare it with a run at the published ephemeris and inspect period aliases and other planets in the aperture. For timing-active systems, also fit with `--ttv-search --precession-search` so changing transit times cannot smear the sector folds into an apparent TDV. Save the command, Quicklook revision, stellar prior, input files, log, HDF5 and diagnostic plots.
+6. **Inspect the duration measurement.** Plot quarter, campaign or sector folds at common time and flux scales and examine first and fourth contact. Plot T₁₄, b, radius ratio, depth and timing offsets against epoch with uncertainties. Quicklook fits shared scaled semimajor axis and per-segment geometry. Its candidate flag tests the significance of the **impact-parameter** slope. Report the duration slope and uncertainty separately. Both observables come from the same shape fit and are statistically dependent. [Quicklook method and output fields](https://github.com/jpdeleon/quicklook/blob/4ba01b9/docs/precession-search.md)
 7. **Challenge apparent trends.** Compare aperture/crowding changes, flux fraction, cadence, scattered light, pulsations, starspot crossings, blending and eclipsing-binary diagnostics. Refit with alternative detrending windows and an independent extraction where available. Check sensitivity to limb darkening, stellar-density prior and eccentric geometry. Leave out one observing season at a time where feasible. For two epochs, record that either epoch controls the entire slope. Retain nonlinear or disappearing transits for individual modeling and document upper limits in later, adequately observed sectors.
-8. **Establish novelty and publish the ranking.** Search ADS and the primary literature by host, aliases and planet letter with “transit duration”, “impact parameter”, “nodal precession” and “disappearing transit”. Record search date, references and review decision. Separate published detections, previously proposed signals, unresolved identities and newly identified leads. Release the ranked table with the sector measurements and an accounting of all queried, covered, fitted, flagged and vetted planets.
+8. **Establish novelty and publish the ranking.** Search ADS and the primary literature by host, aliases and planet letter with “transit duration”, “impact parameter”, “nodal precession” and “disappearing transit”. Record search date, references and review decision. Separate published detections, previously proposed signals, unresolved identities and newly identified leads. Release the ranked table with the segment measurements and an accounting of all queried, covered, fitted, flagged and vetted planets.
+
+## Targets from Agol & Fabrycky (2025)
+
+The survey includes the named systems in the local review, including objects missing from the confirmed-planet query. The CSV contains 69 entries keyed by the planet, candidate signal or host used in the discussion. Each row gives the review role and a line in `../metis/projects/precession_tdv/agol2025/agol2025.tex` for checking the interpretation. [Survey target list (CSV)](catalog/agol2025_targets.csv) · [Agol & Fabrycky review](https://britastro.org/wp-content/uploads/2022/11/Fabrycky_Agol_TTVs_2025.pdf)
+
+Start recovery tests with **Kepler-13 b, KOI-142 (Kepler-88 b), Kepler-117, Kepler-108, KOI-120.01 and TOI-216 b**. They probe different signatures, including resonant changes in duration and transits disappearing from view. Kepler-46 b supplies a published null test. PTFO 8-8695 has a disputed interpretation. Kepler-16, Kepler-35, Kepler-413, Kepler-47 and Kepler-64 require a binary ephemeris and a moving-star transit model.
+
+For a host-only row, expand the confirmed transiting planets and verify each ephemeris before requesting photometry. Retain unmatched KOI or candidate designations for individual archive lookup. Deduplicate the merged list by host **and planet signal**, preserving the literature role. A timing example warrants a duration search after recentering the transits. Only a published duration or geometry signal on that planet counts toward the TDV recovery denominator. The CSV identifies the two non-transit reference systems and two TeX-comment entries separately. Archive coverage and recovery status are measured in the survey workflow.
 
 ## NExScI target selection
 
@@ -22,7 +30,7 @@ The documented `ps` and `pscomppars` schemas and the local snapshots checked on 
 Refresh the sample with the following ADQL in the archive TAP service. Use `pscomppars` for a planet-level inventory. Use `ps` and its publication references to choose a consistent ephemeris and verify the time standard before fitting. Multiple published duration values may share data or assumptions. [NExScI TAP instructions](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html)
 
 ```sql
-SELECT pl_name, hostname, tic_id, pl_orbper, pl_tranmid, pl_trandur,
+SELECT pl_name, hostname, ra, dec, tic_id, pl_orbper, pl_tranmid, pl_trandur,
        pl_imppar, pl_rade, st_teff, st_mass, st_rad, sy_tmag, ttv_flag
 FROM pscomppars
 WHERE tran_flag = 1
@@ -39,7 +47,7 @@ WHERE table_name IN ('ps', 'pscomppars')
        OR column_name LIKE '%tdv%')
 ```
 
-## Running Quicklook
+## Running Quicklook on TESS
 
 Use the environment containing Quicklook and its `precession` extra (`batman`). On the survey machine the executable is `../quicklook/.venv/bin/quicklook`. These examples use the pinned benchmark sectors for TOI-1518 b. Use `--sector all` when inventorying new coverage. The second example uses the epoch and period in the gallery log, converts the 2.395-hour duration and its error to days, and allows individual transit timing offsets. A fresh CLI run requires access to the catalog and photometry services. [Quicklook precession guide](https://github.com/jpdeleon/quicklook/blob/4ba01b9/docs/precession-search.md)
 
@@ -55,6 +63,42 @@ mkdir -p runs/TOI-1518b/tls runs/TOI-1518b/timed
 ```
 
 Inspect `*_precession.png`, the per-sector folds when produced, and `*_tls.h5`. The HDF5 `_scalar_data` JSON attribute contains `precession_db_dt`, `precession_dt14_dt`, their `_err` fields, `precession_delta_bic`, flags and verdict. Multiply the duration slope and its error by 1,440 to convert days/year to minutes/year. The `precession_sectors`, `precession_t_mid`, `precession_b`, `precession_t14` and associated uncertainty arrays identify which sectors support the signal. At revision `4ba01b9` the planet screen requires at least two sector fits, baseline ≥1 year, |db/dt|/σ ≥3, ΔBIC = BIC(static) − BIC(linear) ≥2, and no blocking flag. Boundary solutions, a sign mismatch, and a grazing fit whose changing radius ratio can absorb the geometry are reasons to inspect the fit.
+
+## Running Quicklook on Kepler and K2
+
+For each planet, search MAST by KIC for Kepler and EPIC for K2. Use coordinates to resolve alternate names and verify the FITS target and aperture in crowded fields. Retrieve Kepler PDCSAP by quarter and K2 pipeline PDCSAP or EVEREST v2 by campaign. Select one extraction per cadence and use a second extraction as a robustness check. Keep a single K2 campaign as a measured epoch for a later TESS comparison. Treat subdivisions of the same campaign as one visit for baseline and ranking. [Kepler archive](https://archive.stsci.edu/missions-and-data/kepler) · [K2 archive](https://archive.stsci.edu/missions-and-data/k2) · [EVEREST products](https://archive.stsci.edu/hlsp/everest)
+
+At revision `4ba01b9`, the CLI reserves local `--lc-file` input for its circumbinary search. For planet TDVs the archive runner calls the same `quicklook.precession.search_precession` engine used by `--precession-search`. Supply local FITS files for one host, mission and cadence, and one planet's period, full BJD TDB epoch and duration in days. It reads the FITS time reference (Kepler/K2 BKJD normally uses BJD − 2454833, TESS BTJD uses BJD − 2457000), applies the default mission quality mask, and flattens each file with the predicted transits masked. Monthly short-cadence files from a Kepler quarter share one geometry fit. Quicklook integrates long-cadence models over the cadence interval. The output gives each fitted epoch's duration, uncertainty and impact parameter. [Archive runner](benchmarks/archive_fit.py) · [Quicklook planet fitter](https://github.com/jpdeleon/quicklook/blob/4ba01b9/quicklook/precession.py)
+
+Reproduce the Kepler pilot from the repository root. The five public long-cadence files span Q2, Q5, Q9, Q13 and Q17. The example uses the NExScI KOI-13 b ephemeris and an approximate Gaussian prior on scaled semimajor axis. Inspect short-cadence fits, dilution from the close companion, and gravity darkening before interpreting this system's geometry. [Kepler-13 b short-cadence TDV measurements](https://arxiv.org/abs/1309.2899)
+
+```bash
+mkdir -p data/kepler/9941662
+base=https://archive.stsci.edu/missions/kepler/lightcurves/0099/009941662
+for stamp in 2009259160929 2010174085026 2011177032512 2012179063303 2013131215648; do
+  file="kplr009941662-${stamp}_llc.fits"
+  curl -fL "$base/$file" -o "data/kepler/9941662/$file" || exit 1
+done
+../quicklook/.venv/bin/python benchmarks/archive_fit.py --mission Kepler \
+  --archive-id 9941662 --period 1.763588 --epoch 2454953.56596 \
+  --duration 0.13203 --a-rs-prior 4.23 0.42 data/kepler/9941662/*.fits
+```
+
+Reproduce the K2 pilot with the two EVEREST v2 long-cadence files for EPIC 212768333, campaigns 6 and 17. The example uses the local Lightkurve MAST cache and the ephemeris of the 17-day planet K2-198 b. No stellar-density prior was supplied. Check the raw aperture flux, roll/thruster flags and the other planets' transits when vetting K2 fits. [K2 campaign 17 analysis](https://doi.org/10.3847/1538-4365/aae155)
+
+```bash
+mast="$HOME/.lightkurve/cache/mastDownload/HLSP"
+../quicklook/.venv/bin/python benchmarks/archive_fit.py --mission K2 \
+  --archive-id 212768333 --period 17.0428683 --epoch 2457204.5687 \
+  --duration 0.1233 "$mast"/hlsp_everest_k2_llc_212768333-c*/*.fits
+```
+
+| Archival test | Usable coverage | Measured result | Interpretation |
+|---|---|---|---|
+| Kepler-13 b (KOI-13 b), known TDV | Five quarters over 3.72 yr | Fitted T₁₄ increased from 187.34 to 188.82 min. The fitted b reached zero in the final quarter. | Direction agrees with the published lengthening. Quicklook returned unusable b uncertainties and could not score the trend. Count as a missed automated recovery. |
+| K2-198 b, repeat-campaign test | C6 and C17 over 2.61 yr | T₁₄ = 185.4 ± 40.5 and 179.8 ± 32.1 min. Slope −2.13 ± 19.79 min/yr. | Inconclusive. Grazing degeneracy flagged. Retain both measurements and their uncertainties. |
+
+**Combining missions.** Keep full BJD TDB and the catalog cycle count throughout. Check ephemeris drift and TTVs across gaps before folding. Fit each mission first. Quicklook needs two segments for its trend test. For a single campaign or quarter, measure its duration in the joint fit and retain that epoch for comparison. Compare compatible measurements with a joint transit fit allowing passband-specific limb darkening, segment-specific dilution and instrument-specific exposure integration and noise. Test a constant geometry with those same instrumental terms against a duration trend. A step coinciding with a change of instrument remains provisional until supported within a mission or by independent epochs. Carry mission coverage into the ranking so a Kepler-only or repeat-K2 detection can qualify on the same evidence as a TESS detection.
 
 ## Recovery test on real TESS photometry
 
@@ -90,6 +134,6 @@ After setting aside the two recovered literature controls, the historical summar
 
 ## Ranked survey product
 
-Produce one row per planet with links to sector-level fits and folds. Include planet/TIC/aliases, period and ephemeris reference, usable sectors and epochs, baseline, extraction and cadence, db/dt and uncertainty, dT14/dt and uncertainty in min/yr, ΔBIC, flags, robustness checks, novelty reference/date and disposition. Keep failed fits and known recoveries in the search ledger so selection and completeness can be reconstructed.
+Produce one row per planet with links to segment-level fits and folds. Include planet name, KIC/EPIC/TIC where assigned, period and ephemeris reference, missions, quarters/campaigns/sectors, epochs in BJD TDB, total and per-mission baselines, extraction and cadence, db/dt and uncertainty, dT14/dt and uncertainty in min/yr, ΔBIC, flags, robustness checks, novelty reference/date and disposition. Keep failed fits and known recoveries in the search ledger so selection and completeness can be reconstructed.
 
 For the first release, promote a lead to the new-candidate table after the literature review, an identifiable change in contact duration, and a repeat fit that survives timing and dilution checks. Rank candidates with consistent independent reductions and at least three epochs first. Within each evidence tier sort by decreasing |dT14/dt|/σ, then decreasing ΔBIC, then planet name for reproducible ties. Report two-epoch or reduction-sensitive leads separately. Freeze any numerical duration-significance cut using the control and injection results before applying it to discovery targets. Publish the measured TDV, its uncertainty and the observing epochs alongside the rank so that follow-up observers can assess the expected change in the next season.

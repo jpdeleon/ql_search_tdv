@@ -1,0 +1,70 @@
+target,aliases,review_role,tex_line,survey_note
+Kepler-13 b,KOI 13.01; KOI-13 b,published_tdv,341,Recover the duration trend from stellar oblateness.
+KOI-142,Kepler-88 b,published_tdv,343,Fit the transiting inner planet with transit-specific times. Resonant eccentricity variations can produce a nonmonotonic TDV.
+Kepler-117,,published_geometry,345,Test the transiting planets individually against the cited dynamical solution.
+Kepler-108,,published_geometry,345,Use the two planets and the published mutually inclined solution to check geometry.
+KOI-120.01,KIC 11869052,disappearing_transits,345,Measure durations while visible and retain later nondetections as limits. The planetary interpretation is model dependent.
+TOI-216 b,TOI-216b,published_tdv,345,Recover the transition from grazing to fully transiting after correcting the strong TTVs.
+TOI-216 c,,timing_screen,480,Fit c at its own ephemeris. The reported grazing transition applies to b.
+Kepler-46 b,Kepler-46; KOI-872,published_null,347,Test against the reported absence of the TDV predicted by an inclined perturber solution. Planet c is the perturbing companion.
+PTFO 8-8695,,disputed_shape,341,Check variability and competing interpretations before treating the dips as planetary transits.
+Kepler-35,,circumbinary,349,Model changes in transit visibility relative to the stellar binary orbit.
+Kepler-413,,circumbinary,349,Check disappearance and reappearance of transits.
+Kepler-47,,circumbinary,349,Inspect Kepler-47 d's changing depth and the moving-target effect on planetary durations.
+Kepler-64,PH-1; KIC 4862625b,circumbinary,351,Compare durations to binary phase.
+Kepler-16,,circumbinary,286,Use the binary ephemeris to account for the moving primary.
+Kepler-9,,timing_screen,185,
+Kepler-18,,timing_screen,274,
+Kepler-19,,timing_screen,277,Measure b. Track Kepler-19 c as a perturbing companion.
+Kepler-30,,timing_screen,281,
+Kepler-223,,timing_screen,281,
+Kepler-419,,timing_screen,288,Fit the transiting inner planet.
+KOI-1822.02,,companion_candidate,286,Review cites a proposed inner hot Jupiter. Assess durations on the outer transiting signal after identity verification.
+Kepler-36 b,,timing_screen,410,Recover transit times before folding the shallow transits.
+Kepler-11 e,,timing_screen,440,
+Kepler-51 b,,timing_screen,533,
+Kepler-51 d,,timing_screen,533,The manuscript names planets b and d in the same sentence.
+Kepler-89 d,KOI 94.01,timing_screen,505,
+Kepler-1625 b,,timing_screen,533,
+Kepler-90,,source_comment,445,Mentioned in a TeX comment on Kepler reanalyses.
+KOI-984,,source_comment,445,Mentioned in the same TeX comment.
+WASP-47,,timing_screen,447,
+K2-138,,timing_screen,449,
+K2-146,,timing_screen,449,
+K2-24,,timing_screen,449,
+TRAPPIST-1,,timing_screen,426,Fit each transiting planet separately.
+WASP-148 b,,timing_screen,186,
+TOI-4562 b,,timing_screen,288,Track TOI-4562 c as the proposed perturber.
+TOI-2015 b,,timing_screen,481,
+TOI-199,,timing_screen,482,Measure the transiting planet b. The review names TOI-199 c for its dynamical detection.
+TOI-2525,,timing_screen,482,
+TOI-2202,,timing_screen,482,
+TOI-1803,,timing_screen,482,
+TOI-5404 b,,timing_screen,482,
+TOI-1136,,timing_screen,484,
+TOI-178,,timing_screen,484,
+HD 110067,,timing_screen,484,
+TOI-270,,timing_screen,486,
+TOI-1246,,timing_screen,486,
+TOI-1130 b,,timing_screen,493,
+TOI-1130 c,,timing_screen,493,
+TOI-2076,,timing_screen,486,
+TOI-2818 b,,timing_screen,486,
+TOI-1749,,timing_screen,486,
+TOI-125,,timing_screen,486,
+TOI-561,,timing_screen,486,
+TIC 279401253,,timing_screen,486,
+TOI-2096,,timing_screen,486,
+HD 152843,,timing_screen,486,
+TOI-700,,timing_screen,486,
+LP 791-18,,timing_screen,486,
+TOI-1266,,timing_screen,486,Review describes an upper limit from the lack of TTVs.
+AU Mic,AU Microscopi,timing_screen,488,Vet stellar activity and spot crossings.
+HIP 41378 f,,timing_screen,488,
+TOI-1227 b,,timing_screen,488,
+TOI-1408 b,,timing_screen,493,Grazing hot Jupiter.
+TOI-1408 c,,timing_screen,493,Small companion with large fractional TTVs.
+WASP-39 b,,timing_systematic,535,Wavelength-dependent timing illustrates a transit-shape systematic.
+WASP-12,,period_decay,558,Account for period decay when aligning epochs.
+GJ 876,GJ876,reference_only,158,RV example. No transiting signal identified here.
+PSR B1257+12,PSR 1257 +12,reference_only,158,Pulsar timing example.
