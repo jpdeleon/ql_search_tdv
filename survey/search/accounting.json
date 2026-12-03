@@ -1,0 +1,11 @@
+{
+  "queried": 4831,
+  "pending": 4190,
+  "short_baseline": 348,
+  "control": 136,
+  "no_ephemeris": 86,
+  "fitted": 54,
+  "no_products": 14,
+  "no_transit_coverage": 3,
+  "flagged": 2
+}

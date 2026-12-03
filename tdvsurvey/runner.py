@@ -3,6 +3,7 @@
 import fcntl
 import logging
 import subprocess
+import time
 import traceback
 import warnings
 from collections.abc import Callable
@@ -26,6 +27,9 @@ RUNS = ROOT / "runs"
 ID_COLUMN = {"TESS": "tic", "Kepler": "kic", "K2": "epic"}
 TTV_FLAG_OFFSET_D = 0.1
 # Timing amplitudes reported in the literature that exceed the default window.
+DOWNLOAD_SLOTS = 4
+DOWNLOAD_ATTEMPTS = 6
+BACKOFF_S = 20.0
 LARGE_TTV_OFFSET_D = {"KOI-142 b": 0.7, "TOI-2535 b": 0.35, "TOI-216.02": 0.2}
 PRIOR_FLOOR = 0.1
 PERIOD_SEARCH_FRACTION = 0.003
@@ -146,10 +150,45 @@ def star_lock(mission: str, target_id: int, directory: Path = ROOT / "data/locks
         yield
 
 
+@contextmanager
+def download_slot(
+    directory: Path = ROOT / "data/locks",
+    slots: int = DOWNLOAD_SLOTS,
+    poll: float = 1.0,
+):
+    """Hold one of ``slots`` locks: MAST rejects many simultaneous requests."""
+    directory.mkdir(parents=True, exist_ok=True)
+    while True:
+        for index in range(slots):
+            handle = (directory / f"download_{index}.lock").open("w")
+            try:
+                fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                handle.close()
+                continue
+            with handle:
+                yield
+            return
+        time.sleep(poll)
+
+
+def with_backoff(function: Callable, sleep: Callable = time.sleep):
+    """Call ``function``; wait and retry only while the archive says 429."""
+    for attempt in range(DOWNLOAD_ATTEMPTS):
+        try:
+            return function()
+        except Exception as error:
+            if "429" not in str(error) or attempt == DOWNLOAD_ATTEMPTS - 1:
+                raise
+            wait = BACKOFF_S * 2**attempt
+            LOG.warning("rate limited; retrying in %.0f s", wait)
+            sleep(wait)
+
+
 def fetch_files(spec: Spec) -> list[Path]:  # pragma: no cover - network
     """Download one extraction per segment from MAST (cached by lightkurve)."""
-    with star_lock(spec.mission, spec.target_id):
-        return _download(spec)
+    with star_lock(spec.mission, spec.target_id), download_slot():
+        return with_backoff(lambda: _download(spec))
 
 
 def _download(spec: Spec) -> list[Path]:  # pragma: no cover - network
@@ -274,6 +313,11 @@ def _fit_all(spec: Spec, light, settings: engine.Settings) -> dict:
         fits["timed"] = engine.analyze(light, spec.ephemeris, timed, spec.a_rs_prior)
         primary = "timed"
     return {"fits": fits, "primary": primary, "period_check": check}
+
+
+def relative_to_root(path: str | Path) -> str:
+    """Repository-relative form of a path given as relative or absolute."""
+    return str(Path(path).resolve().relative_to(ROOT.resolve()))
 
 
 def run_directory(spec: Spec, root: Path, settings: engine.Settings) -> Path:

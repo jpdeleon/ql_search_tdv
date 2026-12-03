@@ -151,7 +151,7 @@ def main(argv: list[str] | None = None) -> None:  # pragma: no cover - full run
         )
     table = ledger(tables, args.runs)
     table["run_directory"] = table.get("run_directory", pd.Series(dtype=str)).map(
-        lambda p: str(Path(p).relative_to(runner.ROOT)) if isinstance(p, str) else p
+        lambda p: runner.relative_to_root(p) if isinstance(p, str) else p
     )
     write_csv(table, args.out / "ledger.csv")
     write_json(accounting(table), args.out / "accounting.json")
