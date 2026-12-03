@@ -43,7 +43,10 @@ def _replace(path: Path, write: Callable[[Path], object]) -> None:
 
 def write_csv(frame: pd.DataFrame, path: Path) -> None:
     """Write a CSV atomically so an interrupted run leaves no truncated table."""
-    _replace(path, lambda p: frame.to_csv(p, index=False))
+    compression = None
+    if str(path).endswith(".gz"):
+        compression = {"method": "gzip", "mtime": 0}
+    _replace(path, lambda p: frame.to_csv(p, index=False, compression=compression))
 
 
 def write_json(data: object, path: Path) -> None:
