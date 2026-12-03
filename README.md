@@ -17,14 +17,15 @@ The TESS benchmark recovered opposite-signed trends in TOI-1355 b and TOI-1518 b
 
 ## Running the survey
 
-Each workflow step is a module in `tdvsurvey/`, run from the repository root in the Quicklook environment. Heavy runs use `nice -n 18` and at most 30 cores. Small tables and their provenance are kept in `survey/`; photometry (`data/`) and per-planet runs (`runs/`) stay local. `./test.sh` lints and tests the package (it needs `uv`; set `QUICKLOOK_VENV` if the environment is elsewhere).
+Each workflow step is a module in `tdvsurvey/`, run from the repository root in the Quicklook environment. Run them through [`scripts/limits.sh`](scripts/limits.sh), which pins the job to at most 30 logical CPUs with `taskset`, sets one thread per library and uses `nice -n 18` with idle I/O priority. Run one large job at a time and check `ps -u $USER -o nlwp,pcpu,args`. Small tables and their provenance are kept in `survey/`; photometry (`data/`) and per-planet runs (`runs/`) stay local. `./test.sh` lints and tests the package (it needs `uv`; set `QUICKLOOK_VENV` if the environment is elsewhere).
 
 ```bash
-py="nice -n 18 ../quicklook/.venv/bin/python"
+py="scripts/limits.sh 30 ../quicklook/.venv/bin/python"
 $py -m tdvsurvey.sample            # step 1: freeze the sample
 $py -m tdvsurvey.sample --verify   # check the frozen checksums
 $py -m tdvsurvey.controls          # step 2: controls and identifiers
 $py -m tdvsurvey.baseline          # step 3: MAST inventory
+$py -m tdvsurvey.recovery          # step 4: control fits and injections
 ```
 
 **Step 1, frozen sample.** [`survey/sample/manifest.json`](survey/sample/manifest.json) records each table's selection, query, retrieval time, row count and SHA-256. `confirmed.csv` has one row per confirmed transiting planet. KOI, K2 and TOI candidates are separate files labeled `candidate_extension`, and `gallery_hot_star.csv` is the historical 60-target TESS selection. A frozen directory is only replaced with `--refresh`.
@@ -32,6 +33,8 @@ $py -m tdvsurvey.baseline          # step 3: MAST inventory
 **Step 2, controls.** [`survey/controls/controls.csv`](survey/controls/controls.csv) merges the review list, the gallery controls and [`catalog/published_tdv.csv`](catalog/published_tdv.csv), one row per planet signal. `identifiers.csv` gives KIC, EPIC and TIC for every confirmed planet, matched by name or by position (4″) with the period agreeing to 0.1%. The published table holds only values traced to a cited source; a slope or sign that was not transcribed is blank. `in_tdv_denominator` marks the 11 signals that count toward recovery. KOI-1822.02, PTFO 8-8695 and TOI-5404 b remain `unmatched`.
 
 **Step 3, baseline.** [`survey/baseline/planets.csv`](survey/baseline/planets.csv) has one row per planet with the quarters, campaigns and sectors found, the best like-for-like group (mission and cadence) and a `screen` status. On 2026-12-03 the 4,831 planets divided into 3,787 `priority` (three or more epochs at least 180 d apart), 582 `qualifies` (two usable epochs a year or more apart), 350 `short_baseline`, 95 `no_ephemeris`, 14 `no_products` and 3 `no_transit_coverage`. `products.csv.gz` lists every light curve with its pipeline and cadence. Transit coverage here is **predicted** from each product's time bounds; gaps within a segment, detector and aperture are recorded when step 5 reads the files. Kepler quarter bounds come from the long-cadence files of one reference star.
+
+**Step 4, recovery and injections.** `tdvsurvey.recovery` fits the observable controls, then injects impact-parameter drifts into the rolled residuals of TOI-1518 b, TOI-1355 b, WASP-33 b and KOI-13 b and freezes the duration cut from the no-drift cases. In [`survey/recovery/injections.csv`](survey/recovery/injections.csv) (400 trials), none of the 80 no-drift injections raised a false alarm, so the cut is the 3σ floor. Detection is weak for WASP-33 b and for shallow, low-b transits. [`controls.csv`](survey/recovery/controls.csv) scores the fits: of the 11 signals in the TDV denominator, 3 are recovered (TOI-1355 b, TOI-1518 b, TOI-2535 b), Kepler-108 c shows a trend with no published sign to compare, Kepler-108 b is missed, 5 give no usable trend measurement (KOI-120.01, KOI-13 b, KOI-142 b, TOI-216.02, WASP-33 b) and K2-146 c fails for lack of an ephemeris. A null result from this survey therefore does not rule out a duration change. Downloads are limited to 4 at a time and retried when MAST rate-limits. `--injections-only` and `--reuse-injections` rerun one half without the other. On an idle server `SURVEY_MAX_CORES=50` raises the 30-CPU cap for one run.
 
 ## Targets from Agol & Fabrycky (2025)
 
