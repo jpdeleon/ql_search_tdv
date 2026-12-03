@@ -29,6 +29,7 @@ $py -m tdvsurvey.recovery          # step 4: control fits and injections
 $py -m tdvsurvey.search --targets survey/sample/gallery_hot_star.csv   # step 5: pilot
 $py -m tdvsurvey.diagnose          # step 6: plots and duration summary
 $py -m tdvsurvey.challenge         # step 7: refits of flagged trends
+$py -m tdvsurvey.rank              # step 8: literature record and ranking (needs ADS_API_TOKEN)
 ```
 
 **Step 1, frozen sample.** [`survey/sample/manifest.json`](survey/sample/manifest.json) records each table's selection, query, retrieval time, row count and SHA-256. `confirmed.csv` has one row per confirmed transiting planet. KOI, K2 and TOI candidates are separate files labeled `candidate_extension`, and `gallery_hot_star.csv` is the historical 60-target TESS selection. A frozen directory is only replaced with `--refresh`.
@@ -44,6 +45,8 @@ $py -m tdvsurvey.challenge         # step 7: refits of flagged trends
 **Step 6, inspection.** `tdvsurvey.diagnose` writes `folds.png`, `trends.png` and `inspection.json` into each local run directory and a [`survey/inspect/summary.csv`](survey/inspect/summary.csv) row per planet. A duration slope is significant at the cut frozen by step 4. In the pilot, 54 fits were inspected and 2 are significant: WASP-167 b (+0.81 ± 0.16 min/yr, 5 sectors) and HAT-P-70 b (+0.96 ± 0.32 min/yr, 2 sectors, at the 3σ cut). Both carry quality flags and await step 7. T14 and b come from the same shape fit, so they are not independent evidence.
 
 **Step 7, challenges.** `tdvsurvey.challenge` refits each flagged planet with other detrending windows, SAP photometry, limb darkening and density priors, leaves out one season at a time, repeats the fit on another product group, and records depths and eclipsing-binary checks ([`survey/challenge/summary.csv`](survey/challenge/summary.csv), `challenge.json` in each run). **Neither pilot trend survives.** WASP-167 b drops below 3σ without sector 10 or without sectors 101–102, and in the SPOC 20 s data (1.5σ); that is the same pipeline at another cadence, not an independent one. Its odd–even (−3.9σ) and secondary-depth (4.8σ) values need a look. HAT-P-70 b has two seasons, so either one controls the slope, and it falls below the cut with SAP photometry, a 14-duration window or high limb darkening. XO-6 b was not flagged and was not refit. Scattered light, pulsations, spot crossings and blending still need manual checks.
+
+**Step 8, novelty and ranking.** `tdvsurvey.rank` records an ADS full-text search for each lead ([`literature.json`](survey/rank/literature.json): date, query, references) and writes [`survey/rank/ranked.csv`](survey/rank/ranked.csv) and `accounting.json`. Novelty is a human decision entered in [`reviews.csv`](survey/rank/reviews.csv); nothing is promoted without it. **The pilot yields no new candidate.** WASP-167 b is reported as a reduction-sensitive lead and HAT-P-70 b as a two-epoch lead; the references found for both are still unreviewed. 54 planets have been fitted out of 4,831 queried.
 
 ## Targets from Agol & Fabrycky (2025)
 
