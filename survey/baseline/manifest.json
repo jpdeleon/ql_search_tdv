@@ -1,0 +1,12 @@
+{
+  "source": "MAST CAOM time-series observations",
+  "retrieved_utc": "2026-12-03T02:26:51+00:00",
+  "coverage": "predicted from product time bounds",
+  "planets": 4831,
+  "products": 76884,
+  "sha256": {
+    "products.csv.gz": "33ba7680fd54edf68a2f7ce2a9c6e7cf6b5705464c7f2a9ccc3e1cb44a46e19f",
+    "planets.csv": "a587339d58d29c6b94b2d9405798438f1c2537f3246b17c2f49626dae3ea6299",
+    "kepler_quarters.csv": "3982de2fb3d3b7ef3b7ebf3df3ef50263a3ffd2084c665d7fe5c6850370d18b2"
+  }
+}
