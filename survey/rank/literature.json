@@ -1,0 +1,251 @@
+{
+  "WASP-167 b": {
+    "searched_utc": "2026-12-03T05:18:19+00:00",
+    "query": "(full:\"WASP-167 b\" OR full:\"WASP-167b\" OR full:\"WASP-167\" OR full:\"TIC 104024556\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 22,
+    "references": [
+      {
+        "bibcode": "2026arXiv261100378B",
+        "title": "HD 210058 b and BD+37 4838 b: A precessing eccentric hot Jupiter and a misaligned substellar companion around two A-type stars",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...710A.297R",
+        "title": "Ariel stellar characterisation: IV. Fundamental parameters of 18 hot stars in the Ariel mission candidate sample",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..269J",
+        "title": "High-resolution Spectroscopic Atmospheric Studies of Five Hot Jupiters Across the Edge of the Neptune Desert",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260404818C",
+        "title": "Assessment of PLATO Science Performance",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026PASP..138b4405K",
+        "title": "Chasing the Tides: Searching for Orbital Decay Signatures in Transit Timing Data and Tidal Models for 20 Hot Jupiters",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025arXiv250925323D",
+        "title": "Combined Exoplanet Mass and Atmospheric Characterization for Accelerated Exoplanetology",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....170...70E",
+        "title": "The Spin\u2500Orbit Alignment of Eight Warm Gas Giant Systems",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...983L..42R",
+        "title": "From Misaligned Sub-Saturns to Aligned Brown Dwarfs: The Highest M<SUB>p</SUB>/M<SUB>*</SUB> Systems Exhibit Low Obliquities, Even around Hot Stars",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024MNRAS.534..843G",
+        "title": "Do anomalously dense hot Jupiters orbit stealth binary stars?",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...687A.144K",
+        "title": "The phase curve of the ultra-hot Jupiter WASP-167b as seen by TESS",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023AN....34420075A",
+        "title": "Comparative study of nearly\u2212grazing and fully\u2212grazing exoplanet system parameters derived with TESS and ground\u2212based instruments",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022A&A...664A..94P",
+        "title": "Three new brown dwarfs and a massive hot Jupiter revealed by TESS around early-type stars",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022AJ....164...26H",
+        "title": "Evidence for the Late Arrival of Hot Jupiters in Systems with High Host-star Obliquities",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022A&A...657A..36L",
+        "title": "Characterization of exoplanetary atmospheres through a model-unbiased spectral survey methodology",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021AJ....162..292A",
+        "title": "TOI-1431b/MASCARA-5b: A Highly Irradiated Ultrahot Jupiter Orbiting One of the Hottest and Brightest Known Exoplanet Host Stars",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021tsc2.confE..64A",
+        "title": "TOI-1431b/MASCARA-5b: An Ultra-hot Jupiter Orbiting One of the Hottest &amp; Brightest Known Exoplanet Host Stars",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2020AJ....160..155W",
+        "title": "Systematic Phase Curve Study of Known Transiting Systems from Year One of the TESS Mission",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2020AJ....159..150P",
+        "title": "The Continuing Search for Evidence of Tidal Orbital Decay of Hot Jupiters",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2019AJ....157..141T",
+        "title": "WASP-190b: Tomographic Discovery of a Transiting Hot Jupiter",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2018MNRAS.480.5307T",
+        "title": "Discovery of WASP-174b: Doppler tomography of a near-grazing transit",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2018haex.bookE...2T",
+        "title": "The Rossiter-McLaughlin Effect in Exoplanet Research",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2017MNRAS.471.2743T",
+        "title": "WASP-167b/KELT-13b: joint discovery of a hot Jupiter transiting a rapidly rotating F1V star",
+        "year": "2017"
+      }
+    ]
+  },
+  "HAT-P-70 b": {
+    "searched_utc": "2026-12-03T05:18:30+00:00",
+    "query": "(full:\"HAT-P-70 b\" OR full:\"HAT-P-70b\" OR full:\"HAT-P-70\" OR full:\"TIC 399870368\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 25,
+    "references": [
+      {
+        "bibcode": "2026arXiv261130136C",
+        "title": "No Evidence of Cold Trapping in the Dayside Atmosphere of WASP-33 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261022338R",
+        "title": "Identifying deformed exoplanets with JWST and Ariel: A target selection metric for phase curve observations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172....9S",
+        "title": "HAT-P-70b through the Eyes of MAROON-X: Constraining Elemental Abundances of Metals and Insights on Atmosphere Dynamics",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...710A.297R",
+        "title": "Ariel stellar characterisation: IV. Fundamental parameters of 18 hot stars in the Ariel mission candidate sample",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171...81L",
+        "title": "PEPSI Investigation, Retrieval, and Atlas of Numerous Giant Atmospheres (PIRANGA). II. Phase-resolved Cross-correlation Transmission Spectroscopy of KELT-20b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171...89G",
+        "title": "Revisiting the Atmosphere of HAT-P-70b with CARMENES High-resolution Transmission Spectroscopy",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025arXiv250925323D",
+        "title": "Combined Exoplanet Mass and Atmospheric Characterization for Accelerated Exoplanetology",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...983L..42R",
+        "title": "From Misaligned Sub-Saturns to Aligned Brown Dwarfs: The Highest M<SUB>p</SUB>/M<SUB>*</SUB> Systems Exhibit Low Obliquities, Even around Hot Stars",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...981L..32L",
+        "title": "A Time-resolved High-resolution Spectroscopic Analysis of Ionized Calcium and Dynamical Processes in the Ultra-hot Jupiter HAT-P-70 b",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024AJ....168..202H",
+        "title": "TOI 762 A b and TIC 46432937 b: Two Giant Planets Transiting M-dwarf Stars",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024ApJ...973L..53O",
+        "title": "Redshifted Sodium Transient near Exoplanet Transit",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...689A.179O",
+        "title": "The MOPYS project: A survey of 70 planets in search of extended He I and H atmospheres: No evidence of enhanced evaporation in young planets",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...685A..90M",
+        "title": "TOI-1135 b: A young hot Saturn-size planet orbiting a solar-type star",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024MNRAS.528..270K",
+        "title": "The flipped orbit of KELT-19Ab inferred from the symmetric TESS transit light curves",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023MNRAS.525.4942W",
+        "title": "Modelling the effect of 3D temperature and chemistry on the cross-correlation signal of transiting ultra-hot Jupiters: a study of five chemical species on WASP-76b",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022A&A...666A..47Z",
+        "title": "Transmission spectroscopy of the ultra-hot Jupiter MASCARA-4 b. Disentangling the hydrostatic and exospheric regimes of ultra-hot Jupiters",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022MNRAS.512.4404W",
+        "title": "Nodal precession of WASP-33b for 11 yr by Doppler tomographic and transit photometric observations",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022AJ....163..122C",
+        "title": "The Effects of Stellar Gravity Darkening on High-resolution Transmission Spectra",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022AJ....163...96B",
+        "title": "Mining the Ultrahot Skies of HAT-P-70b: Detection of a Profusion of Neutral and Ionized Species",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022ApJ...925..185D",
+        "title": "Efficient and Precise Transit Light Curves for Rapidly Rotating, Oblate Stars",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021AJ....162..292A",
+        "title": "TOI-1431b/MASCARA-5b: A Highly Irradiated Ultrahot Jupiter Orbiting One of the Hottest and Brightest Known Exoplanet Host Stars",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021AJ....162..218C",
+        "title": "TOI-1518b: A Misaligned Ultra-hot Jupiter with Iron in Its Atmosphere",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021tsc2.confE..64A",
+        "title": "TOI-1431b/MASCARA-5b: An Ultra-hot Jupiter Orbiting One of the Hottest &amp; Brightest Known Exoplanet Host Stars",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2020AJ....160...88W",
+        "title": "Exploring the Atmospheric Dynamics of the Extreme Ultrahot Jupiter KELT-9b Using TESS Photometry",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2019AJ....158..141Z",
+        "title": "Two New HATNet Hot Jupiters around A Stars and the First Glimpse at the Occurrence Rate of Hot Jupiters from TESS",
+        "year": "2019"
+      }
+    ]
+  }
+}
