@@ -12,6 +12,7 @@ import lightkurve as lk
 import numpy as np
 from astropy.io import fits
 from astropy.time import Time
+from quicklook import precession
 from quicklook.circumbinary_io import read_curves
 from quicklook.precession import (
     DEFAULT_LIMB_DARKENING,
@@ -144,9 +145,13 @@ def model_flux(
     shift: float = 0.0,
     limb_darkening: tuple = DEFAULT_LIMB_DARKENING,
 ) -> np.ndarray:
-    """Circular-orbit ``batman`` transit model integrated over the exposure."""
-    import batman
+    """Circular-orbit transit model integrated over the exposure.
 
+    Uses the backend of the installed Quicklook: ``pizzetti``, or ``batman``
+    before Quicklook moved to TLS 2.3.
+    """
+    load = getattr(precession, "import_pizzetti", None) or precession.import_batman
+    batman = load()
     params = batman.TransitParams()
     params.t0, params.per = 0.0, eph.period
     params.rp, params.a = rp_rs, a_rs
