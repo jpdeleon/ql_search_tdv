@@ -123,7 +123,7 @@ def run_planet(name: str, tables: runner.Tables, runs: Path) -> tuple[str, str]:
 def accounting(table: pd.DataFrame) -> dict:
     counts = {"queried": len(table)}
     counts.update({k: int(v) for k, v in table.stage.value_counts().items()})
-    counts["flagged"] = int((table.is_candidate == True).sum())
+    counts["flagged"] = int(table.is_candidate.eq(True).sum())
     return counts
 
 

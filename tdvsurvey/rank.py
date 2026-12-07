@@ -129,7 +129,7 @@ def order(table: pd.DataFrame) -> pd.DataFrame:
 
 def accounting(table: pd.DataFrame) -> dict:
     fitted = table.stage == "fitted"
-    flagged = (table.duration_significant == True) | (table.b_candidate == True)
+    flagged = table.duration_significant.eq(True) | table.b_candidate.eq(True)
     return {
         "queried": len(table),
         "covered": int(table.screen.isin(["priority", "qualifies"]).sum()),
