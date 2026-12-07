@@ -4,7 +4,7 @@ import h5py
 import numpy as np
 import pandas as pd
 import pytest
-from synthetic import A_RS, EPH, light_set
+from synthetic import A_RS, EPH, USP_EPH, light_set
 
 from tdvsurvey import runner
 
@@ -95,6 +95,22 @@ def test_period_check_confirms_the_catalog_period():
 
     assert check["period"] == pytest.approx(EPH.period, rel=1e-3)
     assert check["consistent"]
+    assert check["method"] == "tls"
+
+
+def test_tls_window_is_unavailable_below_the_period_grid_floor():
+    assert runner._oversampling(60.0, 0.349, 0.351) is None
+
+
+def test_period_check_falls_back_to_bls_below_the_tls_period_floor():
+    light = light_set(starts=(0, 60), eph=USP_EPH, a_rs=3.0)
+
+    check = runner.period_check(light, USP_EPH)
+
+    assert check["method"] == "bls"
+    assert check["period"] == pytest.approx(USP_EPH.period, rel=1e-3)
+    assert check["consistent"]
+    assert check["sde"] > 0  # recorded only; a narrow window keeps it small
 
 
 def run_once(tmp_path, monkeypatch, **spec_changes):
