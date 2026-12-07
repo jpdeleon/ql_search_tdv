@@ -15,7 +15,7 @@ import h5py
 import numpy as np
 import pandas as pd
 import quicklook
-from quicklook.precession import a_rs_from_star
+from quicklook.tdv import a_rs_from_star
 from transitleastsquares import transitleastsquares
 from transitleastsquares.grid import period_grid
 

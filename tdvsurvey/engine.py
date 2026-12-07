@@ -1,4 +1,4 @@
-"""Shared light-curve handling and the Quicklook planet precession fit.
+"""Shared light-curve handling and the Quicklook planet TDV fit.
 
 Used by the recovery tests (step 4), the search (step 5) and the robustness
 refits (step 7) so that all of them run with the same settings.
@@ -12,13 +12,13 @@ import lightkurve as lk
 import numpy as np
 from astropy.io import fits
 from astropy.time import Time
-from quicklook import precession
+from quicklook import tdv
 from quicklook.circumbinary_io import read_curves
-from quicklook.precession import (
+from quicklook.tdv import (
     DEFAULT_LIMB_DARKENING,
-    PrecessionResult,
+    TdvResult,
     SectorSpan,
-    search_precession,
+    search_tdv,
 )
 from quicklook.ttv_local import scan_offsets
 
@@ -71,7 +71,7 @@ class Settings:
 
 @dataclass(frozen=True)
 class Fit:
-    result: PrecessionResult
+    result: TdvResult
     flat: LightSet
     offsets: dict
 
@@ -147,19 +147,17 @@ def model_flux(
 ) -> np.ndarray:
     """Circular-orbit transit model integrated over the exposure.
 
-    Uses the backend of the installed Quicklook: ``pizzetti``, or ``batman``
-    before Quicklook moved to TLS 2.3.
+    Uses Quicklook's transit backend, ``pizzetti`` (batman-compatible API).
     """
-    load = getattr(precession, "import_pizzetti", None) or precession.import_batman
-    batman = load()
-    params = batman.TransitParams()
+    pizzetti = tdv.import_pizzetti()
+    params = pizzetti.TransitParams()
     params.t0, params.per = 0.0, eph.period
     params.rp, params.a = rp_rs, a_rs
     params.inc = float(np.degrees(np.arccos(min(abs(b) / a_rs, 1.0))))
     params.ecc, params.w = 0.0, 90.0
     params.u, params.limb_dark = list(limb_darkening), "quadratic"
     relative = np.asarray(time, dtype=float) - eph.epoch_bjd - shift
-    model = batman.TransitModel(
+    model = pizzetti.TransitModel(
         params, relative, supersample_factor=7, exp_time=exposure_d
     )
     return model.light_curve(params)
@@ -243,7 +241,7 @@ def analyze(
         SectorSpan(s.number, s.tmin, s.tmax, s.crowdsap, s.flfrcsap)
         for s in light.segments
     ]
-    result = search_precession(
+    result = search_tdv(
         flat.time,
         flat.flux,
         flat.error,

@@ -1,4 +1,4 @@
-"""Replay the planet precession stage on the three gallery controls."""
+"""Replay the planet TDV stage on the three gallery controls."""
 
 import argparse
 import csv
@@ -7,7 +7,7 @@ from pathlib import Path
 
 import h5py
 from astropy.io import fits
-from quicklook.precession import SectorSpan, a_rs_from_star, search_precession
+from quicklook.tdv import SectorSpan, a_rs_from_star, search_tdv
 
 
 def replay(name, tic, star, gallery, mast):
@@ -37,7 +37,7 @@ def replay(name, tic, star, gallery, mast):
             for k in ("st_rad", "st_mass", "st_raderr1", "st_masserr1")
         ),
     )
-    result = search_precession(
+    result = search_tdv(
         time,
         flux,
         error,

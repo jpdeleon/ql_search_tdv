@@ -9,7 +9,7 @@ import numpy as np
 from astropy.io import fits
 from astropy.time import Time
 from quicklook.circumbinary_io import read_curves
-from quicklook.precession import SectorSpan, search_precession
+from quicklook.tdv import SectorSpan, search_tdv
 
 
 def fit(args):
@@ -59,7 +59,7 @@ def fit(args):
         )
     if any(first.tmax >= second.tmin for first, second in pairwise(spans)):
         raise ValueError("Select non-overlapping quarters or campaigns")
-    result = search_precession(
+    result = search_tdv(
         frame.time,
         frame.flux,
         frame.error,

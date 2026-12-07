@@ -12,7 +12,7 @@ from pathlib import Path
 import h5py
 import numpy as np
 import pandas as pd
-from quicklook.precession import DAYS_PER_YEAR, transit_duration
+from quicklook.tdv import DAYS_PER_YEAR, transit_duration
 
 from tdvsurvey import engine, pool, runner
 from tdvsurvey.common import SURVEY, setup_logging, utc_now, write_csv, write_json
