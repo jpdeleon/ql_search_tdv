@@ -72,3 +72,68 @@ def test_inspect_all_summarizes_every_fitted_run(run_directory, tmp_path):
 
     assert list(table.pl_name) == ["A b"]
     assert table.duration_significant.iloc[0]
+
+
+def _segment(number, **overrides):
+    good = {
+        "segment": number,
+        "t_mid_bjd": 2459000.0 + number,
+        "n_transits": 3,
+        "b": 0.5,
+        "b_err": 0.05,
+        "rp_rs": 0.1,
+        "rp_rs_err": 0.002,
+        "depth": 0.01,
+        "depth_err": 0.0002,
+        "t14_min": 120.0,
+        "t14_err_min": 3.0,
+        "dt0_min": 0.0,
+        "dt0_err_min": 1.0,
+    }
+    return {**good, **overrides}
+
+
+@pytest.mark.parametrize(
+    ("overrides", "reason"),
+    [
+        ({"b_err": 0.0, "t14_err_min": 0.0}, "zero_error"),
+        ({"b_err": 1.5}, "b_err"),
+        ({"t14_err_min": 70.0}, "t14_err"),
+        ({"rp_rs_err": 0.06}, "rp_rs_err"),
+        ({"dt0_err_min": 130.0}, "dt0_err"),
+    ],
+)
+def test_unreasonable_segments_are_left_out_of_the_trend_plot(overrides, reason):
+    segments = [_segment(1), _segment(2, **overrides)]
+
+    kept, dropped = diagnose.plottable_segments(segments, catalog_t14_min=120.0)
+
+    assert [s["segment"] for s in kept] == [1]
+    assert dropped == {2: [reason]}
+
+
+def test_reasonable_segments_are_all_plotted():
+    segments = [_segment(n) for n in range(3)]
+
+    kept, dropped = diagnose.plottable_segments(segments, catalog_t14_min=120.0)
+
+    assert kept == segments
+    assert dropped == {}
+
+
+def test_trend_plot_survives_when_every_segment_is_dropped(tmp_path):
+    saved = {
+        "spec": {"name": "X", "ephemeris": {"duration_d": 0.1}},
+        "primary": "published",
+        "fits": {
+            "published": {
+                "segments": [_segment(1, b_err=0.0)],
+                "dt14_dt_min_yr": None,
+                "dt14_dt_err_min_yr": None,
+            }
+        },
+    }
+
+    diagnose.plot_trends(tmp_path / "trends.png", saved)
+
+    assert (tmp_path / "trends.png").exists()
