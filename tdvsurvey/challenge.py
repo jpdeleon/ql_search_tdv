@@ -58,6 +58,9 @@ def seasons(segments: Sequence[engine.Segment]) -> list[tuple]:
     return [tuple(g) for g in groups]
 
 
+NO_DATA_LEFT = "no data left after removing segments"
+
+
 def without_segments(light: engine.LightSet, numbers: tuple) -> engine.LightSet:
     keep = np.ones(light.time.size, bool)
     for segment in light.segments:
@@ -72,10 +75,13 @@ def without_segments(light: engine.LightSet, numbers: tuple) -> engine.LightSet:
 
 
 def _refit(name: str, light, eph, settings, prior) -> dict:
-    try:
-        out = engine.record(engine.analyze(light, eph, settings, prior))
-    except (ValueError, np.linalg.LinAlgError) as error:
-        out = {"dt14_dt_min_yr": None, "duration_sigma": None, "reason": str(error)}
+    if light.time.size == 0:  # e.g. leaving out a lead's only season
+        out = {"dt14_dt_min_yr": None, "duration_sigma": None, "reason": NO_DATA_LEFT}
+    else:
+        try:
+            out = engine.record(engine.analyze(light, eph, settings, prior))
+        except (ValueError, np.linalg.LinAlgError) as error:
+            out = {"dt14_dt_min_yr": None, "duration_sigma": None, "reason": str(error)}
     keys = (
         "db_dt",
         "dt14_dt_min_yr",
@@ -282,6 +288,24 @@ def challenge_run(
     return report
 
 
+def safe_challenge(directory: Path, tables, cut: float, run=None) -> dict:
+    """challenge_run, but an error in one lead is recorded instead of ending the step."""
+    run = run or challenge_run
+    try:
+        return run(directory, tables, cut)
+    except Exception as error:  # one lead must not stop the rest
+        name = json.loads((Path(directory) / "run.json").read_text())["spec"]["name"]
+        LOG.exception("%s: challenge failed", name)
+        return {
+            "pl_name": name,
+            "survives": False,
+            "failed": [f"error: {type(error).__name__}: {error}"],
+            "refits": [],
+            "n_seasons": 0,
+            "two_epoch_note": "",
+        }
+
+
 def summary_row(report: dict) -> dict:
     second = report.get("independent_reduction") or {}
     depths = report.get("segment_depths", [])
@@ -314,7 +338,7 @@ def main(argv: list[str] | None = None) -> None:  # pragma: no cover - full run
     directories = [runner.ROOT / p for p in leads.run_directory]
     reports = pool.run_all(
         partial(
-            challenge_run,
+            safe_challenge,
             tables=runner.load_tables(),
             cut=diagnose.duration_cut(),
         ),

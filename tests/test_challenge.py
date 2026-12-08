@@ -120,3 +120,29 @@ def test_independent_reduction_uses_another_group():
 
     assert (other.exptime, other.pipeline) == (600, "TESS-SPOC")
     assert challenge.independent_spec(spec, products[products.exptime == 120]) is None
+
+
+def test_a_refit_with_no_data_left_fails_instead_of_crashing():
+    light = light_set()
+    empty = challenge.without_segments(light, tuple(s.number for s in light.segments))
+
+    refit = challenge._refit("without_all", empty, EPH, engine.Settings(), PRIOR)
+
+    assert refit["duration_sigma"] is None
+    assert refit["reason"] == challenge.NO_DATA_LEFT
+
+
+def test_an_error_in_one_lead_is_recorded_without_stopping_the_others(tmp_path):
+    directory = tmp_path / "X_b" / "TESS_120_pdcsap"
+    directory.mkdir(parents=True)
+    (directory / "run.json").write_text('{"spec": {"name": "X b"}}')
+
+    def broken(*args, **kwargs):
+        raise RuntimeError("MAST is down")
+
+    report = challenge.safe_challenge(directory, None, 3.0, run=broken)
+    row = challenge.summary_row(report)
+
+    assert row["pl_name"] == "X b"
+    assert not row["survives"]
+    assert row["failed_variants"] == "error: RuntimeError: MAST is down"
