@@ -4,12 +4,12 @@
   "false_alarms": 0,
   "candidates_without_cut": 0,
   "rule": "smallest of (3.0, 3.5, 4.0, 5.0, 6.0, 8.0, 10.0) with false-alarm fraction <= 0.01",
-  "frozen_utc": "2026-12-03T04:39:54+00:00",
+  "frozen_utc": "2026-12-07T08:12:34+00:00",
   "hosts": [
     "TOI-1518_b",
     "TOI-1355_b",
     "WASP-33_b",
     "KOI-13_b"
   ],
-  "quicklook_revision": "4ba01b9"
+  "quicklook_revision": "3513605"
 }
