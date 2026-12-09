@@ -1,0 +1,33 @@
+{
+  "pl_name": "K2-291 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/K2-291_b/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": 0.3121785428440918,
+  "db_dt_err": 0.2511165822620398,
+  "b_candidate": false,
+  "dt14_dt_min_yr": -14.925201758853678,
+  "dt14_dt_err_min_yr": 2.9954740527738926,
+  "duration_sigma": 4.982584224033763,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 0.8523040846704617,
+  "n_segments": 2,
+  "flags": [
+    "b_at_boundary",
+    "t0_offset",
+    "low_b"
+  ],
+  "segments": [
+    {
+      "segment": 43,
+      "mission": "TESS",
+      "transits_with_both_contacts": 10
+    },
+    {
+      "segment": 71,
+      "mission": "TESS",
+      "transits_with_both_contacts": 9
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

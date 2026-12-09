@@ -1,0 +1,52 @@
+{
+  "pl_name": "KELT-9 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/KELT-9_b/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": 0.029999817415685633,
+  "db_dt_err": 0.0034384510040914866,
+  "b_candidate": false,
+  "dt14_dt_min_yr": -0.6619606499461976,
+  "dt14_dt_err_min_yr": 0.07235598797780134,
+  "duration_sigma": 9.14866438074601,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 130.91616204902033,
+  "n_segments": 6,
+  "flags": [
+    "b_at_boundary",
+    "low_b"
+  ],
+  "segments": [
+    {
+      "segment": 14,
+      "mission": "TESS",
+      "transits_with_both_contacts": 13
+    },
+    {
+      "segment": 15,
+      "mission": "TESS",
+      "transits_with_both_contacts": 12
+    },
+    {
+      "segment": 41,
+      "mission": "TESS",
+      "transits_with_both_contacts": 17
+    },
+    {
+      "segment": 55,
+      "mission": "TESS",
+      "transits_with_both_contacts": 18
+    },
+    {
+      "segment": 75,
+      "mission": "TESS",
+      "transits_with_both_contacts": 17
+    },
+    {
+      "segment": 82,
+      "mission": "TESS",
+      "transits_with_both_contacts": 16
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

@@ -1,0 +1,31 @@
+{
+  "pl_name": "HD 209458 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/HD_209458_b/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": 0.002326146797191587,
+  "db_dt_err": 0.0007437328752845193,
+  "b_candidate": true,
+  "dt14_dt_min_yr": -0.1852810526467617,
+  "dt14_dt_err_min_yr": 0.13560579498836758,
+  "duration_sigma": 1.3663210533344488,
+  "duration_cut": 3.0,
+  "duration_significant": false,
+  "delta_bic": 9.08913708249754,
+  "n_segments": 2,
+  "flags": [
+    "t0_offset"
+  ],
+  "segments": [
+    {
+      "segment": 56,
+      "mission": "TESS",
+      "transits_with_both_contacts": 8
+    },
+    {
+      "segment": 82,
+      "mission": "TESS",
+      "transits_with_both_contacts": 7
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}
