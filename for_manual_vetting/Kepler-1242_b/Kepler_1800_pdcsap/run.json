@@ -1,0 +1,391 @@
+{
+  "spec": {
+    "name": "Kepler-1242 b",
+    "mission": "Kepler",
+    "target_id": 5857540,
+    "exptime": 1800,
+    "pipeline": "Kepler",
+    "segments": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16
+    ],
+    "ephemeris": {
+      "period": 13.62798432,
+      "epoch_bjd": 2454968.45049,
+      "duration_d": 0.1269625
+    },
+    "a_rs_prior": [
+      29.739195554750463,
+      1.2542279844256798
+    ],
+    "max_timing_offset_d": 0.0
+  },
+  "settings": {
+    "window_durations": 8.0,
+    "limb_darkening": [
+      0.35,
+      0.25
+    ],
+    "use_prior": true,
+    "flux_type": "pdcsap",
+    "max_timing_offset_d": 0.0,
+    "seed": 0
+  },
+  "quicklook_revision": "3513605",
+  "started_utc": "2026-12-07T09:47:08+00:00",
+  "command": "python -m tdvsurvey.search --planet 'Kepler-1242 b'",
+  "inputs": [
+    {
+      "file": "kplr005857540-2010078095331_llc.fits",
+      "sha256": "07f9403dfc2c76b50a7258db3287e2023cd4d1300b99a279899e5443c9eeb78d"
+    },
+    {
+      "file": "kplr005857540-2010265121752_llc.fits",
+      "sha256": "17c40445a20b910729e46624379fa2bb0c47e8c32fbe6278f2f38134387d6aa4"
+    },
+    {
+      "file": "kplr005857540-2010355172524_llc.fits",
+      "sha256": "665e2e184fbc923884a161201b420379dd8be1876b74386b031f04511d4aef3a"
+    },
+    {
+      "file": "kplr005857540-2011073133259_llc.fits",
+      "sha256": "1269721088498e644bc219e4336917a588ebaadb035cb37d8e854868d154e719"
+    },
+    {
+      "file": "kplr005857540-2011271113734_llc.fits",
+      "sha256": "b15a5435d58af89fd14e2b6f69d3ff67fa692da199739102e53b71db95cf37fb"
+    },
+    {
+      "file": "kplr005857540-2012004120508_llc.fits",
+      "sha256": "9d1f4255ef0a45dbcff11a172813ec20161237b5648fcec92e65275c7192942c"
+    },
+    {
+      "file": "kplr005857540-2012088054726_llc.fits",
+      "sha256": "4563e89e5efcf29038f5b0ca2730dc34d0a98196c0b9e7e300f26d133934ee28"
+    },
+    {
+      "file": "kplr005857540-2012277125453_llc.fits",
+      "sha256": "87052c3cdc960a7f717b7d8beed612176e53dd8bfb23340941f82a490d02884a"
+    },
+    {
+      "file": "kplr005857540-2013011073258_llc.fits",
+      "sha256": "4df0ad5e68f74eebced2c69a064b8934412f98d8e1013bfb1030cc608a6e2494"
+    },
+    {
+      "file": "kplr005857540-2013098041711_llc.fits",
+      "sha256": "473dc8d70eda9a9b892eaad089bdc245e6e28772c06b0e02c2c6d0839121ee5c"
+    }
+  ],
+  "segments": [
+    {
+      "number": 4,
+      "mission": "Kepler",
+      "tmin": 2455185.396738513,
+      "tmax": 2455275.203241231,
+      "crowdsap": 0.9999,
+      "flfrcsap": 0.7735,
+      "pipeline": "NASA/Ames",
+      "detector": "50",
+      "aperture_pixels": 4,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 6,
+      "mission": "Kepler",
+      "tmin": 2455372.4708833266,
+      "tmax": 2455462.296218349,
+      "crowdsap": 0.9337,
+      "flfrcsap": 0.4767,
+      "pipeline": "NASA/Ames",
+      "detector": "34",
+      "aperture_pixels": 2,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 7,
+      "mission": "Kepler",
+      "tmin": 2455463.19527133,
+      "tmax": 2455552.547796729,
+      "crowdsap": 1.0,
+      "flfrcsap": 0.7202,
+      "pipeline": "NASA/Ames",
+      "detector": "78",
+      "aperture_pixels": 3,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 8,
+      "mission": "Kepler",
+      "tmin": 2455568.383454291,
+      "tmax": 2455635.3450190197,
+      "crowdsap": 0.9999,
+      "flfrcsap": 0.7737,
+      "pipeline": "NASA/Ames",
+      "detector": "50",
+      "aperture_pixels": 4,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 10,
+      "mission": "Kepler",
+      "tmin": 2455739.8668926135,
+      "tmax": 2455833.26827353,
+      "crowdsap": 0.9325,
+      "flfrcsap": 0.4689,
+      "pipeline": "NASA/Ames",
+      "detector": "34",
+      "aperture_pixels": 2,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 11,
+      "mission": "Kepler",
+      "tmin": 2455834.2285954347,
+      "tmax": 2455931.325228895,
+      "crowdsap": 1.0,
+      "flfrcsap": 0.7192,
+      "pipeline": "NASA/Ames",
+      "detector": "78",
+      "aperture_pixels": 3,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 12,
+      "mission": "Kepler",
+      "tmin": 2455932.4285900737,
+      "tmax": 2456015.0219853553,
+      "crowdsap": 0.9997,
+      "flfrcsap": 0.8814,
+      "pipeline": "NASA/Ames",
+      "detector": "50",
+      "aperture_pixels": 6,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 14,
+      "mission": "Kepler",
+      "tmin": 2456107.160695848,
+      "tmax": 2456204.322031645,
+      "crowdsap": 0.8682,
+      "flfrcsap": 0.6147,
+      "pipeline": "NASA/Ames",
+      "detector": "34",
+      "aperture_pixels": 3,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 15,
+      "mission": "Kepler",
+      "tmin": 2456206.508326413,
+      "tmax": 2456304.136229978,
+      "crowdsap": 1.0,
+      "flfrcsap": 0.7662,
+      "pipeline": "NASA/Ames",
+      "detector": "78",
+      "aperture_pixels": 4,
+      "exposure_d": 0.02043359821692
+    },
+    {
+      "number": 16,
+      "mission": "Kepler",
+      "tmin": 2456305.116980485,
+      "tmax": 2456390.959452213,
+      "crowdsap": 0.9999,
+      "flfrcsap": 0.7725,
+      "pipeline": "NASA/Ames",
+      "detector": "50",
+      "aperture_pixels": 4,
+      "exposure_d": 0.02043359821692
+    }
+  ],
+  "status": "fitted",
+  "primary": "published",
+  "period_check": {
+    "period": 13.627725934890774,
+    "epoch_bjd": 2455186.5121666915,
+    "sde": 4.872639123806976,
+    "consistent": true
+  },
+  "fits": {
+    "published": {
+      "n_segments": 10,
+      "baseline_yr": 3.09687277000247,
+      "db_dt": 0.12031424071663879,
+      "db_dt_err": 0.037536075209862095,
+      "b_sigma": 3.205296239523408,
+      "delta_bic": 7.971338890108855,
+      "dt14_dt_min_yr": -18.23507864938859,
+      "dt14_dt_err_min_yr": 8.489347525917758,
+      "duration_sigma": 2.1479953074977045,
+      "a_rs": 29.751123098910725,
+      "is_candidate": true,
+      "flags": [
+        "contamination_varies"
+      ],
+      "reason": "b drifts at 3.2 sigma (dBIC=8.0)",
+      "n_timed_transits": 0,
+      "segments": [
+        {
+          "segment": 4,
+          "t_mid_bjd": 2455227.3669992345,
+          "n_transits": 7,
+          "b": 0.2816833737555133,
+          "b_err": 0.3096253909020569,
+          "rp_rs": 0.02487167966024349,
+          "rp_rs_err": 0.00182239512034552,
+          "depth": 0.0006186004491217697,
+          "depth_err": 9.162918676876818e-05,
+          "t14_min": 206.944115662451,
+          "t14_err_min": 18.162815427549052,
+          "dt0_min": -13.836748499093838,
+          "dt0_err_min": 7.289113856689888
+        },
+        {
+          "segment": 6,
+          "t_mid_bjd": 2455411.3563538743,
+          "n_transits": 6,
+          "b": 0.5955135356616273,
+          "b_err": 0.15523339939620967,
+          "rp_rs": 0.025980911497388893,
+          "rp_rs_err": 0.0028552130079981396,
+          "depth": 0.0006750077622351544,
+          "depth_err": 0.00014502996722896708,
+          "t14_min": 175.47403911014277,
+          "t14_err_min": 21.13082517128353,
+          "dt0_min": 2.001415716057098,
+          "dt0_err_min": 9.762596884554501
+        },
+        {
+          "segment": 7,
+          "t_mid_bjd": 2455506.757849297,
+          "n_transits": 6,
+          "b": 0.5030711028486187,
+          "b_err": 0.13222136248411304,
+          "rp_rs": 0.029406103667959316,
+          "rp_rs_err": 0.0018455685492293284,
+          "depth": 0.0008647189329307703,
+          "depth_err": 0.00010888236596719283,
+          "t14_min": 188.62407153658876,
+          "t14_err_min": 13.879034950233534,
+          "dt0_min": -2.5061521951838976,
+          "dt0_err_min": 5.918301375546179
+        },
+        {
+          "segment": 8,
+          "t_mid_bjd": 2455608.9747971343,
+          "n_transits": 3,
+          "b": 0.5758494033089655,
+          "b_err": 0.10165995179291575,
+          "rp_rs": 0.035088457708442225,
+          "rp_rs_err": 0.0023447695270276503,
+          "depth": 0.0012311998643571387,
+          "depth_err": 0.00016390778181364076,
+          "t14_min": 180.6515064095475,
+          "t14_err_min": 11.751248907817413,
+          "dt0_min": 9.366042329836974,
+          "dt0_err_min": 5.323483732688137
+        },
+        {
+          "segment": 10,
+          "t_mid_bjd": 2455786.1085658097,
+          "n_transits": 7,
+          "b": 0.6194502753895192,
+          "b_err": 0.10808069437298351,
+          "rp_rs": 0.030726526135579697,
+          "rp_rs_err": 0.002426388796682091,
+          "depth": 0.0009441194083604622,
+          "depth_err": 0.00014929101903211369,
+          "t14_min": 173.03048740053367,
+          "t14_err_min": 15.654355097807723,
+          "dt0_min": 15.30226280243885,
+          "dt0_err_min": 6.8314286133065885
+        },
+        {
+          "segment": 11,
+          "t_mid_bjd": 2455881.509930275,
+          "n_transits": 7,
+          "b": 0.6537971991059546,
+          "b_err": 0.0874504194629512,
+          "rp_rs": 0.028669333158784078,
+          "rp_rs_err": 0.0020694307300035014,
+          "depth": 0.0008219306637693562,
+          "depth_err": 0.00011800622027205904,
+          "t14_min": 166.80619754201754,
+          "t14_err_min": 13.59757313414672,
+          "dt0_min": -0.3388350242897997,
+          "dt0_err_min": 5.8866699780247025
+        },
+        {
+          "segment": 12,
+          "t_mid_bjd": 2455976.881686316,
+          "n_transits": 6,
+          "b": 0.17213221810576373,
+          "b_err": 0.46571009565664195,
+          "rp_rs": 0.028377850736991797,
+          "rp_rs_err": 0.001791171000926739,
+          "depth": 0.0008053024124509858,
+          "depth_err": 0.00010057829501503311,
+          "t14_min": 212.91895978041597,
+          "t14_err_min": 28.684000195191768,
+          "dt0_min": 17.517230352437277,
+          "dt0_err_min": 6.0928921380973335
+        },
+        {
+          "segment": 14,
+          "t_mid_bjd": 2456160.9015941666,
+          "n_transits": 6,
+          "b": 0.7919512412881418,
+          "b_err": 0.05329249481728605,
+          "rp_rs": 0.035922177313865086,
+          "rp_rs_err": 0.002751351391708018,
+          "depth": 0.0012904028229687634,
+          "depth_err": 0.00020640347459367737,
+          "t14_min": 140.27278066851434,
+          "t14_err_min": 12.00704050059474,
+          "dt0_min": -11.612020288297842,
+          "dt0_err_min": 5.356880440624207
+        },
+        {
+          "segment": 15,
+          "t_mid_bjd": 2456263.1478253226,
+          "n_transits": 7,
+          "b": 0.8765352423355814,
+          "b_err": 0.04362305997898701,
+          "rp_rs": 0.03067499426716698,
+          "rp_rs_err": 0.0031149582230239163,
+          "depth": 0.0009409552732907271,
+          "depth_err": 0.00019152006591327992,
+          "t14_min": 113.89643407636507,
+          "t14_err_min": 13.630861528037684,
+          "dt0_min": -7.341633806263139,
+          "dt0_err_min": 6.39909705446751
+        },
+        {
+          "segment": 16,
+          "t_mid_bjd": 2456358.499778478,
+          "n_transits": 4,
+          "b": 0.39390269512834575,
+          "b_err": 0.21736367456327288,
+          "rp_rs": 0.02927942345382839,
+          "rp_rs_err": 0.0021017482961534855,
+          "depth": 0.0008572846377885961,
+          "depth_err": 0.00012327738383508793,
+          "t14_min": 199.70954699281862,
+          "t14_err_min": 16.94232035259725,
+          "dt0_min": -4.732289494573079,
+          "dt0_err_min": 7.57894585794547
+        }
+      ]
+    }
+  },
+  "offsets_d": {},
+  "finished_utc": "2026-12-07T09:48:14+00:00"
+}

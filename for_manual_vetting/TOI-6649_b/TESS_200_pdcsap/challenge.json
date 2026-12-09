@@ -1,0 +1,142 @@
+{
+  "refits": [
+    {
+      "variant": "window_5",
+      "db_dt": -0.057273242033949595,
+      "dt14_dt_min_yr": 20.905719220156445,
+      "dt14_dt_err_min_yr": 6.364668112370097,
+      "duration_sigma": 3.2846519018839304,
+      "delta_bic": 2.9103590583220065,
+      "reason": "no significant trend (1.9 sigma, dBIC=2.9)"
+    },
+    {
+      "variant": "window_14",
+      "db_dt": -0.06466725977768777,
+      "dt14_dt_min_yr": 24.384275349582953,
+      "dt14_dt_err_min_yr": 6.035530782594564,
+      "duration_sigma": 4.0401211141036715,
+      "delta_bic": 3.818047064473193,
+      "reason": "no significant trend (2.1 sigma, dBIC=3.8)"
+    },
+    {
+      "variant": "sap_flux",
+      "db_dt": -0.014014053704485652,
+      "dt14_dt_min_yr": 18.985825607909664,
+      "dt14_dt_err_min_yr": 12.479269995215425,
+      "duration_sigma": 1.5213891209332648,
+      "delta_bic": -0.6605466805668506,
+      "reason": "no significant trend (0.2 sigma, dBIC=-0.7)"
+    },
+    {
+      "variant": "limb_dark_low",
+      "db_dt": -0.05500161659890938,
+      "dt14_dt_min_yr": 24.384040351699213,
+      "dt14_dt_err_min_yr": 5.481919547142458,
+      "duration_sigma": 4.448084314628404,
+      "delta_bic": 6.649055014625539,
+      "reason": "no significant trend (2.7 sigma, dBIC=6.6)"
+    },
+    {
+      "variant": "limb_dark_high",
+      "db_dt": -0.0831808158981588,
+      "dt14_dt_min_yr": 27.151757514029747,
+      "dt14_dt_err_min_yr": 6.724352321439672,
+      "duration_sigma": 4.037824940769404,
+      "delta_bic": 1.3352469018201945,
+      "reason": "no significant trend (1.4 sigma, dBIC=1.3)"
+    },
+    {
+      "variant": "no_prior",
+      "db_dt": 0.08439587454117667,
+      "dt14_dt_min_yr": -4.299315767182459,
+      "dt14_dt_err_min_yr": 19.77404706444894,
+      "duration_sigma": 0.21742214697728957,
+      "delta_bic": -0.5902605957231827,
+      "reason": "no significant trend (0.3 sigma, dBIC=-0.6)"
+    },
+    {
+      "variant": "eccentric_fast",
+      "db_dt": 0.04797033202825274,
+      "dt14_dt_min_yr": -3.68122835369884,
+      "dt14_dt_err_min_yr": 5.407267746188334,
+      "duration_sigma": 0.6807926898559432,
+      "delta_bic": -0.40796717107544533,
+      "reason": "no significant trend (0.5 sigma, dBIC=-0.4)"
+    },
+    {
+      "variant": "eccentric_slow",
+      "db_dt": -0.21655512898684212,
+      "dt14_dt_min_yr": 65.20456471650958,
+      "dt14_dt_err_min_yr": 7.887265139578825,
+      "duration_sigma": 8.26706894755049,
+      "delta_bic": 1.4541292548794986,
+      "reason": "no significant trend (1.5 sigma, dBIC=1.5)"
+    },
+    {
+      "variant": "without_57",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "1 sector(s) cover a transit; needs >= 2"
+    },
+    {
+      "variant": "without_84",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "1 sector(s) cover a transit; needs >= 2"
+    }
+  ],
+  "failed": [
+    "sap_flux",
+    "no_prior",
+    "eccentric_fast",
+    "without_57",
+    "without_84"
+  ],
+  "n_seasons": 2,
+  "two_epoch_note": "two epochs: either epoch controls the entire slope",
+  "survives": false,
+  "independent_reduction": null,
+  "pl_name": "TOI-6649 b",
+  "duration_cut": 3.0,
+  "segment_depths": [
+    {
+      "segment": 57,
+      "n_points": 69,
+      "depth": 0.0008397145556269248,
+      "depth_err": 9.256248852042733e-05,
+      "detected": true,
+      "depth_upper_3sigma": null,
+      "crowdsap": 0.99956238,
+      "flfrcsap": 0.91098052,
+      "oot_scatter": 0.000768881775954862
+    },
+    {
+      "segment": 84,
+      "n_points": 52,
+      "depth": 0.000889455572861575,
+      "depth_err": 0.00010453779112227154,
+      "detected": true,
+      "depth_upper_3sigma": null,
+      "crowdsap": 0.99961913,
+      "flfrcsap": 0.9114697,
+      "oot_scatter": 0.0007538327322301884
+    }
+  ],
+  "eclipsing_binary": {
+    "odd_even_sigma": 1.0511185028562395,
+    "secondary_depth": -0.0001913966305000514,
+    "secondary_sigma": -2.916428502890308
+  },
+  "manual_checks": [
+    "scattered light",
+    "pulsations",
+    "starspot crossings",
+    "blending"
+  ]
+}

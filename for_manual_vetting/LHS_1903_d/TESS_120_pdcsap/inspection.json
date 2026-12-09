@@ -1,0 +1,37 @@
+{
+  "pl_name": "LHS 1903 d",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/LHS_1903_d/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": -0.20849670178476426,
+  "db_dt_err": 0.11164309181554817,
+  "b_candidate": false,
+  "dt14_dt_min_yr": 13.168723295783217,
+  "dt14_dt_err_min_yr": 3.836801216849014,
+  "duration_sigma": 3.4322141157466777,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 2.7945170564004824,
+  "n_segments": 2,
+  "flags": [
+    "t0_offset",
+    "low_b"
+  ],
+  "segments": [
+    {
+      "segment": 20,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 47,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 60,
+      "mission": "TESS",
+      "transits_with_both_contacts": 0
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

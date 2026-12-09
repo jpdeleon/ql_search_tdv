@@ -1,0 +1,57 @@
+{
+  "pl_name": "TOI-2000 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/TOI-2000_b/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": -0.03401317743528422,
+  "db_dt_err": 0.016310629290691825,
+  "b_candidate": false,
+  "dt14_dt_min_yr": 7.476408400975552,
+  "dt14_dt_err_min_yr": 2.427234981289537,
+  "duration_sigma": 3.0802161548460787,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 4.664015150416704,
+  "n_segments": 7,
+  "flags": [
+    "excluded_sectors",
+    "contamination_varies"
+  ],
+  "segments": [
+    {
+      "segment": 36,
+      "mission": "TESS",
+      "transits_with_both_contacts": 8
+    },
+    {
+      "segment": 37,
+      "mission": "TESS",
+      "transits_with_both_contacts": 7
+    },
+    {
+      "segment": 38,
+      "mission": "TESS",
+      "transits_with_both_contacts": 9
+    },
+    {
+      "segment": 63,
+      "mission": "TESS",
+      "transits_with_both_contacts": 8
+    },
+    {
+      "segment": 64,
+      "mission": "TESS",
+      "transits_with_both_contacts": 8
+    },
+    {
+      "segment": 65,
+      "mission": "TESS",
+      "transits_with_both_contacts": 8
+    },
+    {
+      "segment": 90,
+      "mission": "TESS",
+      "transits_with_both_contacts": 8
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

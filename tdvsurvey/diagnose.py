@@ -31,6 +31,13 @@ PANELS = (
     ("depth", "depth_err", "depth"),
     ("dt0_min", "dt0_err_min", "timing offset (min)"),
 )
+# A segment is left out of the trend plot when its shape fit is unconstrained.
+# Display only: the trend fit itself is Quicklook's and is not changed here.
+MAX_B_ERR = 1.0  # larger than the whole physical range of b
+MAX_T14_ERR_FRACTION = 0.5  # of the catalog duration
+MAX_RP_RS_ERR_FRACTION = 0.5  # of the fitted radius ratio
+MAX_DT0_ERR_FRACTION = 1.0  # of the catalog duration
+ERROR_KEYS = ("b_err", "rp_rs_err", "t14_err_min", "dt0_err_min")
 
 
 def _centers(time: np.ndarray, saved: dict) -> np.ndarray:
@@ -93,13 +100,35 @@ def plot_folds(path: Path, time, flux, saved: dict) -> None:
     plt.close(figure)
 
 
+def _rejections(segment: dict, catalog_t14_min: float) -> list[str]:
+    value = {k: np.nan if segment[k] is None else segment[k] for k in segment}
+    if any(not value[k] > 0 for k in ERROR_KEYS):
+        return ["zero_error"]  # placeholder for a sector Quicklook excluded
+    checks = (
+        ("b_err", value["b_err"] > MAX_B_ERR),
+        ("t14_err", value["t14_err_min"] > MAX_T14_ERR_FRACTION * catalog_t14_min),
+        ("rp_rs_err", value["rp_rs_err"] > MAX_RP_RS_ERR_FRACTION * value["rp_rs"]),
+        ("dt0_err", value["dt0_err_min"] > MAX_DT0_ERR_FRACTION * catalog_t14_min),
+    )
+    return [name for name, failed in checks if failed]
+
+
+def plottable_segments(segments: list, catalog_t14_min: float) -> tuple[list, dict]:
+    """Segments with a constrained shape fit, and the reasons the others failed."""
+    reasons = {s["segment"]: _rejections(s, catalog_t14_min) for s in segments}
+    kept = [s for s in segments if not reasons[s["segment"]]]
+    return kept, {k: v for k, v in reasons.items() if v}
+
+
 def plot_trends(path: Path, saved: dict) -> None:
     fit = saved["fits"][saved["primary"]]
-    year = [2000 + (s["t_mid_bjd"] - 2451545.0) / 365.25 for s in fit["segments"]]
+    catalog_t14 = saved["spec"]["ephemeris"]["duration_d"] * 24 * 60
+    kept, dropped = plottable_segments(fit["segments"], catalog_t14)
+    year = [2000 + (s["t_mid_bjd"] - 2451545.0) / 365.25 for s in kept]
     figure, axes = plt.subplots(len(PANELS), 1, figsize=(7, 10), sharex=True)
     for axis, (value, error, label) in zip(axes, PANELS):
-        y = [np.nan if s[value] is None else s[value] for s in fit["segments"]]
-        e = [np.nan if s[error] is None else s[error] for s in fit["segments"]]
+        y = [np.nan if s[value] is None else s[value] for s in kept]
+        e = [np.nan if s[error] is None else s[error] for s in kept]
         axis.errorbar(year, y, yerr=e, fmt="o", color="black", capsize=2)
         axis.set_ylabel(label)
     axes[-1].set_xlabel("year")
@@ -108,6 +137,9 @@ def plot_trends(path: Path, saved: dict) -> None:
     if slope is not None and error is not None:
         title += f": dT14/dt = {slope:+.2f} ± {error:.2f} min/yr"
     axes[0].set_title(title)
+    if dropped:
+        listed = ", ".join(f"{k} ({'+'.join(v)})" for k, v in sorted(dropped.items()))
+        figure.text(0.01, 0.005, f"not plotted: {listed}", fontsize=7, wrap=True)
     figure.tight_layout()
     figure.savefig(path, dpi=130)
     plt.close(figure)

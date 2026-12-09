@@ -18,18 +18,21 @@ def light_set(
     starts=(0, 365, 730),
     shift=0.0,
     seed=1,
+    mission="TESS",
+    numbers=None,
     eph=EPH,
     a_rs=A_RS,
 ):
     rng = np.random.default_rng(seed)
     time = np.concatenate([2458000 + s + np.arange(0, 27, CADENCE) for s in starts])
     segments, flux = [], np.ones_like(time)
-    for number, start in enumerate(starts, start=1):
+    numbers = numbers or range(1, len(starts) + 1)
+    for number, start in zip(numbers, starts):
         sel = (time >= 2458000 + start) & (time < 2458000 + start + 27)
         b = b0 + db_dt * start / 365.25
         flux[sel] = engine.model_flux(time[sel], eph, a_rs, RP, b, CADENCE, shift=shift)
         segments.append(
-            engine.Segment(number, "TESS", time[sel].min(), time[sel].max())
+            engine.Segment(number, mission, time[sel].min(), time[sel].max())
         )
     flux = flux + rng.normal(0, noise, time.size)
     return engine.LightSet(time, flux, np.full(time.size, noise), tuple(segments))

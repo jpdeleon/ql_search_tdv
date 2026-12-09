@@ -1,0 +1,39 @@
+{
+  "pl_name": "TOI-4603 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/TOI-4603_b/TESS_200_pdcsap",
+  "fit": "published",
+  "db_dt": -1.8128195183080955,
+  "db_dt_err": 0.23604394632939008,
+  "b_candidate": false,
+  "dt14_dt_min_yr": 1280.373139671504,
+  "dt14_dt_err_min_yr": 129.79038673977266,
+  "duration_sigma": 9.86493046082549,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 58.28938364792648,
+  "n_segments": 3,
+  "flags": [
+    "excluded_sectors",
+    "t0_offset",
+    "short_baseline",
+    "depth_change"
+  ],
+  "segments": [
+    {
+      "segment": 71,
+      "mission": "TESS",
+      "transits_with_both_contacts": 4
+    },
+    {
+      "segment": 72,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 1751,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

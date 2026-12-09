@@ -247,5 +247,2360 @@
         "year": "2019"
       }
     ]
+  },
+  "HD 1397 b": {
+    "searched_utc": "2026-12-07T23:18:12+00:00",
+    "query": "(full:\"HD 1397 b\" OR full:\"HD1397b\" OR full:\"HD 1397\" OR full:\"TIC 394137592\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 10,
+    "references": [
+      {
+        "bibcode": "2026AJ....172..162V",
+        "title": "HD 715 b, a Warm Jupiter Orbiting a Massive Subgiant Discovered from a Single TESS Transit",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...705A...5N",
+        "title": "A homogeneous transit-timing-variation investigation of all TESS systems with a confirmed single-transiting planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025AJ....169..298E",
+        "title": "TOI-6695: A Pair of Near-resonant Massive Planets Observed with TESS from the WINE Survey",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2023A&A...670A..26T",
+        "title": "Occurrence rate of hot Jupiters orbiting red giant stars",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022arXiv220703019P",
+        "title": "Detection and characterization of planets orbiting oscillating red-giant stars with NASA's TESS mission",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022JATIS...8b7002R",
+        "title": "Asynchronous object-oriented approach to the automation of the 0.8-meter George Mason University campus telescope in Python",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2020MNRAS.496.4330D",
+        "title": "The Magellan/PFS Exoplanet Search: a 55-d period dense Neptune transiting the bright (V = 8.6) star HD 95338",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2020MNRAS.494.5872B",
+        "title": "Simultaneous TESS and NGTS transit observations of WASP-166 b",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2020MNRAS.494..750E",
+        "title": "Planet Hunters TESS I: TOI 813, a subgiant hosting a transiting Saturn-sized planet on an 84-day orbit",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2020MNRAS.492.1761L",
+        "title": "TOI-222: a single-transit TESS candidate revealed to be a 34-d eclipsing binary with CORALIE, EulerCam, and NGTS",
+        "year": "2020"
+      }
+    ]
+  },
+  "TOI-4603 b": {
+    "searched_utc": "2026-12-07T23:18:18+00:00",
+    "query": "(full:\"TOI-4603 b\" OR full:\"TOI-4603b\" OR full:\"TOI-4603\" OR full:\"TIC 437856897\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 4,
+    "references": [
+      {
+        "bibcode": "2026SciA...12f2618M",
+        "title": "Uncovering the rapidly evolving orbits of the dynamic TOI-201 system",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025ApJ...993...78S",
+        "title": "In Search of Decay: An Analysis of Transit Times of Hot Jupiters in Main-sequence and Post-main-sequence Systems",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...983L..42R",
+        "title": "From Misaligned Sub-Saturns to Aligned Brown Dwarfs: The Highest M<SUB>p</SUB>/M<SUB>*</SUB> Systems Exhibit Low Obliquities, Even around Hot Stars",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024MNRAS.533.2823H",
+        "title": "TOI-2490b - the most eccentric brown dwarf transiting in the brown dwarf desert",
+        "year": "2024"
+      }
+    ]
+  },
+  "KELT-9 b": {
+    "searched_utc": "2026-12-07T23:18:21+00:00",
+    "query": "(full:\"KELT-9 b\" OR full:\"KELT-9b\" OR full:\"KELT-9\" OR full:\"TIC 16740101\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 194,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261127589M",
+        "title": "The GAPS programme at TNG. LXXXIII. Orbital refinement and atmospheric investigation of TOI-1518 b (BD+66 1610 b)",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172..276S",
+        "title": "Evidence for an Extended Hydrogen Outflow on WASP-12 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261021705S",
+        "title": "WALTzER: Wide-band Atmospheric Laboratory for Transiting Exoplanet Research",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172..201Z",
+        "title": "Spin-Orbit Alignment of Two Neptune-size Planets Younger Than 500 Myr: TOI-560 b and TOI-5082 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261022338R",
+        "title": "Identifying deformed exoplanets with JWST and Ariel: A target selection metric for phase curve observations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026PASJ...78.1992W",
+        "title": "Discovery of an eccentric hot super-jupiter leaving the transiting geometry of the early-A-type star TOI-1355",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261004497S",
+        "title": "Stellar magnetic activity and rocky planets in cool dwarf stars",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261100378B",
+        "title": "HD 210058 b and BD+37 4838 b: A precessing eccentric hot Jupiter and a misaligned substellar companion around two A-type stars",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026NatAs..10.1323G",
+        "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026PASP..138i4403C",
+        "title": "Inhomogeneous Cloud Coverage and Altitude-dependent Heat Transport on the Hot-Jupiter NGTS-10 Ab from its Optical-to-infrared Phase Curve",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260909329D",
+        "title": "The future of high-resolution UV spectroscopy: Science with a UV \u00c9chelle spectrograph on the Habitable Worlds Observatory, or a dedicated mission",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260823678V",
+        "title": "WASP-12b Exhibits Persistent In-Transit H$\u03b1$ Absorption",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ARep...70..921S",
+        "title": "Subsolar Atmospheric Metallicity of Ultra-Hot Jupiter KELT-20 b Revealed by Non-LTE Kinetic Modelling",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172....9S",
+        "title": "HAT-P-70b through the Eyes of MAROON-X: Constraining Elemental Abundances of Metals and Insights on Atmosphere Dynamics",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...710A.368Y",
+        "title": "Towards Doppler eclipse mapping of hot Jupiters: An observational perspective on WASP-33 b with SPIRou",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...710A.297R",
+        "title": "Ariel stellar characterisation: IV. Fundamental parameters of 18 hot stars in the Ariel mission candidate sample",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260630743F",
+        "title": "Star-Planet Interactions: Observational Techniques and Methods",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...709A.153L",
+        "title": "Impact of stellar spots on the high-resolution transmission spectra of a giant planet around a Sun-like star",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..246B",
+        "title": "Revisiting the Orbital Dynamics of the Hot Jupiter WASP-12 b with New Transit Times",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..257S",
+        "title": "The First Dedicated Survey of Atmospheric Escape from Planets Orbiting F Stars",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ApJS..283....5K",
+        "title": "ExoClock Project. IV. A Homogeneous Catalog of 620 Updated Exoplanet Ephemerides",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...706A..75P",
+        "title": "TESS phase curve of ultra-hot Jupiter WASP-189 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171...81L",
+        "title": "PEPSI Investigation, Retrieval, and Atlas of Numerous Giant Atmospheres (PIRANGA). II. Phase-resolved Cross-correlation Transmission Spectroscopy of KELT-20b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171...89G",
+        "title": "Revisiting the Atmosphere of HAT-P-70b with CARMENES High-resolution Transmission Spectroscopy",
+        "year": "2026"
+      }
+    ]
+  },
+  "TOI-6041 b": {
+    "searched_utc": "2026-12-07T23:18:23+00:00",
+    "query": "(full:\"TOI-6041 b\" OR full:\"TOI-6041b\" OR full:\"TOI-6041\" OR full:\"TIC 192415680\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 2,
+    "references": [
+      {
+        "bibcode": "2026A&A...707A.134H",
+        "title": "Giant Outer Transiting Exoplanet Mass (GOT'EM) survey: VII. TOI-6041: A multi-planet system including a warm Neptune exhibiting strong transit-timing variations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2021MNRAS.501.4669E",
+        "title": "Planet Hunters TESS II: findings from the first two years of TESS",
+        "year": "2021"
+      }
+    ]
+  },
+  "HD 219134 c": {
+    "searched_utc": "2026-12-07T23:18:25+00:00",
+    "query": "(full:\"HD 219134 c\" OR full:\"HD219134c\" OR full:\"HD 219134\" OR full:\"TIC 283722336\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 78,
+    "references": [
+      {
+        "bibcode": "2026arXiv261108824N",
+        "title": "Interferometric survey of stellar parameters. Reliable methodology for a direct measurement of the angular diameter in exoplanet host stars",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261104039U",
+        "title": "Precision Requirements for Robust Small Planet Classification",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261105963L",
+        "title": "Orbital Architecture of Super-Earth-Cold-Jupiter Systems from Transit Duration Ratios",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261008922E",
+        "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261021705S",
+        "title": "WALTzER: Wide-band Atmospheric Laboratory for Transiting Exoplanet Research",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026MNRAS.551g1486B",
+        "title": "Three new exoplanet systems from the Dispersed Matter Planet Project",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260818172E",
+        "title": "Astro-Hunters: Machine Learning for Exoplanet Transit Detection in TESS Photometry",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260804109D",
+        "title": "Breaking the brightness barrier: JWST/NIRCam DHS spectroscopy for high-precision time-series observations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172...72L",
+        "title": "TESS Planets in Known Radial-velocity Cold Jupiter Systems: Hot Super-Earth Occurrence is Enhanced by Cold Jupiters",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026SPIE14145E..0MD",
+        "title": "Breaking the brightness barrier: JWST/NIRCam DHS spectroscopy for high-precision time-series observations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260623103G",
+        "title": "A decade of monitoring the HIP 41378's planetary system",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392..271W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392l2348W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025AJ....170..287V",
+        "title": "ExoMiner++: Enhanced Transit Classification and a New Vetting Catalog for 2-minute TESS Data",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...702A.211L",
+        "title": "Transit timing variations in HIP 41378: CHEOPS and TESS confirm a non-transiting sixth planet in the system",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...989..224L",
+        "title": "The Gap\u2500Giant Association: Are Planets Hiding in the Gaps?",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...699A.100D",
+        "title": "The Gaia spectroscopic catalogue of exoplanets and host stars",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024AJ....168..119D",
+        "title": "Assessing Exoplanetary System Architectures with DYNAMITE Including Observational Upper Limits",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...688A.192V",
+        "title": "New ephemerides and detection of transit-timing variations in the K2-138 system using high-precision CHEOPS photometry",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167..239K",
+        "title": "A Perfect Tidal Storm: HD 104067 Planetary Architecture Creating an Incandescent World",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167...54C",
+        "title": "TESS Hunt for Young and Maturing Exoplanets (THYME). XI. An Earth-sized Planet Orbiting a Nearby, Solar-like Host in the 400 Myr Ursa Major Moving Group",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024arXiv240213931K",
+        "title": "Planetary atmospheres Through Time: Effects of Mass Loss and Thermal Evolution",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024PhDT.........3M",
+        "title": "Exoplanets Prediction in Multi-Planetary Systems and Determining the Correlation Between the Parameters of Planets and Host Stars Using Artificial Intelligence",
+        "year": "2024"
+      }
+    ]
+  },
+  "HD 108236 f": {
+    "searched_utc": "2026-12-07T23:18:27+00:00",
+    "query": "(full:\"HD 108236 f\" OR full:\"HD108236f\" OR full:\"HD 108236\" OR full:\"TIC 260647166\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 14,
+    "references": [
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260924645B",
+        "title": "Transit timing variation",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ApJS..285...31N",
+        "title": "Transit-timing Variations in TESS: A Catalog from the First 5 yr",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392..271W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392l2348W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2023MNRAS.523.3090T",
+        "title": "TESS and CHEOPS discover two warm sub-Neptunes transiting the bright K-dwarf HD 15906",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022A&A...668A.117H",
+        "title": "Characterization of the HD 108236 system with CHEOPS and TESS Confirmation of a fifth transiting planet",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022A&A...667A...1S",
+        "title": "The HD 93963 A transiting system: A 1.04 d super-Earth and a 3.65 d sub-Neptune discovered by TESS and CHEOPS",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022A&A...664A.156O",
+        "title": "Uncovering the true periods of the young sub-Neptunes orbiting TOI-2076",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022AJ....164...27W",
+        "title": "Transit Timing Variations for AU Microscopii b and c",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022AJ....163..293T",
+        "title": "The TESS-Keck Survey. XI. Mass Measurements for Four Transiting Sub-Neptunes Orbiting K Dwarf TOI-1246",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022MNRAS.511.1043W",
+        "title": "A pair of sub-Neptunes transiting the bright K-dwarf TOI-1064 characterized with CHEOPS",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021AJ....161...85D",
+        "title": "TESS Discovery of a Super-Earth and Three Sub-Neptunes Hosted by the Bright, Sun-like Star HD 108236",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021A&A...646A.157B",
+        "title": "CHEOPS observations of the HD 108236 planetary system: a fifth planet, improved ephemerides, and planetary radii",
+        "year": "2021"
+      }
+    ]
+  },
+  "HD 80653 b": {
+    "searched_utc": "2026-12-07T23:18:32+00:00",
+    "query": "(full:\"HD 80653 b\" OR full:\"HD80653b\" OR full:\"HD 80653\" OR full:\"TIC 55315929\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 6,
+    "references": [
+      {
+        "bibcode": "2026arXiv260926874C",
+        "title": "Revealing the Shiny Nature of Lava Worlds: Small Planet Phase Curves with TESS",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...713A.140N",
+        "title": "Refined parameters, formation, and dynamical stability of the wild exoplanet system K2-312\u2261HD 80653",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2021ApJ...919...26U",
+        "title": "Radius and Mass Distribution of Ultra-short-period Planets",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021AJ....162...62D",
+        "title": "TKS X: Confirmation of TOI-1444b and a Comparative Analysis of the Ultra-short-period Planets with Hot Neptunes",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2020A&A...633A.133F",
+        "title": "An ultra-short period rocky super-Earth orbiting the G2-star HD 80653",
+        "year": "2020"
+      }
+    ]
+  },
+  "WASP-84 c": {
+    "searched_utc": "2026-12-07T23:18:37+00:00",
+    "query": "(full:\"WASP-84 c\" OR full:\"WASP-84c\" OR full:\"WASP-84\" OR full:\"TIC 350293646\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 25,
+    "references": [
+      {
+        "bibcode": "2026MNRAS.552g1624K",
+        "title": "Flyby-induced high-eccentricity migration and the prevalence of hot Jupiters in M67",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261028533Y",
+        "title": "TOI-3686: A Hot Jupiter and Sub-Neptune In A 2:1 Mean-Motion Resonance",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260924645B",
+        "title": "Transit timing variation",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172..183S",
+        "title": "The Occurrence Rate of Nearby Planetary Companions to Hot Jupiters",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260926894G",
+        "title": "JWST and HST Confirm Transit Timing Variations for the Ultra-Hot Jupiter TOI-2109 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025ApJ...991..206Z",
+        "title": "The Formation of Ultra-short-period Planets under the Influence of the Nearby Planetary Companions",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...987...30M",
+        "title": "Three-dimensional Orbital Architectures and Detectability of Adjacent Companions to Hot Jupiters",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169..189R",
+        "title": "Evidence for Primordial Alignment II: Insights from Stellar Obliquity Measurements for Hot Jupiters in Compact Multiplanet Systems",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...981..106M",
+        "title": "A Planet Candidate Orbiting near the Hot Jupiter TOI-2818 b Inferred through Transit Timing",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169...91M",
+        "title": "Eight New Candidate Multiplanet Systems among TESS Objects of Interest",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...694A..15B",
+        "title": "KOBE-1: The first planetary system from the KOBE survey: Two planets likely residing in the sub-Neptune mass regime around a late K-dwarf",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...693A.144G",
+        "title": "Discovery of a cold giant planet and mass measurement of a hot super-Earth in the multi-planetary system WASP-132",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024A&A...692A.254H",
+        "title": "Hints of a close outer companion to the ultra-hot Jupiter TOI-2109 b",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...689A..52B",
+        "title": "Characterisation of the warm-Jupiter TOI-1130 system with CHEOPS and a photo-dynamical approach",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024MNRAS.532.4752D",
+        "title": "The SHERLOCK pipeline: new exoplanet candidates in the WASP-16, HAT-P-27, HAT-P-26, and TOI-2411 systems",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024ApJ...971L..28K",
+        "title": "TOI-1408: Discovery and Photodynamical Modeling of a Small Inner Companion to a Hot Jupiter Revealed by Transit Timing Variations",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167...48M",
+        "title": "Signs of Similar Stellar Obliquity Distributions for Hot and Warm Jupiters Orbiting Cool Stars",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023MNRAS.524.1113S",
+        "title": "TESS spots a mini-neptune interior to a hot saturn in the TOI-2000 system",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2023AJ....165...82J",
+        "title": "Statistical Analysis of the Dearth of Super-eccentric Jupiters in the Kepler Sample",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2021AcA....71...25B",
+        "title": "Massive Search for Spot- and Facula-Crossing Events in 1598 Exoplanetary Transit Light Curves",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2018haex.bookE...2T",
+        "title": "The Rossiter-McLaughlin Effect in Exoplanet Research",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2017AJ....153..136S",
+        "title": "Accurate Empirical Radii and Masses of Planets and Their Host Stars with Gaia Parallaxes",
+        "year": "2017"
+      },
+      {
+        "bibcode": "2016A&A...591A..55M",
+        "title": "Five transiting hot Jupiters discovered using WASP-South, Euler, and TRAPPIST: WASP-119 b, WASP-124 b, WASP-126 b, WASP-129 b, and WASP-133 b",
+        "year": "2016"
+      },
+      {
+        "bibcode": "2015ApJ...806...97K",
+        "title": "Polarization in Exoplanetary Systems Caused by Transits, Grazing Transits, and Starspots",
+        "year": "2015"
+      },
+      {
+        "bibcode": "2014MNRAS.445.1114A",
+        "title": "Three newly discovered sub-Jupiter-mass planets: WASP-69b and WASP-84b transit active K dwarfs and WASP-70Ab transits the evolved primary of a G4+K3 binary",
+        "year": "2014"
+      }
+    ]
+  },
+  "TOI-4640 b": {
+    "searched_utc": "2026-12-07T23:18:39+00:00",
+    "query": "(full:\"TOI-4640 b\" OR full:\"TOI-4640b\" OR full:\"TOI-4640\" OR full:\"TIC 337216118\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 0,
+    "references": []
+  },
+  "Kepler-210 c": {
+    "searched_utc": "2026-12-07T23:18:43+00:00",
+    "query": "(full:\"Kepler-210 c\" OR full:\"Kepler-210c\" OR full:\"Kepler-210\" OR full:\"TIC 63283780\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 9,
+    "references": [
+      {
+        "bibcode": "2026arXiv261127522P",
+        "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260631617I",
+        "title": "Magnetic activity in cool stars: manifestations and relevance to exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025A&A...702A.227Z",
+        "title": "Extracting starspot structures from exoplanet transit photometry",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2022ApJ...940..132V",
+        "title": "Stellar Obliquity from Spot Transit Mapping of Kepler-210",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021AJ....162...91E",
+        "title": "Detection of Aerosols at Microbar Pressures in an Exoplanet Atmosphere",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2019ApJS..244...39F",
+        "title": "PEXO: A Global Modeling Framework for Nanosecond Timing, Microarcsecond Astrometry, and \u03bcm s<SUP>-1</SUP> Radial Velocities",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2018AJ....155..206A",
+        "title": "Systematic Search for Rings around Kepler Planet Candidates: Constraints on Ring Size and Occurrence Rate",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2014ApJ...794..133S",
+        "title": "Statistical Eclipses of Close-in Kepler Sub-Saturns",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2014A&A...564A..33I",
+        "title": "Kepler-210: An active star with at least two planets",
+        "year": "2014"
+      }
+    ]
+  },
+  "K2-291 b": {
+    "searched_utc": "2026-12-07T23:18:48+00:00",
+    "query": "(full:\"K2-291 b\" OR full:\"K2-291b\" OR full:\"K2-291\" OR full:\"TIC 27039476\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 6,
+    "references": [
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025arXiv250619898C",
+        "title": "Exoplanet exploration in the context of the PLATO mission: From detection to population studies",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJS..278...52H",
+        "title": "Planet Masses, Radii, and Orbits from NASA's K2 Mission",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2022MNRAS.517.3132R",
+        "title": "Forming iron-rich planets with giant impacts",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021AJ....162...62D",
+        "title": "TKS X: Confirmation of TOI-1444b and a Comparative Analysis of the Ultra-short-period Planets with Hot Neptunes",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2019AJ....157..116K",
+        "title": "K2-291b: A Rocky Super-Earth in a 2.2 day Orbit",
+        "year": "2019"
+      }
+    ]
+  },
+  "Kepler-693 b": {
+    "searched_utc": "2026-12-07T23:18:50+00:00",
+    "query": "(full:\"Kepler-693 b\" OR full:\"Kepler-693b\" OR full:\"Kepler-693\" OR full:\"TIC 237159318\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 15,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ApJ..1011L..60Y",
+        "title": "A TESS Disappearing Act: The Vanishing Transits of TOI-2535 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026SciA...12f2618M",
+        "title": "Uncovering the rapidly evolving orbits of the dynamic TOI-201 system",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024MNRAS.527.7203Z",
+        "title": "Sweeping secular resonances and giant planet inclinations in transition discs",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023AJ....165..236M",
+        "title": "Transit Depth Variations Reveal TOI-216 b to be a Super-puff",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022AJ....164...42J",
+        "title": "TESS Observations of Kepler Systems with Transit Timing Variations",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021AJ....162..166M",
+        "title": "Evidence for a Nondichotomous Solution to the Kepler Dichotomy: Mutual Inclinations of Kepler Planetary Systems from Transit Duration Variations",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021MNRAS.505.1293S",
+        "title": "Systematic search for long-term transit duration changes in Kepler transiting planets",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021AJ....161..200J",
+        "title": "Observable Predictions from Perturber-coupled High-eccentricity Tidal Migration of Warm Jupiters",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2020AJ....160..149D",
+        "title": "Multiple Explanations for the Single Transit of KIC 5951458 Based on Radial Velocity Measurements Extracted with a Novel Matched-template Technique",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2020AJ....159..223D",
+        "title": "Robustly Detecting Changes in Warm Jupiters' Transit Impact Parameters",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2020AJ....159..120L",
+        "title": "It Takes Two Planets in Resonance to Tango around K2-146",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2019AJ....157..171K",
+        "title": "Visual Analysis and Demographics of Kepler  Transit Timing Variations",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2019AJ....157..166J",
+        "title": "The Origin of Kepler-419b: A Path to Tidal Migration Via Four-body Secular Interactions",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2017AJ....154...64M",
+        "title": "Eccentric Companions to Kepler-448b and Kepler-693b: Clues to the Formation of Warm Jupiters",
+        "year": "2017"
+      }
+    ]
+  },
+  "TOI-620 b": {
+    "searched_utc": "2026-12-07T23:18:51+00:00",
+    "query": "(full:\"TOI-620 b\" OR full:\"TOI-620b\" OR full:\"TOI-620\" OR full:\"TIC 296739893\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 6,
+    "references": [
+      {
+        "bibcode": "2026A&A...705A...5N",
+        "title": "A homogeneous transit-timing-variation investigation of all TESS systems with a confirmed single-transiting planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025MNRAS.540.1909S",
+        "title": "TOI-6478 b: a cold underdense Neptune transiting a fully convective M dwarf from the thick disc",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024AJ....168..177C",
+        "title": "Detecting Exoplanet Transits with the Next Generation of X-Ray Telescopes",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024ApJS..271...48G",
+        "title": "Metallicities and Refined Stellar Parameters for 52 Cool Dwarfs with Transiting Planets and Planet Candidates",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023A&A...677A..38B",
+        "title": "TOI-2084 b and TOI-4184 b: Two new sub-Neptunes around M dwarf stars",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022AJ....163..269R",
+        "title": "A Close-in Puffy Neptune with Hidden Friends: The Enigma of TOI 620",
+        "year": "2022"
+      }
+    ]
+  },
+  "K2-370 b": {
+    "searched_utc": "2026-12-07T23:18:53+00:00",
+    "query": "(full:\"K2-370 b\" OR full:\"K2-370b\" OR full:\"K2-370\" OR full:\"TIC 456945304\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 1,
+    "references": [
+      {
+        "bibcode": "2022AJ....163..244C",
+        "title": "Scaling K2. V. Statistical Validation of 60 New Exoplanets From K2 Campaigns 2\u250018",
+        "year": "2022"
+      }
+    ]
+  },
+  "L 98-59 d": {
+    "searched_utc": "2026-12-07T23:19:05+00:00",
+    "query": "(full:\"L 98-59 d\" OR full:\"L98-59d\" OR full:\"L 98-59\" OR full:\"TIC 307210830\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 83,
+    "references": [
+      {
+        "bibcode": "2026arXiv261127522P",
+        "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172..251P",
+        "title": "Characterization of the Compact Multiplanet System TOI-789: Validation of Three Terrestrial Planets, Dynamical Characterization, and Detection of a Fourth Temperate Candidate",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261121758F",
+        "title": "NEMESIS: Exoplanet TraNsit SurvEy of Nearby M-dwarfs in TESS FFIS II - 262 Transiting Planet Candidates from the TESS Primary Mission",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261028575T",
+        "title": "A sub-Earth-sized TESS planet candidate in the nearby M-dwarf binary GJ 774, most likely orbiting GJ 774 A (TIC 351339274)",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260935747C",
+        "title": "A temperate sub-Neptune transiting the M4 Dwarf TOI-210 identified by NIRPS and TESS -- Uncovering hidden M-dwarf planetary systems in the near-infrared",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260924645B",
+        "title": "Transit timing variation",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260930552Z",
+        "title": "Hot Rocks Survey VI: An anomalously hot dayside for the rocky planet GJ 357 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...393..998C",
+        "title": "Helium escaping from the atmosphere of a nearby rocky exoplanet orbiting in a habitable zone",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260937722R",
+        "title": "Detecting atmospheres in the presence of stellar contamination: an empirically calibrated framework applied to four JWST/NIRSpec PRISM transits of TRAPPIST-1c",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260917792S",
+        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260904887T",
+        "title": "Habitable-zone Earths at the detection frontier: Measured completeness and false-alarm rate of a transit pipeline for the PLATO M-dwarf sample",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026LRCA...12....6B",
+        "title": "Computational challenges in exoplanet atmospheric retrieval",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ApJ..1005...43W",
+        "title": "Planet-induced Stellar Flare Candidates from the TESS Mission",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260723781T",
+        "title": "A uniform transit survey of 461 ExoFOP M-dwarf TOI hosts: Follow-up prioritization and new transit candidates",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...711A.198H",
+        "title": "The small transiting planet population revealed by ESPRESSO with extreme precision radial velocities",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172...66M",
+        "title": "KRONOS I: The 1\u25002.8 \u03bcm JWST Transmission Spectrum of the 23 Myr V1298 Tau c",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026PSJ.....7..145K",
+        "title": "Mars as an Exoplanet: Lessons from a Planet at the Edge of Habitability",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..354B",
+        "title": "Methane on the Temperate Exo-Saturn TOI-199 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...710A.352T",
+        "title": "At the stellar noise frontier: A transit survey of 121 TESS M3-M6 dwarfs",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ApJ..1003L..45M",
+        "title": "A Panchromatic JWST Spectrum of a Giant Starspot on the Fully Convective M Dwarf TOI-3884",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..274M",
+        "title": "JWST COMPASS: A NIRSpec G395H Transmission Spectrum of Radius Valley Dweller TOI-260 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...708A..81P",
+        "title": "Densities of small planets around the M dwarfs TOI-4336 A and TOI-4342 with ESPRESSO: Three sub-Neptunes, one super-Earth, and a Neptune-mass candidate",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026MNRAS.547ag367J",
+        "title": "Multicolour validation of two temperate mini-Neptunes around M-dwarf habitable zones",
+        "year": "2026"
+      }
+    ]
+  },
+  "WASP-132 c": {
+    "searched_utc": "2026-12-07T23:19:08+00:00",
+    "query": "(full:\"WASP-132 c\" OR full:\"WASP-132c\" OR full:\"WASP-132\" OR full:\"TIC 127530399\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 31,
+    "references": [
+      {
+        "bibcode": "2026AJ....172..287L",
+        "title": "Discovery and Characterization of the TOI-4468 Planetary System: A Transiting Hot Jupiter with a Lone Nearby Outer Companion",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261105963L",
+        "title": "Orbital Architecture of Super-Earth-Cold-Jupiter Systems from Transit Duration Ratios",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261028533Y",
+        "title": "TOI-3686: A Hot Jupiter and Sub-Neptune In A 2:1 Mean-Motion Resonance",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260924645B",
+        "title": "Transit timing variation",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172..183S",
+        "title": "The Occurrence Rate of Nearby Planetary Companions to Hot Jupiters",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...713A..22M",
+        "title": "The GAPS programme at TNG: LXXVI. TOI-1533: A compact system hosting a super-Neptune-mass pair with disparate radii",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260926894G",
+        "title": "JWST and HST Confirm Transit Timing Variations for the Ultra-Hot Jupiter TOI-2109 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026SciA...12f2618M",
+        "title": "Uncovering the rapidly evolving orbits of the dynamic TOI-201 system",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025ApJ...991..206Z",
+        "title": "The Formation of Ultra-short-period Planets under the Influence of the Nearby Planetary Companions",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...700A.118F",
+        "title": "Three hot Jupiters transiting K-dwarfs with significant heavy element masses",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...987...30M",
+        "title": "Three-dimensional Orbital Architectures and Detectability of Adjacent Companions to Hot Jupiters",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169..189R",
+        "title": "Evidence for Primordial Alignment II: Insights from Stellar Obliquity Measurements for Hot Jupiters in Compact Multiplanet Systems",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...981..106M",
+        "title": "A Planet Candidate Orbiting near the Hot Jupiter TOI-2818 b Inferred through Transit Timing",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169...91M",
+        "title": "Eight New Candidate Multiplanet Systems among TESS Objects of Interest",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...693A.144G",
+        "title": "Discovery of a cold giant planet and mass measurement of a hot super-Earth in the multi-planetary system WASP-132",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024A&A...692A.254H",
+        "title": "Hints of a close outer companion to the ultra-hot Jupiter TOI-2109 b",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024MNRAS.534..843G",
+        "title": "Do anomalously dense hot Jupiters orbit stealth binary stars?",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...689A..52B",
+        "title": "Characterisation of the warm-Jupiter TOI-1130 system with CHEOPS and a photo-dynamical approach",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024ApJ...971L..28K",
+        "title": "TOI-1408: Discovery and Photodynamical Modeling of a Small Inner Companion to a Hot Jupiter Revealed by Transit Timing Variations",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024MNRAS.530.3934H",
+        "title": "Dynamical instabilities in post-disc evolution: hot Jupiters left isolated",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...684L..17M",
+        "title": "Orbital obliquity of the young planet TOI-5398 b and the evolutionary history of the system",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...682A.129M",
+        "title": "The GAPS programme at TNG. XLIX. TOI-5398, the youngest compact multi-planet system composed of an inner sub-Neptune and an outer warm Saturn",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023MNRAS.524.1113S",
+        "title": "TESS spots a mini-neptune interior to a hot saturn in the TOI-2000 system",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2023A&A...675A.115K",
+        "title": "TOI-1130: A photodynamical analysis of a hot Jupiter in resonance with an inner low-mass planet",
+        "year": "2023"
+      }
+    ]
+  },
+  "TOI-6649 b": {
+    "searched_utc": "2026-12-07T23:19:09+00:00",
+    "query": "(full:\"TOI-6649 b\" OR full:\"TOI-6649b\" OR full:\"TOI-6649\" OR full:\"TIC 258940847\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 1,
+    "references": [
+      {
+        "bibcode": "2026arXiv261008584H",
+        "title": "SOPHIE and TESS characterization of fourteen TESS Objects of Interest: nine planetary systems and five low-mass stellar companions",
+        "year": "2026"
+      }
+    ]
+  },
+  "KOI-319 b": {
+    "searched_utc": "2026-12-07T23:19:11+00:00",
+    "query": "(full:\"KOI-319 b\" OR full:\"KOI-319b\" OR full:\"KOI-319\" OR full:\"TIC 159303995\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 6,
+    "references": [
+      {
+        "bibcode": "2020AJ....159..223D",
+        "title": "Robustly Detecting Changes in Warm Jupiters' Transit Impact Parameters",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2019NewAR..84.....N",
+        "title": "How to find a planet from transit variations",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2019NewAR..8401507N",
+        "title": "How to find a planet from transit variations",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2019AJ....157...61V",
+        "title": "The Orbital Eccentricity of Small Planet Systems",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2014ApJ...790...31N",
+        "title": "Photo-dynamical Analysis of Three Kepler Objects of Interest with Significant Transit Timing Variations",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2013ApJ...774..156J",
+        "title": "A Systematic Search for Trojan Planets in the Kepler Data",
+        "year": "2013"
+      }
+    ]
+  },
+  "Kepler-1519 b": {
+    "searched_utc": "2026-12-07T23:19:14+00:00",
+    "query": "(full:\"Kepler-1519 b\" OR full:\"Kepler-1519b\" OR full:\"Kepler-1519\" OR full:\"TIC 351191596\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 2,
+    "references": [
+      {
+        "bibcode": "2026ApJS..283...51Y",
+        "title": "The democratic detrender: Ensemble-based Removal of the Nuisance Signal in Stellar Time-series Photometry",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2022LPICo2687.3046H",
+        "title": "A Catalog of Habitable Zone Exoplanets",
+        "year": "2022"
+      }
+    ]
+  },
+  "TOI-2094 b": {
+    "searched_utc": "2026-12-07T23:19:15+00:00",
+    "query": "(full:\"TOI-2094 b\" OR full:\"TOI-2094b\" OR full:\"TOI-2094\" OR full:\"TIC 356016119\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 2,
+    "references": [
+      {
+        "bibcode": "2026MNRAS.547ag367J",
+        "title": "Multicolour validation of two temperate mini-Neptunes around M-dwarf habitable zones",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025NatAs...9.1007K",
+        "title": "Near-circular orbits for planets with Earth-like sizes and instellations around M and K dwarf stars",
+        "year": "2025"
+      }
+    ]
+  },
+  "HD 20329 b": {
+    "searched_utc": "2026-12-07T23:19:16+00:00",
+    "query": "(full:\"HD 20329 b\" OR full:\"HD20329b\" OR full:\"HD 20329\" OR full:\"TIC 333657795\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 8,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260926874C",
+        "title": "Revealing the Shiny Nature of Lava Worlds: Small Planet Phase Curves with TESS",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260938449M",
+        "title": "Space Journey Beyond Earth: Exploring the properties of exoplanets and multi-planetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ApJ..1005L..77C",
+        "title": "Evidence for an Atmosphere on the Ultra-short-period Super-Earth HD 3167 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024AJ....167..233H",
+        "title": "Identification of the Top TESS Objects of Interest for Atmospheric Characterization of Transiting Exoplanets with JWST",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167..153R",
+        "title": "The TESS-Keck Survey. XII. A Dense 1.8 R <SUB>\u2295</SUB> Ultra-short-period Planet Possibly Clinging to a High-mean-molecular-weight Atmosphere after the First Gigayear",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2022A&A...668A.158M",
+        "title": "HD 20329b: An ultra-short-period planet around a solar-type star found by TESS",
+        "year": "2022"
+      }
+    ]
+  },
+  "Kepler-1050 c": {
+    "searched_utc": "2026-12-07T23:19:19+00:00",
+    "query": "(full:\"Kepler-1050 c\" OR full:\"Kepler-1050c\" OR full:\"Kepler-1050\" OR full:\"TIC 48216453\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 1,
+    "references": [
+      {
+        "bibcode": "2025arXiv250619898C",
+        "title": "Exoplanet exploration in the context of the PLATO mission: From detection to population studies",
+        "year": "2025"
+      }
+    ]
+  },
+  "HD 219134 b": {
+    "searched_utc": "2026-12-07T23:19:20+00:00",
+    "query": "(full:\"HD 219134 b\" OR full:\"HD219134b\" OR full:\"HD 219134\" OR full:\"TIC 283722336\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 84,
+    "references": [
+      {
+        "bibcode": "2026arXiv261108824N",
+        "title": "Interferometric survey of stellar parameters. Reliable methodology for a direct measurement of the angular diameter in exoplanet host stars",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261104039U",
+        "title": "Precision Requirements for Robust Small Planet Classification",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261105963L",
+        "title": "Orbital Architecture of Super-Earth-Cold-Jupiter Systems from Transit Duration Ratios",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261008922E",
+        "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261021705S",
+        "title": "WALTzER: Wide-band Atmospheric Laboratory for Transiting Exoplanet Research",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026MNRAS.551g1486B",
+        "title": "Three new exoplanet systems from the Dispersed Matter Planet Project",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260818172E",
+        "title": "Astro-Hunters: Machine Learning for Exoplanet Transit Detection in TESS Photometry",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260804109D",
+        "title": "Breaking the brightness barrier: JWST/NIRCam DHS spectroscopy for high-precision time-series observations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172...72L",
+        "title": "TESS Planets in Known Radial-velocity Cold Jupiter Systems: Hot Super-Earth Occurrence is Enhanced by Cold Jupiters",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026SPIE14145E..0MD",
+        "title": "Breaking the brightness barrier: JWST/NIRCam DHS spectroscopy for high-precision time-series observations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260623103G",
+        "title": "A decade of monitoring the HIP 41378's planetary system",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392..271W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392l2348W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025AJ....170..287V",
+        "title": "ExoMiner++: Enhanced Transit Classification and a New Vetting Catalog for 2-minute TESS Data",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...702A.211L",
+        "title": "Transit timing variations in HIP 41378: CHEOPS and TESS confirm a non-transiting sixth planet in the system",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...989..224L",
+        "title": "The Gap\u2500Giant Association: Are Planets Hiding in the Gaps?",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...699A.100D",
+        "title": "The Gaia spectroscopic catalogue of exoplanets and host stars",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024AJ....168..119D",
+        "title": "Assessing Exoplanetary System Architectures with DYNAMITE Including Observational Upper Limits",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...688A.192V",
+        "title": "New ephemerides and detection of transit-timing variations in the K2-138 system using high-precision CHEOPS photometry",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167..239K",
+        "title": "A Perfect Tidal Storm: HD 104067 Planetary Architecture Creating an Incandescent World",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167...54C",
+        "title": "TESS Hunt for Young and Maturing Exoplanets (THYME). XI. An Earth-sized Planet Orbiting a Nearby, Solar-like Host in the 400 Myr Ursa Major Moving Group",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024arXiv240213931K",
+        "title": "Planetary atmospheres Through Time: Effects of Mass Loss and Thermal Evolution",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024PhDT.........3M",
+        "title": "Exoplanets Prediction in Multi-Planetary Systems and Determining the Correlation Between the Parameters of Planets and Host Stars Using Artificial Intelligence",
+        "year": "2024"
+      }
+    ]
+  },
+  "Kepler-1423 b": {
+    "searched_utc": "2026-12-07T23:19:23+00:00",
+    "query": "(full:\"Kepler-1423 b\" OR full:\"Kepler-1423b\" OR full:\"Kepler-1423\" OR full:\"TIC 121599740\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 0,
+    "references": []
+  },
+  "Kepler-265 d": {
+    "searched_utc": "2026-12-07T23:19:26+00:00",
+    "query": "(full:\"Kepler-265 d\" OR full:\"Kepler-265d\" OR full:\"Kepler-265\" OR full:\"TIC 122445076\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 4,
+    "references": [
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260618932Y",
+        "title": "TransitNet: A Compact Attention-Augmented Deep Learning Framework for Low-SNR Transit Blind Searches",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024PhDT.........3M",
+        "title": "Exoplanets Prediction in Multi-Planetary Systems and Determining the Correlation Between the Parameters of Planets and Host Stars Using Artificial Intelligence",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023ASPC..534..863W",
+        "title": "Architectures of Compact Multi-Planet Systems: Diversity and Uniformity",
+        "year": "2023"
+      }
+    ]
+  },
+  "Kepler-59 c": {
+    "searched_utc": "2026-12-07T23:19:32+00:00",
+    "query": "(full:\"Kepler-59 c\" OR full:\"Kepler-59c\" OR full:\"Kepler-59\" OR full:\"TIC 158393923\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 6,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025AJ....169...90O",
+        "title": "Planetary Mass Determinations from a Simplified Photodynamical Model\u2014Application to the Complete Kepler Dataset",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2020MNRAS.491.5238S",
+        "title": "A super-Earth and a mini-Neptune around Kepler-59",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2018ApJS..234....9O",
+        "title": "A Spectral Approach to Transit Timing Variations",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2014A&A...566A.103L",
+        "title": "High-resolution imaging of Kepler planet host candidates. A comprehensive comparison of different techniques",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2013MNRAS.428.1077S",
+        "title": "Transit timing observations from Kepler - VII. Confirmation of 27 planets in 13 multiplanet systems via transit timing variations and orbital stability",
+        "year": "2013"
+      }
+    ]
+  },
+  "Kepler-1626 b": {
+    "searched_utc": "2026-12-07T23:19:38+00:00",
+    "query": "(full:\"Kepler-1626 b\" OR full:\"Kepler-1626b\" OR full:\"Kepler-1626\" OR full:\"TIC 184559893\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 0,
+    "references": []
+  },
+  "Kepler-1854 b": {
+    "searched_utc": "2026-12-07T23:19:40+00:00",
+    "query": "(full:\"Kepler-1854 b\" OR full:\"Kepler-1854b\" OR full:\"Kepler-1854\" OR full:\"TIC 120825566\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 0,
+    "references": []
+  },
+  "TOI-421 c": {
+    "searched_utc": "2026-12-07T23:19:43+00:00",
+    "query": "(full:\"TOI-421 c\" OR full:\"TOI-421c\" OR full:\"TOI-421\" OR full:\"TIC 94986319\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 29,
+    "references": [
+      {
+        "bibcode": "2026A&A...715A.179T",
+        "title": "Companion architectures of sub-Saturns: Distinct migration pathways across the Neptunian landscape",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026ApJ..1012L...8A",
+        "title": "Stellar Flares Rather than High T<SUB>int</SUB> as Possible Cause for the Missing Methane in Young Exoplanets: The Case Study of V1298 Tau b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261008922E",
+        "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...714A.190A",
+        "title": "HD 148797: A bright F-type star with two moderate-period low-density sub-Jovian planets: Compact multi-planet architectures are common in the Neptunian savanna",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260909893D",
+        "title": "JWST-SUPER I: New insights into irradiated warm Neptunes atmospheres from MIRI observations of HD 106315 c",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026SPIE14145E..3OC",
+        "title": "An improved correction for 1/f noise in JWST time-series observations",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...710A.375F",
+        "title": "The atmospheric composition of the sub-Neptune K2-18b and insights into its formation",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172...66M",
+        "title": "KRONOS I: The 1\u25002.8 \u03bcm JWST Transmission Spectrum of the 23 Myr V1298 Tau c",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026MNRAS.549ag183M",
+        "title": "The K-dwarfs survey \u2500 I. Four validated planets from the radius valley to the Neptune desert",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172...62Z",
+        "title": "Preparing for the Early eVolution Explorer: Detecting the Primordial, Transiting Exoplanet Population",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..274M",
+        "title": "JWST COMPASS: A NIRSpec G395H Transmission Spectrum of Radius Valley Dweller TOI-260 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..178G",
+        "title": "JWST COMPASS: Insights into the Systematic Noise Properties of NIRSpec/G395H from a Uniform Reanalysis of Seven Transmission Spectra",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....171..180W",
+        "title": "JWST COMPASS: NIRSpec/G395H Transmission Observations of the Sub-Neptune HD 15337 c",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026NatAs..10..371R",
+        "title": "Diversity in the haziness and chemistry of temperate sub-Neptunes",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026MNRAS.545f1934L",
+        "title": "HARPS-N, TESS, and CHEOPS discover a transiting sub-Neptune and two outer companions around the bright solar analogue HD 85426",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025ApJ...993L..46B",
+        "title": "Not All Sub-Neptune Exoplanets Have Magma Oceans",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...701A.190B",
+        "title": "ATREIDES: I. Embarking on a trek across the exo-Neptunian landscape with the TOI-421 system",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025MNRAS.540.1144F",
+        "title": "The eccentricity distribution of warm sub-Saturns in TESS",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...984L..44D",
+        "title": "TOI-421 b: A Hot Sub-Neptune with a Haze-free, Low Mean Molecular Weight Atmosphere",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025MNRAS.538.3263P",
+        "title": "Limits on the atmospheric metallicity and aerosols of the sub-Neptune GJ 3090 b from high-resolution CRIRES+ spectroscopy",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024A&A...692A..17K",
+        "title": "Detecting and sizing the Earth with PLATO: A feasibility study based on solar data",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167..203M",
+        "title": "DIAmante TESS AutoRegressive Planet Search (DTARPS). II. Hundreds of New TESS Candidate Exoplanets",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...684A..96O",
+        "title": "Revisiting the warm sub-Saturn TOI-1710b. The impact of stellar activity on the mass measurement",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024arXiv240213931K",
+        "title": "Planetary atmospheres Through Time: Effects of Mass Loss and Thermal Evolution",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023MNRAS.521.1066M",
+        "title": "VaTEST I: validation of sub-Saturn exoplanet TOI-181b in narrow orbit from its host star",
+        "year": "2023"
+      }
+    ]
+  },
+  "Kepler-111 c": {
+    "searched_utc": "2026-12-07T23:19:52+00:00",
+    "query": "(full:\"Kepler-111 c\" OR full:\"Kepler-111c\" OR full:\"Kepler-111\" OR full:\"TIC 63001143\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 5,
+    "references": [
+      {
+        "bibcode": "2026arXiv261128918D",
+        "title": "DIPS-OjOS I: Project Design and Science Validation",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261105963L",
+        "title": "Orbital Architecture of Super-Earth-Cold-Jupiter Systems from Transit Duration Ratios",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...714A.190A",
+        "title": "HD 148797: A bright F-type star with two moderate-period low-density sub-Jovian planets: Compact multi-planet architectures are common in the Neptunian savanna",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024ApJS..271...16D",
+        "title": "Giant Outer Transiting Exoplanet Mass (GOT 'EM) Survey. IV. Long-term Doppler Spectroscopy for 11 Stars Thought to Host Cool Giant Exoplanets",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2016MNRAS.457.2273O",
+        "title": "Single transit candidates from K2: detection and period estimation",
+        "year": "2016"
+      }
+    ]
+  },
+  "KELT-2 A b": {
+    "searched_utc": "2026-12-07T23:19:55+00:00",
+    "query": "(full:\"KELT-2 A b\" OR full:\"KELT-2Ab\" OR full:\"KELT-2 A\" OR full:\"TIC 97735908\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 12,
+    "references": [
+      {
+        "bibcode": "2026arXiv260823662P",
+        "title": "CHIANTE I: Obliquity Measurements of Four High-Priority Ariel Targets in Binaries",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024MNRAS.535.1778E",
+        "title": "Viewing the PLATO LOPS2 field through the lenses of TESS",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023AcA....73..159M",
+        "title": "Search for Planets in Hot Jupiter Systems with Multi-Sector TESS Photometry. IV. Null Detections in 12 Systems",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2020AJ....159..137G",
+        "title": "Statistical Characterization of Hot Jupiter Atmospheres Using Spitzer's Secondary Eclipses",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2017MNRAS.471..740O",
+        "title": "Periodic eclipses of the young star PDS 110 discovered with WASP and KELT photometry",
+        "year": "2017"
+      },
+      {
+        "bibcode": "2017AJ....154...25B",
+        "title": "Determining Empirical Stellar Masses and Radii from Transits and Gaia Parallaxes as Illustrated by Spitzer Observations of KELT-11b",
+        "year": "2017"
+      },
+      {
+        "bibcode": "2017AJ....153..136S",
+        "title": "Accurate Empirical Radii and Masses of Planets and Their Host Stars with Gaia Parallaxes",
+        "year": "2017"
+      },
+      {
+        "bibcode": "2015AJ....150...12B",
+        "title": "KELT-7b: A Hot Jupiter Transiting a Bright V = 8.54 Rapidly Rotating F-star",
+        "year": "2015"
+      },
+      {
+        "bibcode": "2015ApJ...798...66D",
+        "title": "The Photoeccentric Effect and Proto-hot Jupiters. III. A Paucity of Proto-hot Jupiters on Super-eccentric Orbits",
+        "year": "2015"
+      },
+      {
+        "bibcode": "2014AJ....147...39C",
+        "title": "KELT-6b: A P ~ 7.9 Day Hot Saturn Transiting a Metal-poor Star with a Long-period Companion",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2013PASP..125...83E",
+        "title": "EXOFAST: A Fast Exoplanetary Fitting Suite in IDL",
+        "year": "2013"
+      },
+      {
+        "bibcode": "2012ApJ...756L..39B",
+        "title": "KELT-2Ab: A Hot Jupiter Transiting the Bright (V = 8.77) Primary Star of a Binary System",
+        "year": "2012"
+      }
+    ]
+  },
+  "Kepler-499 b": {
+    "searched_utc": "2026-12-07T23:20:04+00:00",
+    "query": "(full:\"Kepler-499 b\" OR full:\"Kepler-499b\" OR full:\"Kepler-499\" OR full:\"TIC 271430916\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 0,
+    "references": []
+  },
+  "LHS 1903 d": {
+    "searched_utc": "2026-12-07T23:20:09+00:00",
+    "query": "(full:\"LHS 1903 d\" OR full:\"LHS1903d\" OR full:\"LHS 1903\" OR full:\"TIC 318022259\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 7,
+    "references": [
+      {
+        "bibcode": "2026arXiv260917792S",
+        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260938449M",
+        "title": "Space Journey Beyond Earth: Exploring the properties of exoplanets and multi-planetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392..271W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026Sci...392l2348W",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024A&A...682A..66B",
+        "title": "Characterising TOI-732 b and c: New insights into the M-dwarf radius and density valley",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024MNRAS.527.5464C",
+        "title": "Masses, revised radii, and a third planet candidate in the 'Inverted' planetary system around TOI-1266",
+        "year": "2024"
+      }
+    ]
+  },
+  "Kepler-1395 b": {
+    "searched_utc": "2026-12-07T23:20:14+00:00",
+    "query": "(full:\"Kepler-1395 b\" OR full:\"Kepler-1395b\" OR full:\"Kepler-1395\" OR full:\"TIC 63204326\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 0,
+    "references": []
+  },
+  "Kepler-164 b": {
+    "searched_utc": "2026-12-07T23:20:23+00:00",
+    "query": "(full:\"Kepler-164 b\" OR full:\"Kepler-164b\" OR full:\"Kepler-164\" OR full:\"TIC 158561894\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 3,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024PhDT.........3M",
+        "title": "Exoplanets Prediction in Multi-Planetary Systems and Determining the Correlation Between the Parameters of Planets and Host Stars Using Artificial Intelligence",
+        "year": "2024"
+      }
+    ]
+  },
+  "Kepler-24 e": {
+    "searched_utc": "2026-12-07T23:20:34+00:00",
+    "query": "(full:\"Kepler-24 e\" OR full:\"Kepler-24e\" OR full:\"Kepler-24\" OR full:\"TIC 122376177\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 18,
+    "references": [
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025ApJ...981..142X",
+        "title": "Amplifying Resonant Repulsion with Inflated Young Planets, Overlooked Inner Planets, and Nonzero Initial \u2206",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169...90O",
+        "title": "Planetary Mass Determinations from a Simplified Photodynamical Model\u2014Application to the Complete Kepler Dataset",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024PhDT.........3M",
+        "title": "Exoplanets Prediction in Multi-Planetary Systems and Determining the Correlation Between the Parameters of Planets and Host Stars Using Artificial Intelligence",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023A&A...669A.117L",
+        "title": "Removing biases on the density of sub-Neptunes characterised via transit timing variations. Update on the mass-radius relationship of 34 Kepler planets",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2021AJ....162...55Y",
+        "title": "How Close are Compact Multiplanet Systems to the Stability Limit?",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2020AJ....159..188Z",
+        "title": "On the Patterns Observed in Kepler Multi-planet Systems",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2018A&A...615A..79V",
+        "title": "Kepler Object of Interest Network. I. First results combining ground- and space-based observations of Kepler systems with transit timing variations",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2018MNRAS.475.5378B",
+        "title": "Recent photometric monitoring of KIC 8462852, the detection of a potential repeat of the Kepler day 1540 dip and a plausible model",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2018ApJS..234....9O",
+        "title": "A Spectral Approach to Transit Timing Variations",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2017AJ....154....5H",
+        "title": "Kepler Planet Masses and Eccentricities from TTV Analysis",
+        "year": "2017"
+      },
+      {
+        "bibcode": "2014ApJ...784...44L",
+        "title": "Validation of Kepler's Multiple Planet Candidates. II. Refined Statistical Framework and Descriptions of Systems of Special Interest",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2013ApJ...772...74W",
+        "title": "Density and Eccentricity of Kepler Planets",
+        "year": "2013"
+      },
+      {
+        "bibcode": "2012MNRAS.427..770M",
+        "title": "A dynamical analysis of the Kepler-11 planetary system",
+        "year": "2012"
+      },
+      {
+        "bibcode": "2012ApJ...756..186S",
+        "title": "Transit Timing Observations from Kepler. VI. Potentially Interesting Candidate Systems from Fourier-based Statistical Tests",
+        "year": "2012"
+      },
+      {
+        "bibcode": "2012Sci...336.1133N",
+        "title": "The Detection and Characterization of a Nontransiting Planet by Transit Timing Variations",
+        "year": "2012"
+      },
+      {
+        "bibcode": "2012ApJ...750..113F",
+        "title": "Transit Timing Observations from Kepler. II. Confirmation of Two Multiplanet Systems via a Non-parametric Correlation Analysis",
+        "year": "2012"
+      },
+      {
+        "bibcode": "1996PhRvD..53.5541D",
+        "title": "Testing gravity to second post-Newtonian order: A field-theory approach",
+        "year": "1996"
+      }
+    ]
+  },
+  "TOI-2048 b": {
+    "searched_utc": "2026-12-07T23:20:38+00:00",
+    "query": "(full:\"TOI-2048 b\" OR full:\"TOI-2048b\" OR full:\"TOI-2048\" OR full:\"TIC 159873822\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 6,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025A&A...694A..91Z",
+        "title": "Stellar obliquities of eight close-in gas giant exoplanets",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024A&A...689A.179O",
+        "title": "The MOPYS project: A survey of 70 planets in search of extended He I and H atmospheres: No evidence of enhanced evaporation in young planets",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167...79K",
+        "title": "The Strength and Variability of the Helium 10830 \u00c5 Triplet in Young Stars, with Implications for Exosphere Detection",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023A&A...677A..38B",
+        "title": "TOI-2084 b and TOI-4184 b: Two new sub-Neptunes around M dwarf stars",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022AJ....164..115N",
+        "title": "TESS Hunt for Young and Maturing Exoplanets (THYME). VII. Membership, Rotation, and Lithium in the Young Cluster Group-X and a New Young Exoplanet",
+        "year": "2022"
+      }
+    ]
+  },
+  "Kepler-100 d": {
+    "searched_utc": "2026-12-07T23:20:42+00:00",
+    "query": "(full:\"Kepler-100 d\" OR full:\"Kepler-100d\" OR full:\"Kepler-100\" OR full:\"TIC 159654016\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 28,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261116091C",
+        "title": "Dynamical stability of double planets in compact multiplanetary systems",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261013686E",
+        "title": "Assessing PLATO's Discovery Potential across Different Observing Strategies",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260825035J",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172...39L",
+        "title": "Revisiting the Exo-Mercury Candidate GJ 367 b with ESPRESSO and a Self-consistent Tidal Distortion Model",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260618355L",
+        "title": "Revisiting the Exo-Mercury Candidate GJ 367 b with ESPRESSO and a Self-Consistent Tidal Distortion Model",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025arXiv251201682S",
+        "title": "Current Challenges of Symbolic Regression: Optimization, Selection, Model Simplification, and Benchmarking",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....170..109B",
+        "title": "The Compositions of Rocky Planets in Close-in Orbits Tend to Be Earth-like",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024yCat..51670103J",
+        "title": "VizieR Online Data Catalog: System properties &amp; impact parameter variations (Judkovsky+, 2024)",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024AJ....167..103J",
+        "title": "Kepler Multitransiting System Physical Properties and Impact Parameter Variations",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024PhDT.........3M",
+        "title": "Exoplanets Prediction in Multi-Planetary Systems and Determining the Correlation Between the Parameters of Planets and Host Stars Using Artificial Intelligence",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024ApJS..270....8W",
+        "title": "The Kepler Giant Planet Search. I. A Decade of Kepler Planet-host Radial Velocities from W. M. Keck Observatory",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023ApJ...953...50T",
+        "title": "Constraints on Evolutionary Timescales for M Dwarf Planets from Dynamical Stability Arguments",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022AJ....163...91J",
+        "title": "Physical Properties and Impact Parameter Variations of Kepler Planets from Analytic Light-curve Modeling",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021MNRAS.507.1157R",
+        "title": "Circumbinary and circumstellar discs around the eccentric binary IRAS 04158+2805 - a testbed for binary-disc interaction",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2021AJ....162...15K",
+        "title": "KMT-2019-BLG-2073: Fourth Free-floating Planet Candidate with \u03b8<SUB>E</SUB> &lt; 10 \u03bcas",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2020AJ....160..259S",
+        "title": "A Mini-Neptune and a Radius Valley Planet Orbiting the Nearby M2 Dwarf TOI-1266 in Its Venus Zone: Validation with the Habitable-zone Planet Finder",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2020arXiv200106683G",
+        "title": "The Habitable Exoplanet Observatory (HabEx) Mission Concept Study Final Report",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2018JCAP...12..005K",
+        "title": "Femtolensing by dark matter revisited",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2018arXiv180502696N",
+        "title": "Limb Darkening and Planetary Transits II: Intensity profile correction factors for a grid of model stellar atmospheres",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2015ApJ...808..126V",
+        "title": "Eccentricity from Transit Photometry: Small Planets in Kepler Multi-planet Systems Have Low Eccentricities",
+        "year": "2015"
+      },
+      {
+        "bibcode": "2015ApJ...805...27L",
+        "title": "Extrasolar Binary Planets II: Detectability by Transit Observations",
+        "year": "2015"
+      },
+      {
+        "bibcode": "2014A&A...571A..37S",
+        "title": "SOPHIE velocimetry of Kepler transit candidates. XII. KOI-1257 b: a highly eccentric three-month period transiting exoplanet",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2014A&A...566A.103L",
+        "title": "High-resolution imaging of Kepler planet host candidates. A comprehensive comparison of different techniques",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2014ApJ...784...45R",
+        "title": "Validation of Kepler's Multiple Planet Candidates. III. Light Curve Analysis and Announcement of Hundreds of New Multi-planet Systems",
+        "year": "2014"
+      }
+    ]
+  },
+  "TOI-1839 c": {
+    "searched_utc": "2026-12-07T23:20:50+00:00",
+    "query": "(full:\"TOI-1839 c\" OR full:\"TOI-1839c\" OR full:\"TOI-1839\" OR full:\"TIC 381714186\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 4,
+    "references": [
+      {
+        "bibcode": "2026A&A...714A.425C",
+        "title": "Two extremely irradiated volatile-rich sub-Neptunes with companions in the TOI-426 and TOI-1839 systems: Insights into arrival and survival near the lower edge of the Neptunian desert",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260926874C",
+        "title": "Revealing the Shiny Nature of Lava Worlds: Small Planet Phase Curves with TESS",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026MNRAS.548ag512L",
+        "title": "Automatic search for transiting planets in TESS\u2500SPOC FFIs with RAVEN: over 100 newly validated planets and over 2000 vetted candidates",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025MNRAS.537.3175A",
+        "title": "The NCORES programme: precise planetary masses, null results, and insight into the planet mass distribution near the radius gap",
+        "year": "2025"
+      }
+    ]
+  },
+  "TOI-5126 c": {
+    "searched_utc": "2026-12-07T23:20:51+00:00",
+    "query": "(full:\"TOI-5126 c\" OR full:\"TOI-5126c\" OR full:\"TOI-5126\" OR full:\"TIC 27064468\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 5,
+    "references": [
+      {
+        "bibcode": "2026ApJS..285...31N",
+        "title": "Transit-timing Variations in TESS: A Catalog from the First 5 yr",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025arXiv250619898C",
+        "title": "Exoplanet exploration in the context of the PLATO mission: From detection to population studies",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169..189R",
+        "title": "Evidence for Primordial Alignment II: Insights from Stellar Obliquity Measurements for Hot Jupiters in Compact Multiplanet Systems",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024A&A...691A.233C",
+        "title": "TOI-5005 b: A super-Neptune in the savanna near the ridge",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024MNRAS.527.8768F",
+        "title": "TOI-5126: a hot super-Neptune and warm Neptune pair discovered by TESS and CHEOPS",
+        "year": "2024"
+      }
+    ]
+  },
+  "TOI-2000 b": {
+    "searched_utc": "2026-12-07T23:20:55+00:00",
+    "query": "(full:\"TOI-2000 b\" OR full:\"TOI-2000b\" OR full:\"TOI-2000\" OR full:\"TIC 371188886\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 23,
+    "references": [
+      {
+        "bibcode": "2026arXiv261203385B",
+        "title": "Gaia Data Release 4: New transiting planet candidates and Gaia's view of known exoplanets",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172..287L",
+        "title": "Discovery and Characterization of the TOI-4468 Planetary System: A Transiting Hot Jupiter with a Lone Nearby Outer Companion",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...714A.190A",
+        "title": "HD 148797: A bright F-type star with two moderate-period low-density sub-Jovian planets: Compact multi-planet architectures are common in the Neptunian savanna",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv261028533Y",
+        "title": "TOI-3686: A Hot Jupiter and Sub-Neptune In A 2:1 Mean-Motion Resonance",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260924645B",
+        "title": "Transit timing variation",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026AJ....172..183S",
+        "title": "The Occurrence Rate of Nearby Planetary Companions to Hot Jupiters",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026A&A...713A..22M",
+        "title": "The GAPS programme at TNG: LXXVI. TOI-1533: A compact system hosting a super-Neptune-mass pair with disparate radii",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2026arXiv260926894G",
+        "title": "JWST and HST Confirm Transit Timing Variations for the Ultra-Hot Jupiter TOI-2109 b",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2025ApJ...987...30M",
+        "title": "Three-dimensional Orbital Architectures and Detectability of Adjacent Companions to Hot Jupiters",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169..189R",
+        "title": "Evidence for Primordial Alignment II: Insights from Stellar Obliquity Measurements for Hot Jupiters in Compact Multiplanet Systems",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025ApJ...981..106M",
+        "title": "A Planet Candidate Orbiting near the Hot Jupiter TOI-2818 b Inferred through Transit Timing",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025AJ....169...91M",
+        "title": "Eight New Candidate Multiplanet Systems among TESS Objects of Interest",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2025A&A...693A.144G",
+        "title": "Discovery of a cold giant planet and mass measurement of a hot super-Earth in the multi-planetary system WASP-132",
+        "year": "2025"
+      },
+      {
+        "bibcode": "2024A&A...692A.254H",
+        "title": "Hints of a close outer companion to the ultra-hot Jupiter TOI-2109 b",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...689A..52B",
+        "title": "Characterisation of the warm-Jupiter TOI-1130 system with CHEOPS and a photo-dynamical approach",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024ApJ...971L..28K",
+        "title": "TOI-1408: Discovery and Photodynamical Modeling of a Small Inner Companion to a Hot Jupiter Revealed by Transit Timing Variations",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...684L..17M",
+        "title": "Orbital obliquity of the young planet TOI-5398 b and the evolutionary history of the system",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2024A&A...682A.129M",
+        "title": "The GAPS programme at TNG. XLIX. TOI-5398, the youngest compact multi-planet system composed of an inner sub-Neptune and an outer warm Saturn",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023MNRAS.524.1113S",
+        "title": "TESS spots a mini-neptune interior to a hot saturn in the TOI-2000 system",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2023A&A...675A.115K",
+        "title": "TOI-1130: A photodynamical analysis of a hot Jupiter in resonance with an inner low-mass planet",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2023A&A...673A..42N",
+        "title": "A new dynamical modeling of the WASP-47 system with CHEOPS observations",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2023AJ....165..171W",
+        "title": "Evidence for Hidden Nearby Companions to Hot Jupiters",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2021ApJS..255....6D",
+        "title": "Warm Jupiters in TESS Full-frame Images: A Catalog and Observed Eccentricity Distribution for Year 1",
+        "year": "2021"
+      }
+    ]
+  },
+  "Kepler-1710 b": {
+    "searched_utc": "2026-12-07T23:21:03+00:00",
+    "query": "(full:\"Kepler-1710 b\" OR full:\"Kepler-1710b\" OR full:\"Kepler-1710\" OR full:\"TIC 137316027\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 1,
+    "references": [
+      {
+        "bibcode": "2024ApJS..270....8W",
+        "title": "The Kepler Giant Planet Search. I. A Decade of Kepler Planet-host Radial Velocities from W. M. Keck Observatory",
+        "year": "2024"
+      }
+    ]
+  },
+  "Kepler-29 b": {
+    "searched_utc": "2026-12-07T23:21:08+00:00",
+    "query": "(full:\"Kepler-29 b\" OR full:\"Kepler-29b\" OR full:\"Kepler-29\" OR full:\"TIC 273875635\") AND (full:\"transit duration\" OR full:\"impact parameter\" OR full:\"nodal precession\" OR full:\"disappearing transit\")",
+    "n_found": 25,
+    "references": [
+      {
+        "bibcode": "2026A&A...713A.166S",
+        "title": "Revisiting TOI-4438 and TOI-442 planetary systems with new observations from SPIRou and TESS",
+        "year": "2026"
+      },
+      {
+        "bibcode": "2024PSJ.....5..152L",
+        "title": "Updated Catalog of Kepler Planet Candidates: Focus on Accuracy and Orbital Periods",
+        "year": "2024"
+      },
+      {
+        "bibcode": "2023AJ....165...33D",
+        "title": "TOI-1136 is a Young, Coplanar, Aligned Planetary System in a Pristine Resonant Chain",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2023A&A...669A.117L",
+        "title": "Removing biases on the density of sub-Neptunes characterised via transit timing variations. Update on the mass-radius relationship of 34 Kepler planets",
+        "year": "2023"
+      },
+      {
+        "bibcode": "2022LPICo2687.3027L",
+        "title": "Updated Catalog of Kepler Planet Candidates: Focus on Accuracy and Orbital Periods",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022AJ....164...42J",
+        "title": "TESS Observations of Kepler Systems with Transit Timing Variations",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2022AJ....163...91J",
+        "title": "Physical Properties and Impact Parameter Variations of Kepler Planets from Analytic Light-curve Modeling",
+        "year": "2022"
+      },
+      {
+        "bibcode": "2021AJ....161..246J",
+        "title": "Following Up the Kepler Field: Masses of Targets for Transit Timing and Atmospheric Characterization",
+        "year": "2021"
+      },
+      {
+        "bibcode": "2020AJ....159..108V",
+        "title": "Diffuser-assisted Infrared Transit Photometry for Four Dynamically Interacting Kepler Systems",
+        "year": "2020"
+      },
+      {
+        "bibcode": "2019AJ....158...58C",
+        "title": "Autoregressive Planet Search: Application to the Kepler Mission",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2019MNRAS.484.3522H",
+        "title": "K2-290: a warm Jupiter and a mini-Neptune in a triple-star system",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2019PhRvD..99h3503N",
+        "title": "Constraints on Earth-mass primordial black holes from OGLE 5-year microlensing events",
+        "year": "2019"
+      },
+      {
+        "bibcode": "2018A&A...615A..79V",
+        "title": "Kepler Object of Interest Network. I. First results combining ground- and space-based observations of Kepler systems with transit timing variations",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2018AJ....155..203H",
+        "title": "An Accurate Mass Determination for Kepler-1655b, a Moderately Irradiated World with a Significant Volatile Envelope",
+        "year": "2018"
+      },
+      {
+        "bibcode": "2017AJ....154....5H",
+        "title": "Kepler Planet Masses and Eccentricities from TTV Analysis",
+        "year": "2017"
+      },
+      {
+        "bibcode": "2016AJ....152..204L",
+        "title": "Kepler-21b: A Rocky Planet Around a V = 8.25 Magnitude Star",
+        "year": "2016"
+      },
+      {
+        "bibcode": "2016ApJ...820...39J",
+        "title": "Secure Mass Measurements from Transit Timing: 10 Kepler Exoplanets between 3 and 8 M<SUB>\u2295</SUB> with Diverse Densities and Incident Fluxes",
+        "year": "2016"
+      },
+      {
+        "bibcode": "2014ApJ...790..146F",
+        "title": "Architecture of Kepler's Multi-transiting Systems. II. New Investigations with Twice as Many Candidates",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2014arXiv1405.2390F",
+        "title": "My Struggles with the Block Universe",
+        "year": "2014"
+      },
+      {
+        "bibcode": "2013A&A...555A..92V",
+        "title": "Qatar-1: indications for possible transit timing variations",
+        "year": "2013"
+      },
+      {
+        "bibcode": "2012MNRAS.427..770M",
+        "title": "A dynamical analysis of the Kepler-11 planetary system",
+        "year": "2012"
+      },
+      {
+        "bibcode": "2012ApJ...756..186S",
+        "title": "Transit Timing Observations from Kepler. VI. Potentially Interesting Candidate Systems from Fourier-based Statistical Tests",
+        "year": "2012"
+      },
+      {
+        "bibcode": "2012ApJ...756..185F",
+        "title": "Transit Timing Observations from Kepler. V. Transit Timing Variation Candidates in the First Sixteen Months from Polynomial Models",
+        "year": "2012"
+      },
+      {
+        "bibcode": "2012ApJ...750..114F",
+        "title": "Transit Timing Observations from Kepler. IV. Confirmation of Four Multiple-planet Systems by Simple Physical Models",
+        "year": "2012"
+      },
+      {
+        "bibcode": "2011ApJ...729...27B",
+        "title": "Kepler's First Rocky Planet: Kepler-10b",
+        "year": "2011"
+      }
+    ]
   }
 }

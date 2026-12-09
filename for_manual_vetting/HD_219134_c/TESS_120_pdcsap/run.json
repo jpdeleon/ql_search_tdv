@@ -1,0 +1,329 @@
+{
+  "spec": {
+    "name": "HD 219134 c",
+    "mission": "TESS",
+    "target_id": 283722336,
+    "exptime": 120,
+    "pipeline": "SPOC",
+    "segments": [
+      17,
+      24,
+      57,
+      77,
+      84
+    ],
+    "ephemeris": {
+      "period": 6.76458,
+      "epoch_bjd": 2458766.16927,
+      "duration_d": 0.067375
+    },
+    "a_rs_prior": [
+      18.393075169215575,
+      0.1698627764046205
+    ],
+    "max_timing_offset_d": 0.0
+  },
+  "settings": {
+    "window_durations": 8.0,
+    "limb_darkening": [
+      0.35,
+      0.25
+    ],
+    "use_prior": true,
+    "flux_type": "pdcsap",
+    "max_timing_offset_d": 0.0,
+    "seed": 0
+  },
+  "quicklook_revision": "3513605",
+  "started_utc": "2026-12-07T08:42:22+00:00",
+  "command": "python -m tdvsurvey.search --planet 'HD 219134 c'",
+  "inputs": [
+    {
+      "file": "tess2019279210107-s0017-0000000283722336-0161-s_lc.fits",
+      "sha256": "c6afe0f3937fd5d220bbb1cf22f6a28b71c9b97fde187956007d383cdca1805a"
+    },
+    {
+      "file": "tess2020106103520-s0024-0000000283722336-0180-s_lc.fits",
+      "sha256": "b8ea752f6ac807af2ab4e02e277c31321d0189aeb22680720427868b565a9929"
+    },
+    {
+      "file": "tess2022273165103-s0057-0000000283722336-0245-s_lc.fits",
+      "sha256": "bee6946f0f4098963deed0b972f1d0699630bb98f2c04fc0639ca35515abf0f8"
+    },
+    {
+      "file": "tess2024085201119-s0077-0000000283722336-0272-s_lc.fits",
+      "sha256": "e79f92c29c99735cf7cf1e6e8af4fa2075d42cd41563133dd5ecd97de50bf4c0"
+    },
+    {
+      "file": "tess2024274222008-s0084-0000000283722336-0281-s_lc.fits",
+      "sha256": "05eac304ae37105b39dcfb6399f847eb57a137c44f63ccd6a6c2990075a80f28"
+    }
+  ],
+  "segments": [
+    {
+      "number": 17,
+      "mission": "TESS",
+      "tmin": 2458764.687734835,
+      "tmax": 2458788.3473605267,
+      "crowdsap": 0.99753571,
+      "flfrcsap": 0.97794253,
+      "pipeline": "NASA/Ames",
+      "detector": "3-1",
+      "aperture_pixels": 44,
+      "exposure_d": 0.001388888888888889
+    },
+    {
+      "number": 24,
+      "mission": "TESS",
+      "tmin": 2458955.792101422,
+      "tmax": 2458982.277189198,
+      "crowdsap": 0.99494243,
+      "flfrcsap": 0.98052919,
+      "pipeline": "NASA/Ames",
+      "detector": "4-3",
+      "aperture_pixels": 55,
+      "exposure_d": 0.001388888888888889
+    },
+    {
+      "number": 57,
+      "mission": "TESS",
+      "tmin": 2459853.3579798783,
+      "tmax": 2459882.117724348,
+      "crowdsap": 0.99336916,
+      "flfrcsap": 0.98077708,
+      "pipeline": "NASA/Ames",
+      "detector": "2-1",
+      "aperture_pixels": 56,
+      "exposure_d": 0.001388888888888889
+    },
+    {
+      "number": 77,
+      "mission": "TESS",
+      "tmin": 2460395.4832765725,
+      "tmax": 2460423.545159569,
+      "crowdsap": 0.99232757,
+      "flfrcsap": 0.97309017,
+      "pipeline": "NASA/Ames",
+      "detector": "4-4",
+      "aperture_pixels": 49,
+      "exposure_d": 0.0013888888888889
+    },
+    {
+      "number": 84,
+      "mission": "TESS",
+      "tmin": 2460584.5933114104,
+      "tmax": 2460610.3433520054,
+      "crowdsap": 0.99306422,
+      "flfrcsap": 0.9821524,
+      "pipeline": "NASA/Ames",
+      "detector": "2-1",
+      "aperture_pixels": 57,
+      "exposure_d": 0.0013888888888889
+    }
+  ],
+  "status": "fitted",
+  "primary": "published",
+  "period_check": {
+    "period": 6.7650211407307825,
+    "epoch_bjd": 2458766.1738530723,
+    "sde": 12.195246128271304,
+    "consistent": true
+  },
+  "fits": {
+    "published": {
+      "n_segments": 5,
+      "baseline_yr": 0.5370017262016316,
+      "db_dt": -0.13739378359552062,
+      "db_dt_err": 0.025209113624074953,
+      "b_sigma": 5.450163208606756,
+      "delta_bic": 29.011131819890753,
+      "dt14_dt_min_yr": 28.6529603251773,
+      "dt14_dt_err_min_yr": 4.863618791456529,
+      "duration_sigma": 5.891284155639277,
+      "a_rs": 18.41874727079153,
+      "is_candidate": false,
+      "flags": [
+        "excluded_sectors",
+        "most_sectors_excluded",
+        "t0_offset",
+        "short_baseline"
+      ],
+      "reason": "trend at 5.5 sigma but flagged: most_sectors_excluded, short_baseline; excluded: S57 no_transit, S77 no_transit, S84 no_transit",
+      "n_timed_transits": 0,
+      "segments": [
+        {
+          "segment": 17,
+          "t_mid_bjd": 2458772.9669251163,
+          "n_transits": 4,
+          "b": 0.833190335722697,
+          "b_err": 0.008665086334380501,
+          "rp_rs": 0.016362918475041777,
+          "rp_rs_err": 0.0003671953446315821,
+          "depth": 0.0002677451010208635,
+          "depth_err": 1.2305080883627187e-05,
+          "t14_min": 98.10119182873765,
+          "t14_err_min": 1.523151163238332,
+          "dt0_min": 1.5249585439387403,
+          "dt0_err_min": 0.7653225723619383
+        },
+        {
+          "segment": 24,
+          "t_mid_bjd": 2458969.1068056114,
+          "n_transits": 2,
+          "b": 0.7594096367625289,
+          "b_err": 0.014640247480823715,
+          "rp_rs": 0.014990242933219102,
+          "rp_rs_err": 0.00048739761681630884,
+          "depth": 0.00022470738319692522,
+          "depth_err": 1.5564226988632523e-05,
+          "t14_min": 113.48788098414468,
+          "t14_err_min": 2.1216413167274792,
+          "dt0_min": 14.247321233383685,
+          "dt0_err_min": 1.0982434722190215
+        },
+        {
+          "segment": 57,
+          "t_mid_bjd": 2459865.4129441953,
+          "n_transits": 4,
+          "b": 1.1728178746314954,
+          "b_err": 0.0,
+          "rp_rs": 0.001167076568382908,
+          "rp_rs_err": 0.0,
+          "depth": 1.3620677164684245e-06,
+          "depth_err": 0.0,
+          "t14_min": 0.0,
+          "t14_err_min": 0.0,
+          "dt0_min": -3.6970219887250635,
+          "dt0_err_min": 0.0
+        },
+        {
+          "segment": 77,
+          "t_mid_bjd": 2460403.197042911,
+          "n_transits": 3,
+          "b": 1.4969221856273507,
+          "b_err": 0.0,
+          "rp_rs": 0.0013111194070438582,
+          "rp_rs_err": 0.0,
+          "depth": 1.7190340995270382e-06,
+          "depth_err": 0.0,
+          "t14_min": 0.0,
+          "t14_err_min": 0.0,
+          "dt0_min": -22.949086563283945,
+          "dt0_err_min": 0.0
+        },
+        {
+          "segment": 84,
+          "t_mid_bjd": 2460595.988540408,
+          "n_transits": 4,
+          "b": 1.066630325766697,
+          "b_err": 0.0,
+          "rp_rs": 0.001273742226540749,
+          "rp_rs_err": 0.0,
+          "depth": 1.6224192596729848e-06,
+          "depth_err": 0.0,
+          "t14_min": 0.0,
+          "t14_err_min": 0.0,
+          "dt0_min": 1.7405570020784364,
+          "dt0_err_min": 0.0
+        }
+      ]
+    },
+    "tls": {
+      "n_segments": 5,
+      "baseline_yr": 4.991486285147012,
+      "db_dt": 0.0023472920383726726,
+      "db_dt_err": 0.001490372968913369,
+      "b_sigma": 1.5749695461023312,
+      "delta_bic": 1.950685593463005,
+      "dt14_dt_min_yr": -0.46320823308499476,
+      "dt14_dt_err_min_yr": 0.38311651892155046,
+      "duration_sigma": 1.2090531475617328,
+      "a_rs": 18.373167908807982,
+      "is_candidate": false,
+      "flags": [
+        "depth_change"
+      ],
+      "reason": "no significant trend (1.6 sigma, dBIC=2.0)",
+      "n_timed_transits": 0,
+      "segments": [
+        {
+          "segment": 17,
+          "t_mid_bjd": 2458772.9717862224,
+          "n_transits": 4,
+          "b": 0.8346241012895682,
+          "b_err": 0.007604420596901127,
+          "rp_rs": 0.016412800562021195,
+          "rp_rs_err": 0.0003286137934867441,
+          "depth": 0.00026938002228868327,
+          "depth_err": 1.0557870045149818e-05,
+          "t14_min": 98.01884853243028,
+          "t14_err_min": 1.3702652986289376,
+          "dt0_min": -6.2615189221852905,
+          "dt0_err_min": 0.6748604370528101
+        },
+        {
+          "segment": 24,
+          "t_mid_bjd": 2458975.8562070937,
+          "n_transits": 2,
+          "b": 0.8517954932610305,
+          "b_err": 0.008753675417005112,
+          "rp_rs": 0.016715539178580693,
+          "rp_rs_err": 0.0004749358454205253,
+          "depth": 0.00027940925003066614,
+          "depth_err": 1.5661576839639543e-05,
+          "t14_min": 93.80278919157116,
+          "t14_err_min": 1.8190330384166487,
+          "dt0_min": -2.48753107640191,
+          "dt0_err_min": 0.9655147509718891
+        },
+        {
+          "segment": 57,
+          "t_mid_bjd": 2459868.839343867,
+          "n_transits": 4,
+          "b": 0.848602520142683,
+          "b_err": 0.0070683533832300825,
+          "rp_rs": 0.01688420991388552,
+          "rp_rs_err": 0.00033704119267487974,
+          "depth": 0.00028507654441615007,
+          "depth_err": 1.1606483817428907e-05,
+          "t14_min": 94.6767736317677,
+          "t14_err_min": 1.3123811803776941,
+          "dt0_min": -0.206394499043533,
+          "dt0_err_min": 0.6718178073295522
+        },
+        {
+          "segment": 77,
+          "t_mid_bjd": 2460399.9262591517,
+          "n_transits": 2,
+          "b": 0.8431699686858616,
+          "b_err": 0.008431301979653142,
+          "rp_rs": 0.017869218564225263,
+          "rp_rs_err": 0.00043491105846625144,
+          "depth": 0.00031930897209605277,
+          "depth_err": 1.552541540199119e-05,
+          "t14_min": 96.34932922221877,
+          "t14_err_min": 1.7099317835976446,
+          "dt0_min": 4.478766740946679,
+          "dt0_err_min": 0.85961865883398
+        },
+        {
+          "segment": 84,
+          "t_mid_bjd": 2460596.1121518724,
+          "n_transits": 4,
+          "b": 0.8534350082366696,
+          "b_err": 0.00639085352100969,
+          "rp_rs": 0.01845115640910694,
+          "rp_rs_err": 0.00031597791669502496,
+          "depth": 0.0003404451728333281,
+          "depth_err": 1.1686459902990836e-05,
+          "t14_min": 93.91524516597025,
+          "t14_err_min": 1.1970093075528965,
+          "dt0_min": 4.031954663188481,
+          "dt0_err_min": 0.5809044332533906
+        }
+      ]
+    }
+  },
+  "offsets_d": {},
+  "finished_utc": "2026-12-07T08:43:07+00:00"
+}

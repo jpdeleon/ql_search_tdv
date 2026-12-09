@@ -1,0 +1,39 @@
+{
+  "pl_name": "K2-370 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/K2-370_b/TESS_200_pdcsap",
+  "fit": "published",
+  "db_dt": -2.4549502244331265,
+  "db_dt_err": 0.5885229023458242,
+  "b_candidate": false,
+  "dt14_dt_min_yr": 376.0691465161254,
+  "dt14_dt_err_min_yr": 80.23170028965363,
+  "duration_sigma": 4.687288754425435,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 16.70722933564972,
+  "n_segments": 3,
+  "flags": [
+    "excluded_sectors",
+    "contamination_varies",
+    "t0_offset",
+    "short_baseline"
+  ],
+  "segments": [
+    {
+      "segment": 70,
+      "mission": "TESS",
+      "transits_with_both_contacts": 10
+    },
+    {
+      "segment": 71,
+      "mission": "TESS",
+      "transits_with_both_contacts": 10
+    },
+    {
+      "segment": 1751,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}
