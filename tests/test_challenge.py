@@ -120,3 +120,84 @@ def test_independent_reduction_uses_another_group():
 
     assert (other.exptime, other.pipeline) == (600, "TESS-SPOC")
     assert challenge.independent_spec(spec, products[products.exptime == 120]) is None
+
+
+def test_a_refit_with_no_data_left_fails_instead_of_crashing():
+    light = light_set()
+    empty = challenge.without_segments(light, tuple(s.number for s in light.segments))
+
+    refit = challenge._refit("without_all", empty, EPH, engine.Settings(), PRIOR)
+
+    assert refit["duration_sigma"] is None
+    assert refit["reason"] == challenge.NO_DATA_LEFT
+
+
+def test_an_error_in_one_lead_is_recorded_without_stopping_the_others(tmp_path):
+    directory = tmp_path / "X_b" / "TESS_120_pdcsap"
+    directory.mkdir(parents=True)
+    (directory / "run.json").write_text('{"spec": {"name": "X b"}}')
+
+    def broken(*args, **kwargs):
+        raise RuntimeError("MAST is down")
+
+    report = challenge.safe_challenge(directory, None, 3.0, run=broken)
+    row = challenge.summary_row(report)
+
+    assert row["pl_name"] == "X b"
+    assert not row["survives"]
+    assert row["failed_variants"] == "error: RuntimeError: MAST is down"
+
+
+# Kepler Q0-Q17: about 93 d per quarter, continuous for four years (Q0 is 10 d).
+KEPLER_QUARTERS = [(0, 0.0, 10.0)] + [
+    (q, 10.0 + 93.0 * (q - 1), 10.0 + 93.0 * q - 1.0) for q in range(1, 18)
+]
+
+
+def _kepler_segments():
+    return [engine.Segment(q, "Kepler", t0, t1) for q, t0, t1 in KEPLER_QUARTERS]
+
+
+def test_continuous_coverage_longer_than_a_year_splits_into_yearly_blocks():
+    blocks = challenge.seasons(_kepler_segments())
+
+    assert len(blocks) == 4
+    assert sorted(n for block in blocks for n in block) == list(range(18))
+    assert all(len(block) >= 4 for block in blocks)
+    assert blocks[0][0] == 0 and blocks[-1][-1] == 17
+
+
+def test_kepler_quarters_group_by_roll_orientation():
+    groups = challenge.roll_orientations(_kepler_segments())
+
+    assert groups == [
+        (2, 6, 10, 14),
+        (3, 7, 11, 15),
+        (4, 8, 12, 16),
+        (0, 1, 5, 9, 13, 17),
+    ]
+
+
+def test_roll_orientations_are_only_defined_for_kepler():
+    segments = [engine.Segment(n, "TESS", 30.0 * n, 30.0 * n + 27) for n in range(1, 5)]
+
+    assert challenge.roll_orientations(segments) == []
+
+
+def test_kepler_leads_are_also_refit_without_each_roll_orientation():
+    starts = [93 * k for k in range(8)]  # Q1-Q8: two Kepler years
+    light = light_set(db_dt=0.08, starts=starts, mission="Kepler", numbers=range(1, 9))
+    nominal = engine.record(engine.analyze(light, EPH, engine.Settings(), PRIOR))
+
+    report = challenge.challenge_light(light, EPH, PRIOR, nominal, 3.0, [])
+
+    names = [r["variant"] for r in report["refits"]]
+    assert names == [
+        "without_1+2+3+4",
+        "without_5+6+7+8",
+        "without_roll_0",
+        "without_roll_1",
+        "without_roll_2",
+        "without_roll_3",
+    ]
+    assert report["n_seasons"] == 2

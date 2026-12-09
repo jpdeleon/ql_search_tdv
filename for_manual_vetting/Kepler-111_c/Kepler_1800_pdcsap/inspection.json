@@ -1,0 +1,112 @@
+{
+  "pl_name": "Kepler-111 c",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/Kepler-111_c/Kepler_1800_pdcsap",
+  "fit": "timed",
+  "db_dt": -0.009569600204458269,
+  "db_dt_err": 0.0030641087595049766,
+  "b_candidate": true,
+  "dt14_dt_min_yr": 6.720143796373774,
+  "dt14_dt_err_min_yr": 1.9250197145194434,
+  "duration_sigma": 3.490948038447166,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 12.64082370749661,
+  "n_segments": 7,
+  "flags": [
+    "t0_offset",
+    "nonlinear"
+  ],
+  "segments": [
+    {
+      "segment": 0,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 1,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 2,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 3,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 4,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 5,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 6,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 7,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 8,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 9,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 10,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 11,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 12,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 13,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 14,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 15,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 16,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 17,
+      "mission": "Kepler",
+      "transits_with_both_contacts": 0
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

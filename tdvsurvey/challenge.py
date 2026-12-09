@@ -16,6 +16,10 @@ from tdvsurvey.common import SURVEY, setup_logging, write_csv, write_json
 
 LOG = logging.getLogger(__name__)
 SEASON_GAP_D = 180.0
+# Continuous coverage (Kepler, TESS CVZ) is split into blocks of about a year,
+# so leaving one out tests whether one epoch controls the slope.
+YEAR_D = 365.25
+KEPLER_ROLLS = 4  # Kepler rolled every quarter: four orientations, four CCD modules
 MIN_ECCENTRICITY = 0.1  # tested even when the catalog assumes a circle
 DETECTION_SIGMA = 3.0
 
@@ -47,15 +51,42 @@ def variants(eccentricity: float) -> list[Variant]:
     ]
 
 
+def _yearly_blocks(group: list[engine.Segment]) -> list[tuple]:
+    """Split one season into blocks of about a year, by segment midpoint."""
+    start, end = group[0].tmin, max(s.tmax for s in group)
+    n = max(1, round((end - start) / YEAR_D))
+    width = (end - start) / n
+    blocks = [[] for _ in range(n)]
+    for segment in group:
+        middle = (segment.tmin + segment.tmax) / 2
+        blocks[min(int((middle - start) // width), n - 1)].append(segment.number)
+    return [tuple(b) for b in blocks if b]
+
+
 def seasons(segments: Sequence[engine.Segment]) -> list[tuple]:
-    """Segment numbers grouped into observing seasons."""
+    """Segment numbers grouped into observing seasons of at most about a year."""
     groups, last = [], -np.inf
     for segment in sorted(segments, key=lambda s: s.tmin):
         if segment.tmin - last > SEASON_GAP_D:
             groups.append([])
-        groups[-1].append(segment.number)
+        groups[-1].append(segment)
         last = segment.tmax
-    return [tuple(g) for g in groups]
+    return [block for group in groups for block in _yearly_blocks(group)]
+
+
+def _roll(quarter: int) -> int:
+    """Kepler roll orientation; Q0 (commissioning) shared Q1's orientation."""
+    return (max(quarter, 1) + 2) % KEPLER_ROLLS
+
+
+def roll_orientations(segments: Sequence[engine.Segment]) -> list[tuple]:
+    """Kepler quarters grouped by roll orientation; empty for other missions."""
+    quarters = sorted(s.number for s in segments if s.mission == "Kepler")
+    rolls = sorted({_roll(q) for q in quarters})
+    return [tuple(q for q in quarters if _roll(q) == r) for r in rolls]
+
+
+NO_DATA_LEFT = "no data left after removing segments"
 
 
 def without_segments(light: engine.LightSet, numbers: tuple) -> engine.LightSet:
@@ -72,10 +103,13 @@ def without_segments(light: engine.LightSet, numbers: tuple) -> engine.LightSet:
 
 
 def _refit(name: str, light, eph, settings, prior) -> dict:
-    try:
-        out = engine.record(engine.analyze(light, eph, settings, prior))
-    except (ValueError, np.linalg.LinAlgError) as error:
-        out = {"dt14_dt_min_yr": None, "duration_sigma": None, "reason": str(error)}
+    if light.time.size == 0:  # e.g. leaving out a lead's only season
+        out = {"dt14_dt_min_yr": None, "duration_sigma": None, "reason": NO_DATA_LEFT}
+    else:
+        try:
+            out = engine.record(engine.analyze(light, eph, settings, prior))
+        except (ValueError, np.linalg.LinAlgError) as error:
+            out = {"dt14_dt_min_yr": None, "duration_sigma": None, "reason": str(error)}
     keys = (
         "db_dt",
         "dt14_dt_min_yr",
@@ -123,6 +157,10 @@ def challenge_light(
     base = engine.Settings(max_timing_offset_d=timing)
     for group in groups:
         name = "without_" + "+".join(str(n) for n in group)
+        refits.append(_refit(name, without_segments(light, group), eph, base, prior))
+    rolls = roll_orientations(light.segments)
+    for group in rolls if len(rolls) > 1 else []:
+        name = f"without_roll_{_roll(group[0])}"
         refits.append(_refit(name, without_segments(light, group), eph, base, prior))
     failed = failed_variants(nominal, refits, cut)
     note = ""
@@ -282,6 +320,24 @@ def challenge_run(
     return report
 
 
+def safe_challenge(directory: Path, tables, cut: float, run=None) -> dict:
+    """challenge_run, but an error in one lead is recorded instead of ending the step."""
+    run = run or challenge_run
+    try:
+        return run(directory, tables, cut)
+    except Exception as error:  # one lead must not stop the rest
+        name = json.loads((Path(directory) / "run.json").read_text())["spec"]["name"]
+        LOG.exception("%s: challenge failed", name)
+        return {
+            "pl_name": name,
+            "survives": False,
+            "failed": [f"error: {type(error).__name__}: {error}"],
+            "refits": [],
+            "n_seasons": 0,
+            "two_epoch_note": "",
+        }
+
+
 def summary_row(report: dict) -> dict:
     second = report.get("independent_reduction") or {}
     depths = report.get("segment_depths", [])
@@ -314,7 +370,7 @@ def main(argv: list[str] | None = None) -> None:  # pragma: no cover - full run
     directories = [runner.ROOT / p for p in leads.run_directory]
     reports = pool.run_all(
         partial(
-            challenge_run,
+            safe_challenge,
             tables=runner.load_tables(),
             cut=diagnose.duration_cut(),
         ),

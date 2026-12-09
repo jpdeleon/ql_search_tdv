@@ -1,0 +1,38 @@
+{
+  "pl_name": "KELT-2 A b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/KELT-2_A_b/TESS_200_pdcsap",
+  "fit": "published",
+  "db_dt": -0.07515400882823735,
+  "db_dt_err": 0.2096067684744735,
+  "b_candidate": false,
+  "dt14_dt_min_yr": -1.9597137955919572,
+  "dt14_dt_err_min_yr": 0.5615915516992503,
+  "duration_sigma": 3.4895713613609427,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": -0.9700558899325484,
+  "n_segments": 3,
+  "flags": [
+    "b_at_boundary",
+    "low_b",
+    "shape_sign_mismatch"
+  ],
+  "segments": [
+    {
+      "segment": 71,
+      "mission": "TESS",
+      "transits_with_both_contacts": 4
+    },
+    {
+      "segment": 72,
+      "mission": "TESS",
+      "transits_with_both_contacts": 4
+    },
+    {
+      "segment": 1751,
+      "mission": "TESS",
+      "transits_with_both_contacts": 0
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}
