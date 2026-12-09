@@ -1,0 +1,194 @@
+{
+  "refits": [
+    {
+      "variant": "window_5",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "needs >= 2 usable sectors with transits; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound, S104 mid_time_at_bound"
+    },
+    {
+      "variant": "window_14",
+      "db_dt": 0.01581914044165094,
+      "dt14_dt_min_yr": -24.426556136340178,
+      "dt14_dt_err_min_yr": 1.1683964084852274,
+      "duration_sigma": 20.906052054720103,
+      "delta_bic": 89.45695869862361,
+      "reason": "trend at 9.5 sigma but flagged: most_sectors_excluded; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound"
+    },
+    {
+      "variant": "sap_flux",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "needs >= 2 usable sectors with transits; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound, S104 mid_time_at_bound"
+    },
+    {
+      "variant": "limb_dark_low",
+      "db_dt": 0.013288459681836418,
+      "dt14_dt_min_yr": -23.723681037402176,
+      "dt14_dt_err_min_yr": 1.0497279473390453,
+      "duration_sigma": 22.599837507936527,
+      "delta_bic": 129.04308128926326,
+      "reason": "trend at 11.4 sigma but flagged: most_sectors_excluded; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound"
+    },
+    {
+      "variant": "limb_dark_high",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "needs >= 2 usable sectors with transits; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound, S104 mid_time_at_bound"
+    },
+    {
+      "variant": "no_prior",
+      "db_dt": 0.015082073125935657,
+      "dt14_dt_min_yr": -23.933261028931774,
+      "dt14_dt_err_min_yr": 1.1263017877608499,
+      "duration_sigma": 21.249421148937728,
+      "delta_bic": 96.95285803582415,
+      "reason": "trend at 9.9 sigma but flagged: most_sectors_excluded; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound"
+    },
+    {
+      "variant": "eccentric_fast",
+      "db_dt": 0.015288861928649786,
+      "dt14_dt_min_yr": -23.324287582280533,
+      "dt14_dt_err_min_yr": 1.0323010191891526,
+      "duration_sigma": 22.59446338685318,
+      "delta_bic": 305.52483479799326,
+      "reason": "trend at 17.5 sigma but flagged: most_sectors_excluded; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound"
+    },
+    {
+      "variant": "eccentric_slow",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "needs >= 2 usable sectors with transits; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound, S104 mid_time_at_bound"
+    },
+    {
+      "variant": "without_1",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "needs >= 2 usable sectors with transits; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound, S104 mid_time_at_bound"
+    },
+    {
+      "variant": "without_95+96",
+      "db_dt": 0.03645256359071502,
+      "dt14_dt_min_yr": -27.1484382671123,
+      "dt14_dt_err_min_yr": 0.9076132682766671,
+      "duration_sigma": 29.911901044219487,
+      "delta_bic": 83.45669505402815,
+      "reason": "b drifts at 9.2 sigma (dBIC=83.5); excluded: S103 mid_time_at_bound"
+    },
+    {
+      "variant": "without_103+104",
+      "db_dt": null,
+      "dt14_dt_min_yr": null,
+      "dt14_dt_err_min_yr": null,
+      "duration_sigma": null,
+      "delta_bic": null,
+      "reason": "needs >= 2 usable sectors with transits; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound"
+    }
+  ],
+  "failed": [
+    "window_5",
+    "sap_flux",
+    "limb_dark_high",
+    "eccentric_slow",
+    "without_1",
+    "without_103+104",
+    "independent_SPOC_20"
+  ],
+  "n_seasons": 3,
+  "two_epoch_note": "",
+  "survives": false,
+  "independent_reduction": {
+    "variant": "independent_SPOC_20",
+    "db_dt": null,
+    "dt14_dt_min_yr": null,
+    "dt14_dt_err_min_yr": null,
+    "duration_sigma": null,
+    "delta_bic": null,
+    "reason": "needs >= 2 usable sectors with transits; excluded: S95 mid_time_at_bound, S96 mid_time_at_bound, S103 mid_time_at_bound, S104 mid_time_at_bound"
+  },
+  "pl_name": "HD 1397 b",
+  "duration_cut": 3.0,
+  "segment_depths": [
+    {
+      "segment": 1,
+      "n_points": 353,
+      "depth": 0.002279128892900717,
+      "depth_err": 1.4705091845877218e-05,
+      "detected": true,
+      "depth_upper_3sigma": null,
+      "crowdsap": 0.99850088,
+      "flfrcsap": 0.96531636,
+      "oot_scatter": 0.00027628359225092733
+    },
+    {
+      "segment": 95,
+      "n_points": 361,
+      "depth": 0.0007862013255390821,
+      "depth_err": 1.8118908969965403e-05,
+      "detected": true,
+      "depth_upper_3sigma": null,
+      "crowdsap": 0.99856323,
+      "flfrcsap": 0.9647752,
+      "oot_scatter": 0.00034425927042934263
+    },
+    {
+      "segment": 96,
+      "n_points": 361,
+      "depth": 0.0004584713517552519,
+      "depth_err": 1.5024864706973367e-05,
+      "detected": true,
+      "depth_upper_3sigma": null,
+      "crowdsap": 0.99874413,
+      "flfrcsap": 0.96479255,
+      "oot_scatter": 0.00028547242943249395
+    },
+    {
+      "segment": 103,
+      "n_points": 360,
+      "depth": 0.00035692883120519436,
+      "depth_err": 2.281907367890726e-05,
+      "detected": true,
+      "depth_upper_3sigma": null,
+      "crowdsap": 0.99849218,
+      "flfrcsap": 0.96290898,
+      "oot_scatter": 0.00043296148152326824
+    },
+    {
+      "segment": 104,
+      "n_points": 360,
+      "depth": 0.00021526151239759095,
+      "depth_err": 1.723510415588556e-05,
+      "detected": true,
+      "depth_upper_3sigma": null,
+      "crowdsap": 0.99848139,
+      "flfrcsap": 0.96571761,
+      "oot_scatter": 0.0003270131090569926
+    }
+  ],
+  "eclipsing_binary": {
+    "odd_even_sigma": -21.789202016888584,
+    "secondary_depth": -3.9894983492327896e-05,
+    "secondary_sigma": -4.560766244701397
+  },
+  "manual_checks": [
+    "scattered light",
+    "pulsations",
+    "starspot crossings",
+    "blending"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "pl_name": "TOI-2094 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/TOI-2094_b/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": 0.1825838523968716,
+  "db_dt_err": 0.06888805547871858,
+  "b_candidate": false,
+  "dt14_dt_min_yr": -21.705925710189664,
+  "dt14_dt_err_min_yr": 5.509877129283429,
+  "duration_sigma": 3.939457305650038,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 6.331699989965479,
+  "n_segments": 34,
+  "flags": [
+    "excluded_sectors",
+    "most_sectors_excluded"
+  ],
+  "segments": [
+    {
+      "segment": 14,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 15,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 16,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 17,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 19,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 20,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 21,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 22,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 23,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 24,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 25,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 26,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 40,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 47,
+      "mission": "TESS",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 49,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 50,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 51,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 52,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 53,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 54,
+      "mission": "TESS",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 55,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 56,
+      "mission": "TESS",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 57,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 58,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 59,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 60,
+      "mission": "TESS",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 73,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 74,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 76,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 77,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 78,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 79,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 80,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 81,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 82,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 83,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    },
+    {
+      "segment": 84,
+      "mission": "TESS",
+      "transits_with_both_contacts": 2
+    },
+    {
+      "segment": 85,
+      "mission": "TESS",
+      "transits_with_both_contacts": 0
+    },
+    {
+      "segment": 86,
+      "mission": "TESS",
+      "transits_with_both_contacts": 1
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

@@ -1,0 +1,170 @@
+{
+  "spec": {
+    "name": "WASP-84 c",
+    "mission": "TESS",
+    "target_id": 350293646,
+    "exptime": 120,
+    "pipeline": "SPOC",
+    "segments": [
+      34,
+      61,
+      88
+    ],
+    "ephemeris": {
+      "period": 1.4468849,
+      "epoch_bjd": 2457952.4543,
+      "duration_d": 0.04629166666666667
+    },
+    "a_rs_prior": [
+      6.647944591545584,
+      0.19182011818779945
+    ],
+    "max_timing_offset_d": 0.0
+  },
+  "settings": {
+    "window_durations": 8.0,
+    "limb_darkening": [
+      0.35,
+      0.25
+    ],
+    "use_prior": true,
+    "flux_type": "pdcsap",
+    "max_timing_offset_d": 0.0,
+    "seed": 0
+  },
+  "quicklook_revision": "3513605",
+  "started_utc": "2026-12-07T19:37:13+00:00",
+  "command": "python -m tdvsurvey.search --planet 'WASP-84 c'",
+  "inputs": [
+    {
+      "file": "tess2021014023720-s0034-0000000350293646-0204-s_lc.fits",
+      "sha256": "beed7ac32c136fa681c884cc9bc7b6687be52d24922f8a268a4890840126471b"
+    },
+    {
+      "file": "tess2023018032328-s0061-0000000350293646-0250-s_lc.fits",
+      "sha256": "c033edb20fe723285a2160ebc0a9efa494dbb004e8e233aeb50c9990bc60bf4a"
+    },
+    {
+      "file": "tess2025014115807-s0088-0000000350293646-0285-s_lc.fits",
+      "sha256": "fe3761b52fc5d3280c27557d3b7cc97fd8cb50d3c4c49004d4631587a9ab227e"
+    }
+  ],
+  "segments": [
+    {
+      "number": 34,
+      "mission": "TESS",
+      "tmin": 2459229.093614054,
+      "tmax": 2459254.070265011,
+      "crowdsap": 0.98156184,
+      "flfrcsap": 0.88356966,
+      "pipeline": "NASA/Ames",
+      "detector": "1-3",
+      "aperture_pixels": 14,
+      "exposure_d": 0.001388888888888889
+    },
+    {
+      "number": 61,
+      "mission": "TESS",
+      "tmin": 2459963.916995867,
+      "tmax": 2459987.7504286133,
+      "crowdsap": 0.98113036,
+      "flfrcsap": 0.89084125,
+      "pipeline": "NASA/Ames",
+      "detector": "1-3",
+      "aperture_pixels": 15,
+      "exposure_d": 0.001388888888888889
+    },
+    {
+      "number": 88,
+      "mission": "TESS",
+      "tmin": 2460692.778626019,
+      "tmax": 2460716.964901567,
+      "crowdsap": 0.98027933,
+      "flfrcsap": 0.87994295,
+      "pipeline": "NASA/Ames",
+      "detector": "1-3",
+      "aperture_pixels": 14,
+      "exposure_d": 0.0013888888888889
+    }
+  ],
+  "status": "fitted",
+  "primary": "published",
+  "period_check": {
+    "period": 1.44294020514283,
+    "epoch_bjd": 2459229.473282713,
+    "sde": 3.9839950176699435,
+    "consistent": false,
+    "method": "tls"
+  },
+  "fits": {
+    "published": {
+      "n_segments": 3,
+      "baseline_yr": 2.0202288298518956,
+      "db_dt": -0.15566986500352503,
+      "db_dt_err": 0.042403122223947466,
+      "b_sigma": 3.671188743634764,
+      "delta_bic": 12.784479610830665,
+      "dt14_dt_min_yr": 10.897537758846532,
+      "dt14_dt_err_min_yr": 2.0255155242169103,
+      "duration_sigma": 5.380130454966351,
+      "a_rs": 6.6719493494897675,
+      "is_candidate": true,
+      "flags": [
+        "excluded_sectors",
+        "t0_offset",
+        "depth_change"
+      ],
+      "reason": "b drifts at 3.7 sigma (dBIC=12.8); excluded: S88 no_transit",
+      "n_timed_transits": 0,
+      "segments": [
+        {
+          "segment": 34,
+          "t_mid_bjd": 2459240.204283366,
+          "n_transits": 16,
+          "b": 0.7154224459096098,
+          "b_err": 0.04766275425222824,
+          "rp_rs": 0.023318038006242086,
+          "rp_rs_err": 0.001658493706193688,
+          "depth": 0.0005437308964605504,
+          "depth_err": 7.700845189920476e-05,
+          "t14_min": 73.30080843062765,
+          "t14_err_min": 3.5160269943367686,
+          "dt0_min": -1.0458714006575711,
+          "dt0_err_min": 1.8005860465786372
+        },
+        {
+          "segment": 61,
+          "t_mid_bjd": 2459978.0928634694,
+          "n_transits": 13,
+          "b": 0.40093369669033585,
+          "b_err": 0.10285719219544434,
+          "rp_rs": 0.03471081785824847,
+          "rp_rs_err": 0.0010589993666721732,
+          "depth": 0.0012048408763885008,
+          "depth_err": 7.131162342720202e-05,
+          "t14_min": 95.31632838544911,
+          "t14_err_min": 2.0933365538185966,
+          "dt0_min": -17.120408408383387,
+          "dt0_err_min": 0.9620077811968913
+        },
+        {
+          "segment": 88,
+          "t_mid_bjd": 2460702.9829883534,
+          "n_transits": 15,
+          "b": 0.9179056027648685,
+          "b_err": 0.03741603710970909,
+          "rp_rs": 0.017971499050778755,
+          "rp_rs_err": 0.0038299227742765564,
+          "depth": 0.0003229747781321417,
+          "depth_err": 0.00013406582578356235,
+          "t14_min": 44.2024975343182,
+          "t14_err_min": 7.374682395579603,
+          "dt0_min": 5.393514031460927,
+          "dt0_err_min": 3.931426284361344
+        }
+      ]
+    }
+  },
+  "offsets_d": {},
+  "finished_utc": "2026-12-07T19:37:19+00:00"
+}

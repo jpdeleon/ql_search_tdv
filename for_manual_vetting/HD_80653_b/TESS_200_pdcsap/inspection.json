@@ -1,0 +1,29 @@
+{
+  "pl_name": "HD 80653 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/HD_80653_b/TESS_200_pdcsap",
+  "fit": "published",
+  "db_dt": 0.16786588761584395,
+  "db_dt_err": 0.04007803496927339,
+  "b_candidate": true,
+  "dt14_dt_min_yr": -14.020359224374278,
+  "dt14_dt_err_min_yr": 2.5669529421812385,
+  "duration_sigma": 5.461868425394912,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 16.850184026171654,
+  "n_segments": 2,
+  "flags": [],
+  "segments": [
+    {
+      "segment": 72,
+      "mission": "TESS",
+      "transits_with_both_contacts": 25
+    },
+    {
+      "segment": 1751,
+      "mission": "TESS",
+      "transits_with_both_contacts": 5
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

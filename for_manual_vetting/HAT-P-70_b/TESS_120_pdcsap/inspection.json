@@ -1,0 +1,32 @@
+{
+  "pl_name": "HAT-P-70 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/HAT-P-70_b/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": -0.007936440509695164,
+  "db_dt_err": 0.0015036725930482064,
+  "b_candidate": true,
+  "dt14_dt_min_yr": 0.9605482209272272,
+  "dt14_dt_err_min_yr": 0.3158931850414247,
+  "duration_sigma": 3.040737396095663,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 27.16453390544925,
+  "n_segments": 2,
+  "flags": [
+    "contamination_varies",
+    "t0_offset"
+  ],
+  "segments": [
+    {
+      "segment": 32,
+      "mission": "TESS",
+      "transits_with_both_contacts": 9
+    },
+    {
+      "segment": 98,
+      "mission": "TESS",
+      "transits_with_both_contacts": 14
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}

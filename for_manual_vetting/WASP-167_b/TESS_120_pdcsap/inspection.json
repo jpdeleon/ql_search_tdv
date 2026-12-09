@@ -1,0 +1,46 @@
+{
+  "pl_name": "WASP-167 b",
+  "run_directory": "/mnt_ut2/raid_ut2/home/jerome/github/research/project/ql_search_tdv/runs/search/WASP-167_b/TESS_120_pdcsap",
+  "fit": "published",
+  "db_dt": -0.004723071886114959,
+  "db_dt_err": 0.0006169672710418057,
+  "b_candidate": true,
+  "dt14_dt_min_yr": 0.8069575656452062,
+  "dt14_dt_err_min_yr": 0.15512796858578198,
+  "duration_sigma": 5.20188314848575,
+  "duration_cut": 3.0,
+  "duration_significant": true,
+  "delta_bic": 56.9942381502251,
+  "n_segments": 5,
+  "flags": [
+    "contamination_varies"
+  ],
+  "segments": [
+    {
+      "segment": 10,
+      "mission": "TESS",
+      "transits_with_both_contacts": 10
+    },
+    {
+      "segment": 37,
+      "mission": "TESS",
+      "transits_with_both_contacts": 10
+    },
+    {
+      "segment": 64,
+      "mission": "TESS",
+      "transits_with_both_contacts": 12
+    },
+    {
+      "segment": 101,
+      "mission": "TESS",
+      "transits_with_both_contacts": 11
+    },
+    {
+      "segment": 102,
+      "mission": "TESS",
+      "transits_with_both_contacts": 11
+    }
+  ],
+  "note": "T14 and b come from the same shape fit and are statistically dependent. The Quicklook candidate flag tests the impact-parameter slope."
+}
