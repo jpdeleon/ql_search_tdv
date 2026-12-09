@@ -15,6 +15,7 @@ import h5py
 import numpy as np
 import pandas as pd
 import quicklook
+from astropy.timeseries import BoxLeastSquares
 from quicklook.tdv import a_rs_from_star
 from transitleastsquares import transitleastsquares
 from transitleastsquares.grid import period_grid
@@ -34,6 +35,9 @@ LARGE_TTV_OFFSET_D = {"KOI-142 b": 0.7, "TOI-2535 b": 0.35, "TOI-216.02": 0.2}
 PRIOR_FLOOR = 0.1
 PERIOD_SEARCH_FRACTION = 0.003
 PERIOD_MATCH = 5e-4
+# Fallback search below the TLS period floor (see period_check).
+BLS_OVERSAMPLING = 5  # trial periods per transit-duration phase drift
+BLS_DURATION_FACTORS = (0.5, 0.75, 1.0, 1.5)
 
 
 @dataclass(frozen=True)
@@ -240,50 +244,85 @@ def quicklook_revision() -> str:
     return done.stdout.strip() or "unknown"
 
 
-def _oversampling(span_d: float, low: float, high: float) -> int:
+def _oversampling(span_d: float, low: float, high: float) -> int | None:
     """Smallest oversampling that keeps TLS inside ``(low, high)``.
 
     TLS silently searches its full default grid when the requested window holds
-    too few trial periods.
+    too few trial periods. Returns ``None`` when no TLS grid fits the window:
+    TLS floors its grid at a Roche-limit period (about 0.6 d for a Sun-like
+    star), so ultra-short periods have none.
     """
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         for factor in (3, 10, 30, 100, 300, 1000, 3000):
-            grid = period_grid(
-                1.0,
-                1.0,
-                span_d,
-                low,
-                high,
-                oversampling_factor=factor,
-                n_transits_min=1,
-            )
-            if grid.min() >= low and grid.max() <= high:
+            try:
+                grid = period_grid(
+                    1.0,
+                    1.0,
+                    span_d,
+                    low,
+                    high,
+                    oversampling_factor=factor,
+                    n_transits_min=1,
+                )
+            except ValueError:  # empty grid: the window is below the TLS floor
+                return None
+            if grid.size and grid.min() >= low and grid.max() <= high:
                 return factor
-    raise ValueError(f"Cannot build a period grid inside {low}-{high} d")
+    return None
+
+
+def _tls_peak(time, flux, low: float, high: float, factor: int) -> tuple:
+    found = transitleastsquares(time, flux, verbose=False).power(
+        period_min=low,
+        period_max=high,
+        n_transits_min=1,
+        oversampling_factor=factor,
+        use_threads=1,
+        show_progress_bar=False,
+    )
+    return float(found.period), float(found.T0), float(found.SDE)
+
+
+def _bls_peak(time, flux, eph: engine.Ephemeris, low: float, high: float) -> tuple:
+    """Box least squares over ``(low, high)``; it has no period floor."""
+    span = float(np.ptp(time))
+    step = eph.period * eph.duration_d / (span * BLS_OVERSAMPLING)
+    periods = np.linspace(low, high, int(np.ceil((high - low) / step)) + 1)
+    durations = [
+        f * eph.duration_d for f in BLS_DURATION_FACTORS if f * eph.duration_d < low
+    ]
+    result = BoxLeastSquares(time, flux).power(periods, durations, objective="snr")
+    power = np.asarray(result.power)
+    best = int(np.argmax(power))
+    spread = float(np.std(power))
+    sde = (power[best] - float(np.mean(power))) / spread if spread > 0 else np.nan
+    return float(result.period[best]), float(result.transit_time[best]), float(sde)
 
 
 def period_check(light: engine.LightSet, eph: engine.Ephemeris) -> dict:
-    """TLS in a narrow range around the catalog period, to catch wrong signals."""
+    """Search a narrow range around the catalog period, to catch wrong signals.
+
+    TLS is used where its period grid reaches the window; below its floor
+    (ultra-short periods) box least squares runs instead, and ``method`` says
+    which one did.
+    """
     flat = engine.flatten(light, eph, engine.Settings.window_durations, {})
     keep = np.isfinite(flat.time + flat.flux)
     time, flux = flat.time[keep], flat.flux[keep]
     low = eph.period * (1 - PERIOD_SEARCH_FRACTION)
     high = eph.period * (1 + PERIOD_SEARCH_FRACTION)
-    found = transitleastsquares(time, flux, verbose=False).power(
-        period_min=low,
-        period_max=high,
-        n_transits_min=1,
-        oversampling_factor=_oversampling(float(np.ptp(time)), low, high),
-        use_threads=1,
-        show_progress_bar=False,
-    )
-    period = float(found.period)
+    factor = _oversampling(float(np.ptp(time)), low, high)
+    if factor is None:
+        method, (period, epoch, sde) = "bls", _bls_peak(time, flux, eph, low, high)
+    else:
+        method, (period, epoch, sde) = "tls", _tls_peak(time, flux, low, high, factor)
     return {
         "period": period,
-        "epoch_bjd": float(found.T0),
-        "sde": float(found.SDE) if np.isfinite(found.SDE) else None,
+        "epoch_bjd": epoch,
+        "sde": sde if np.isfinite(sde) else None,
         "consistent": bool(abs(period / eph.period - 1) <= PERIOD_MATCH),
+        "method": method,
     }
 
 
