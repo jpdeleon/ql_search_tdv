@@ -1,0 +1,138 @@
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-11-25 10:38:41.288 | INFO     | quicklook.tql:__init__:375 - Generating quicklook for TIC21113347...
+2026-11-25 10:38:45.089 | INFO     | quicklook.tql:parse_exofop_info:574 - Catalog names:
+	TIC 21113347
+	2MASS J12270898-4858423
+	2MASS J12270898-4858423 A
+	APASS 23165994
+	Gaia DR2 6128363666439822208
+	Gaia DR3 6128363666439822208
+	HATS-58 A
+	TOI-3497
+	UCAC4 206-063807
+	WISE J122708.96-485842.4
+	WISE J122708.96-485842.4 A
+2026-11-25 10:38:45.149 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC21113347:
+2026-11-25 10:38:45.169 | INFO     | quicklook.tql:get_toi_ephem:1399 - Parameters for TIC 21113347.01:
+2026-11-25 10:38:45.169 | INFO     | quicklook.tql:get_toi_ephem:1415 - epoch: 2459310.816804, 0.00075827143 d
+2026-11-25 10:38:45.169 | INFO     | quicklook.tql:get_toi_ephem:1415 - per: 4.2180759756013515, 6.405076e-06 d
+2026-11-25 10:38:45.169 | INFO     | quicklook.tql:get_toi_ephem:1415 - dur: 3.5060864583149884, 0.066324756 hr
+2026-11-25 10:38:46.211 | WARNING  | quicklook.tql:query_simbad:728 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+2026-11-25 10:39:23.261 | INFO     | quicklook.tql:get_lc:825 - All available lightcurves:
+       author          mission  t_exptime
+0        SPOC   TESS Sector 37       20.0
+1        SPOC   TESS Sector 37      120.0
+2        SPOC   TESS Sector 64       20.0
+3        SPOC   TESS Sector 64      120.0
+4        SPOC  TESS Sector 100       20.0
+5        SPOC  TESS Sector 101       20.0
+6        SPOC   TESS Sector 99       20.0
+7        SPOC  TESS Sector 100      120.0
+8        SPOC  TESS Sector 101      120.0
+9        SPOC   TESS Sector 99      120.0
+10  TESS-SPOC   TESS Sector 37      600.0
+11  TESS-SPOC   TESS Sector 64      200.0
+12        QLP   TESS Sector 37      600.0
+13        QLP   TESS Sector 64      200.0
+14        QLP  TESS Sector 100      200.0
+15        QLP  TESS Sector 101      200.0
+16        QLP   TESS Sector 99      200.0
+17      CDIPS   TESS Sector 37     1800.0
+2026-11-25 10:39:23.271 | INFO     | quicklook.tql:get_lc:834 - Available sectors: [37, 64, 99, 100, 101]
+2026-11-25 10:39:23.500 | INFO     | quicklook.tql:get_lc:906 - Filtered lightcurves based on query ({'author': 'spoc', 'exptime': 120, 'sector': None}):
+  author          mission  t_exptime
+0   SPOC   TESS Sector 37      120.0
+1   SPOC   TESS Sector 64      120.0
+2   SPOC  TESS Sector 100      120.0
+3   SPOC  TESS Sector 101      120.0
+4   SPOC   TESS Sector 99      120.0
+2026-11-25 10:39:23.500 | INFO     | quicklook.tql:get_lc:911 - Downloading all spoc lcs...
+2026-11-25 10:39:38.602 | INFO     | quicklook.tql:_sort_by_time:264 - Stitched light curve was out of time order; sorting by time.
+2026-11-25 10:39:39.403 | INFO     | quicklook.tql:get_lc:930 - Downloaded all spoc (exp=120 s) lcs in sectors 37, 64, 99, 100, 101.
+2026-11-25 10:39:39.403 | INFO     | quicklook.tql:get_lc:989 - Applying sigma clip on raw lc with 
+2026-11-25 10:39:39.403 | INFO     | quicklook.tql:get_lc:990 - (lower,upper)=(10.0, 5.0)...
+2026-11-25 10:39:40.001 | INFO     | quicklook.tql:flatten_raw_lc:1868 - Using biweight method to flatten raw lc.
+2026-11-25 10:39:46.000 | INFO     | quicklook.tql:_tls_power_kwargs:1508 - use_priors=False: TLS will use Sun-like defaults (R_star=1, M_star=1)
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/gputls/core.py:8: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+2026-11-25 10:39:48.406 | INFO     | quicklook.tql:run_tls:1462 - Running GTLS on GPU
+The Gaia ESA Archive will be down as of 25 November 12:00 CET for preparation of the Gaia DR4 release on 2 December 12:00 CET. In case of questions or feedback, please consult the Gaia helpdesk at https://www.cosmos.esa.int/web/gaia/gaia-helpdesk.
+GPU Transit Least Squares GTLS 0.5.1 (Jan-2026)
+Searching 79772 data points, 4467 periods from 4.007 to 4.429 days
+  0%|          | 0/37 [00:00<?, ?it/s]  3%|▎         | 1/37 [00:00<00:16,  2.14it/s]  8%|▊         | 3/37 [00:00<00:06,  5.14it/s] 11%|█         | 4/37 [00:00<00:05,  6.17it/s] 14%|█▎        | 5/37 [00:00<00:04,  6.93it/s] 16%|█▌        | 6/37 [00:00<00:04,  7.52it/s] 19%|█▉        | 7/37 [00:01<00:03,  7.98it/s] 22%|██▏       | 8/37 [00:01<00:03,  8.30it/s] 24%|██▍       | 9/37 [00:01<00:03,  8.52it/s] 27%|██▋       | 10/37 [00:01<00:03,  8.53it/s] 30%|██▉       | 11/37 [00:01<00:02,  8.74it/s] 32%|███▏      | 12/37 [00:01<00:02,  9.03it/s] 35%|███▌      | 13/37 [00:01<00:02,  9.18it/s] 41%|████      | 15/37 [00:01<00:02,  9.62it/s] 46%|████▌     | 17/37 [00:02<00:01, 10.14it/s] 51%|█████▏    | 19/37 [00:02<00:01, 10.86it/s] 57%|█████▋    | 21/37 [00:02<00:01, 11.62it/s] 62%|██████▏   | 23/37 [00:02<00:01, 11.24it/s] 68%|██████▊   | 25/37 [00:02<00:01, 10.86it/s] 73%|███████▎  | 27/37 [00:03<00:00, 10.29it/s] 78%|███████▊  | 29/37 [00:03<00:00, 10.11it/s] 84%|████████▍ | 31/37 [00:03<00:00,  8.98it/s] 86%|████████▋ | 32/37 [00:03<00:00,  8.98it/s] 89%|████████▉ | 33/37 [00:03<00:00,  9.09it/s] 92%|█████████▏| 34/37 [00:03<00:00,  8.69it/s] 95%|█████████▍| 35/37 [00:04<00:00,  8.34it/s] 97%|█████████▋| 36/37 [00:04<00:00,  8.60it/s]100%|██████████| 37/37 [00:04<00:00,  8.11it/s]100%|██████████| 37/37 [00:12<00:00,  2.85it/s]
+2026-11-25 10:40:13.274 | INFO     | quicklook.tql:run_epoch_check:1581 - Epoch check (TFOP ephem): 25 covered transit(s), stacked dip SNR=104.6 (random-phase 95th pct 2.4) -> DETECTED
+2026-11-25 10:40:13.730 | WARNING  | quicklook.tql:_stellar_prior_kwargs:1816 - ExoFOP stellar params present but unusable; skipping priors
+2026-11-25 10:40:32.496 | INFO     | quicklook.precession_pipeline:_log_precession_results:259 - Precession search: 5 sector(s) fitted over 4.91 yr, db/dt=-0.0005±0.0020/yr (0.3 sigma, dBIC=-1.5) -> no significant trend (0.3 sigma, dBIC=-1.5) [flags: contamination_varies]
+2026-11-25 10:40:32.511 | INFO     | quicklook.tql:plot_tql:2725 - Creating panels...
+2026-11-25 10:40:32.708 | INFO     | quicklook.tql:plot_tql:2729 - Plotting raw light curve...
+2026-11-25 10:40:32.973 | INFO     | quicklook.tql:plot_tql:2744 - Running Lomb-Scargle periodogram...
+2026-11-25 10:40:33.223 | INFO     | quicklook.tql:init_gls:1849 - Estimating rotation period using Generalized Lomb-Scargle (GLS) periodogram...
+2026-11-25 10:40:49.282 | INFO     | quicklook.tql:plot_tql:2794 - Appending TLS results...
+2026-11-25 10:40:49.291 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC21113347:
+2026-11-25 10:40:49.293 | INFO     | quicklook.tql:plot_tql:2798 - Plotting phase-folded light curve...
+2026-11-25 10:40:50.792 | INFO     | quicklook.tql:plot_tql:2854 - Plotting TLS periodogram...
+2026-11-25 10:40:50.835 | INFO     | quicklook.tql:plot_tql:2865 - Plotting flattened light curve...
+2026-11-25 10:40:51.332 | INFO     | quicklook.tql:plot_tql:2870 - Plotting TPF...
+2026-11-25 10:40:53.790 | INFO     | quicklook.tql:get_tpf:1262 - All available TPFs:
+       author          mission  t_exptime
+0        SPOC   TESS Sector 37       20.0
+1        SPOC   TESS Sector 37      120.0
+2        SPOC   TESS Sector 64       20.0
+3        SPOC   TESS Sector 64      120.0
+4        SPOC  TESS Sector 100       20.0
+5        SPOC  TESS Sector 101       20.0
+6        SPOC   TESS Sector 99       20.0
+7        SPOC  TESS Sector 100      120.0
+8        SPOC  TESS Sector 101      120.0
+9        SPOC   TESS Sector 99      120.0
+10  TESS-SPOC   TESS Sector 37      600.0
+11  TESS-SPOC   TESS Sector 64      200.0
+2026-11-25 10:40:53.842 | INFO     | quicklook.tql:get_tpf:1269 - Using SPOC TPF...
+2026-11-25 10:41:08.577 | INFO     | quicklook.tql:get_tpf:1279 - Downloading TPF...
+2026-11-25 10:41:53.818 | INFO     | quicklook.tql:get_tpf:1291 - Downloaded SPOC (exp=20.0 s) TPF in sector 101.
+2026-11-25 10:41:56.220 | INFO     | quicklook.tql:plot_tql:2901 - Querying DSS data...
+2026-11-25 10:41:56.849 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:959 - Plotting nearby Gaia sources on survey image.
+2026-11-25 10:41:58.200 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:986 - Querying dss1 (2.18 arcmin x 2.18 arcmin) archival image...
+2026-11-25 10:42:01.174 | INFO     | quicklook.tql:plot_tql:2951 - Plotting odd-even transit...
+2026-11-25 10:42:03.061 | INFO     | quicklook.tql:plot_tql:2963 - Plotting secondary eclipse...
+WARNING: TimeDeltaMissingUnitWarning: Numerical value without unit or explicit format passed to TimeDelta, assuming days [astropy.time.core]
+2026-11-25 10:42:06.721 | INFO     | quicklook.tql:plot_tql:2976 - Creating summary panel...
+2026-11-25 10:42:06.721 | DEBUG    | quicklook.tql:_summary_sections:2140 - Could not parse stellar param 'srad': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'srad_e': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2140 - Could not parse stellar param 'mass': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'mass_e': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2140 - Could not parse stellar param 'teff': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'teff_e': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2140 - Could not parse stellar param 'logg': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'logg_e': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:06.722 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'dist_e': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:42:24.200 | INFO     | quicklook.tql:plot_tql:3000 - Saved: TIC21113347_sall_pdcsap_sc.png
+2026-11-25 10:42:27.809 | INFO     | quicklook.precession_pipeline:_save_precession_figure:275 - Saved: TIC21113347_sall_pdcsap_sc_precession.png
+2026-11-25 10:42:27.878 | INFO     | quicklook.tql:plot_tql:3010 - Saved: TIC21113347_sall_pdcsap_sc_tls.h5
+2026-11-25 10:42:27.878 | INFO     | quicklook.tql:plot_tql:3019 - #----------Runtime: 226.59 s----------#
+
+Generalized LS - statistical output
+-----------------------------------
+Number of input points:      78202
+Weighted mean of dataset:   1.000097
+Weighted rms of dataset:    0.002602
+Time base:                  1817.177634
+Number of frequency points:    432
+
+Maximum power p [ZK]: 0.001383
+RMS of residuals:     0.002600
+  Mean weighted internal error:  0.002655
+Best sine frequency:  0.237066 +/- 0.000030
+Best sine period:     4.218229 +/- 0.000542
+Amplitude:            0.000139 +/- 0.000013
+-----------------------------------

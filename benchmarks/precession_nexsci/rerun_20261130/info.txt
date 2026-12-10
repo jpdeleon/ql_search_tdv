@@ -1,0 +1,3 @@
+quicklook commit 6a2508f, half-window 3.0, parallel -j 3
+start Mon Nov 30 12:18:00 PM JST 2026
+end Mon Nov 30 12:48:21 PM JST 2026

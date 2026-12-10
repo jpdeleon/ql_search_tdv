@@ -1,0 +1,1 @@
+/mnt_ut2/raid_ut2/home/jerome/github/research/project/quicklook/.venv/bin/quicklook run --name TIC6893917 --sector all --exptime 120 --period-limits 2.92616 3.23418 --tdv-search --tdv-mode planet --flatten-method notch --cores 1 --verbose --save --outdir benchmarks/precession_nexsci/rerun_notch_gp/KELT-17_b

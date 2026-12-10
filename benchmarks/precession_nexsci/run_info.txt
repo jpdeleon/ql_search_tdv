@@ -1,0 +1,2 @@
+branch feat/precession-per-sector-fold commit e02cc44, half-window 3.0 x T14 (6 x T14 total), exptime 120
+Wed Nov 25 10:32:46 AM JST 2026

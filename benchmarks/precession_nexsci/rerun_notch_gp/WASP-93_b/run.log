@@ -1,0 +1,147 @@
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-12-10 15:01:09.376 | INFO     | quicklook.tql:__init__:490 - Generating quicklook for TIC240681314...
+2026-12-10 15:01:13.306 | INFO     | quicklook.tql:parse_exofop_info:714 - Catalog names:
+	TIC 240681314
+	1SWASP J003750.11+511719.5
+	2MASS J00375011+5117195
+	APASS 56526709
+	Gaia DR2 415703635408772480
+	Gaia DR3 415703635408772480
+	TOI-1477
+	TYC 3261-01703-1
+	UCAC4 707-005167
+	WASP-93
+	WISE J003750.09+511719.6
+2026-12-10 15:01:13.339 | INFO     | quicklook.tql:get_planet_params:1506 - Querying ephemeris for TIC240681314:
+2026-12-10 15:01:13.341 | INFO     | quicklook.tql:get_toi_ephem:1548 - Parameters for TIC 240681314.01:
+2026-12-10 15:01:13.341 | INFO     | quicklook.tql:get_toi_ephem:1564 - epoch: 2459855.931978, 0.00054777006 d
+2026-12-10 15:01:13.341 | INFO     | quicklook.tql:get_toi_ephem:1564 - per: 2.73248092340943, 9.5258445e-05 d
+2026-12-10 15:01:13.341 | INFO     | quicklook.tql:get_toi_ephem:1564 - dur: 2.21393408356751, 0.03064199 hr
+2026-12-10 15:01:14.364 | WARNING  | quicklook.tql:query_simbad:875 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+2026-12-10 15:01:40.255 | INFO     | quicklook.tql:get_lc:972 - All available lightcurves:
+       author         mission  t_exptime
+0        SPOC  TESS Sector 17      120.0
+1        SPOC  TESS Sector 57       20.0
+2        SPOC  TESS Sector 57      120.0
+3        SPOC  TESS Sector 84      120.0
+4   TESS-SPOC  TESS Sector 17     1800.0
+5   TESS-SPOC  TESS Sector 57      200.0
+6   TESS-SPOC  TESS Sector 84      200.0
+7         QLP  TESS Sector 17     1800.0
+8         QLP  TESS Sector 57      200.0
+9         QLP  TESS Sector 84      200.0
+10      CDIPS  TESS Sector 17     1800.0
+11       TARS  TESS Sector 17     1800.0
+12       TARS  TESS Sector 57      200.0
+13       TARS  TESS Sector 84      200.0
+2026-12-10 15:01:40.255 | INFO     | quicklook.tql:get_lc:981 - Available sectors: [17, 57, 84]
+2026-12-10 15:01:40.316 | INFO     | quicklook.tql:get_lc:1053 - Filtered lightcurves based on query ({'author': 'spoc', 'exptime': 120, 'sector': None}):
+  author         mission  t_exptime
+0   SPOC  TESS Sector 17      120.0
+1   SPOC  TESS Sector 57      120.0
+2   SPOC  TESS Sector 84      120.0
+2026-12-10 15:01:40.316 | INFO     | quicklook.tql:get_lc:1058 - Downloading all spoc lcs...
+Warning: 26% (4475/16982) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+2026-12-10 15:01:40.813 | INFO     | quicklook.tql:get_lc:1077 - Downloaded all spoc (exp=120 s) lcs in sectors 17, 57, 84.
+2026-12-10 15:01:40.813 | INFO     | quicklook.tql:get_lc:1136 - Applying sigma clip on raw lc with 
+2026-12-10 15:01:40.813 | INFO     | quicklook.tql:get_lc:1137 - (lower,upper)=(10.0, 5.0)...
+2026-12-10 15:01:40.890 | INFO     | quicklook.tql:flatten_raw_lc:2056 - Using notch method to flatten raw lc.
+2026-12-10 15:03:39.586 | INFO     | quicklook.tql:_tls_power_kwargs:1679 - use_priors=False: TLS will use Sun-like defaults (R_star=1, M_star=1)
+2026-12-10 15:03:39.588 | DEBUG    | quicklook.tql:_get_gpu_tls:126 - GPU TLS unavailable (No module named 'cupy'); using CPU TLS
+2026-12-10 15:03:39.588 | INFO     | quicklook.tql:run_tls:1625 - Running TLS on CPU
+2026-12-10 15:03:39.589 | INFO     | quicklook.tql:_tls_power_kwargs:1679 - use_priors=False: TLS will use Sun-like defaults (R_star=1, M_star=1)
+Transit Least Squares TLS 2.3.0 (12 Nov 2026)
+Creating model cache for 27 durations
+Searching 46570 data points, 5244 periods from 2.596 to 2.869 days
+Using 1 of 128 CPU threads
+  0%|          | 0/5244 periods | 00:00<?  2%|▏         | 108/5244 periods | 00:00<00:04  4%|▍         | 226/5244 periods | 00:00<00:04  7%|▋         | 345/5244 periods | 00:00<00:04  9%|▉         | 464/5244 periods | 00:00<00:04 11%|█         | 582/5244 periods | 00:00<00:03 13%|█▎        | 700/5244 periods | 00:00<00:03 16%|█▌        | 819/5244 periods | 00:00<00:03 18%|█▊        | 937/5244 periods | 00:00<00:03 20%|██        | 1055/5244 periods | 00:00<00:03 22%|██▏       | 1173/5244 periods | 00:01<00:03 25%|██▍       | 1292/5244 periods | 00:01<00:03 27%|██▋       | 1410/5244 periods | 00:01<00:03 29%|██▉       | 1530/5244 periods | 00:01<00:03 31%|███▏      | 1649/5244 periods | 00:01<00:03 34%|███▎      | 1767/5244 periods | 00:01<00:02 36%|███▌      | 1885/5244 periods | 00:01<00:02 38%|███▊      | 2003/5244 periods | 00:01<00:02 40%|████      | 2121/5244 periods | 00:01<00:02 43%|████▎     | 2239/5244 periods | 00:01<00:02 45%|████▍     | 2359/5244 periods | 00:02<00:02 47%|████▋     | 2478/5244 periods | 00:02<00:02 50%|████▉     | 2597/5244 periods | 00:02<00:02 52%|█████▏    | 2716/5244 periods | 00:02<00:02 54%|█████▍    | 2835/5244 periods | 00:02<00:02 56%|█████▋    | 2954/5244 periods | 00:02<00:01 59%|█████▊    | 3073/5244 periods | 00:02<00:01 61%|██████    | 3193/5244 periods | 00:02<00:01 63%|██████▎   | 3312/5244 periods | 00:02<00:01 65%|██████▌   | 3431/5244 periods | 00:02<00:01 68%|██████▊   | 3550/5244 periods | 00:03<00:01 70%|███████   | 3671/5244 periods | 00:03<00:01 72%|███████▏  | 3790/5244 periods | 00:03<00:01 75%|███████▍  | 3909/5244 periods | 00:03<00:01 77%|███████▋  | 4029/5244 periods | 00:03<00:01 79%|███████▉  | 4148/5244 periods | 00:03<00:00 81%|████████▏ | 4267/5244 periods | 00:03<00:00 84%|████████▎ | 4385/5244 periods | 00:03<00:00 86%|████████▌ | 4503/5244 periods | 00:03<00:00 88%|████████▊ | 4622/5244 periods | 00:03<00:00 90%|█████████ | 4740/5244 periods | 00:04<00:00 93%|█████████▎| 4858/5244 periods | 00:04<00:00 95%|█████████▍| 4975/5244 periods | 00:04<00:00 97%|█████████▋| 5092/5244 periods | 00:04<00:00 99%|█████████▉| 5209/5244 periods | 00:04<00:00100%|██████████| 5244/5244 periods | 00:04<00:00
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/transitleastsquares/stats.py:770: RuntimeWarning: divide by zero encountered in scalar divide
+  snr_pink_per_transit[i] = (1 - mean_flux) / pinknoise
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/transitleastsquares/main.py:389: UserWarning: 653 of 676 transits without data. The true period may be twice the given period.
+  warnings.warn(
+2026-12-10 15:03:44.465 | INFO     | quicklook.tql:run_epoch_check:1759 - Epoch check (TFOP ephem): 22 covered transit(s), stacked dip SNR=110.7 (random-phase 95th pct 0.3) -> DETECTED
+2026-12-10 15:03:44.517 | INFO     | quicklook.tql:_stellar_prior_kwargs:2009 - Using ExoFOP stellar priors for the TDV a/Rs prior: {'R_star': 1.6, 'R_star_min': 1.5, 'R_star_max': 1.7, 'M_star': 1.4, 'M_star_min': 1.2, 'M_star_max': 1.7}
+2026-12-10 15:03:45.228 | INFO     | quicklook.tdv_pipeline:_log_tdv_results:320 - TDV search: 3 sector(s) fitted over 4.99 yr, db/dt=-0.0002±0.0027/yr (0.1 sigma, dBIC=-1.1) -> no significant trend (0.1 sigma, dBIC=-1.1) [flags: grazing_degeneracy, contamination_varies]
+2026-12-10 15:03:45.229 | INFO     | quicklook.tql:plot_tql:2915 - Creating panels...
+2026-12-10 15:03:45.283 | INFO     | quicklook.tql:plot_tql:2919 - Plotting raw light curve...
+2026-12-10 15:03:45.339 | INFO     | quicklook.tql:plot_tql:2932 - Running Lomb-Scargle periodogram...
+2026-12-10 15:03:45.381 | INFO     | quicklook.tql:init_gls:2035 - Estimating rotation period using Generalized Lomb-Scargle (GLS) periodogram...
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/astropy/units/quantity.py:671: RuntimeWarning: invalid value encountered in sqrt
+  result = super().__array_ufunc__(function, method, *arrays, **kwargs)
+2026-12-10 15:04:21.139 | INFO     | quicklook.tql:plot_tql:2982 - Appending TLS results...
+2026-12-10 15:04:21.140 | INFO     | quicklook.tql:get_planet_params:1506 - Querying ephemeris for TIC240681314:
+2026-12-10 15:04:21.141 | INFO     | quicklook.tql:plot_tql:2986 - Plotting phase-folded light curve...
+2026-12-10 15:04:21.340 | INFO     | quicklook.tql:plot_tql:3042 - Plotting TLS periodogram...
+2026-12-10 15:04:21.343 | INFO     | quicklook.tql:plot_tql:3053 - Plotting flattened light curve...
+2026-12-10 15:04:21.412 | INFO     | quicklook.tql:plot_tql:3058 - Plotting TPF...
+2026-12-10 15:04:22.290 | INFO     | quicklook.tql:get_tpf:1409 - All available TPFs:
+      author         mission  t_exptime
+0       SPOC  TESS Sector 17      120.0
+1       SPOC  TESS Sector 57       20.0
+2       SPOC  TESS Sector 57      120.0
+3       SPOC  TESS Sector 84      120.0
+4  TESS-SPOC  TESS Sector 17     1800.0
+5  TESS-SPOC  TESS Sector 57      200.0
+6  TESS-SPOC  TESS Sector 84      200.0
+2026-12-10 15:04:22.298 | INFO     | quicklook.tql:get_tpf:1416 - Using SPOC TPF...
+2026-12-10 15:04:36.071 | INFO     | quicklook.tql:get_tpf:1426 - Downloading TPF...
+2026-12-10 15:04:36.299 | INFO     | quicklook.tql:get_tpf:1438 - Downloaded SPOC (exp=120.0 s) TPF in sector 84.
+2026-12-10 15:04:39.082 | INFO     | quicklook.tql:plot_tql:3091 - Querying DSS data...
+2026-12-10 15:04:39.393 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:958 - Plotting nearby Gaia sources on survey image.
+2026-12-10 15:04:39.450 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:984 - Querying dss1 (2.18 arcmin x 2.18 arcmin) archival image...
+2026-12-10 15:04:39.879 | INFO     | quicklook.tql:plot_tql:3141 - Plotting odd-even transit...
+2026-12-10 15:04:40.130 | INFO     | quicklook.tql:plot_tql:3153 - Plotting secondary eclipse...
+WARNING: TimeDeltaMissingUnitWarning: Numerical value without unit or explicit format passed to TimeDelta, assuming days [astropy.time.core]
+2026-12-10 15:04:40.692 | INFO     | quicklook.tql:plot_tql:3166 - Creating summary panel...
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+2026-12-10 15:04:45.351 | INFO     | quicklook.tql:plot_tql:3190 - Saved: benchmarks/precession_nexsci/rerun_notch_gp/WASP-93_b/TIC240681314_sall_pdcsap_sc.png
+2026-12-10 15:04:45.995 | INFO     | quicklook.tdv_pipeline:_save_tdv_figure:339 - Saved: benchmarks/precession_nexsci/rerun_notch_gp/WASP-93_b/TIC240681314_sall_pdcsap_sc_tdv.png
+2026-12-10 15:04:46.034 | INFO     | quicklook.tql:plot_tql:3200 - Saved: benchmarks/precession_nexsci/rerun_notch_gp/WASP-93_b/TIC240681314_sall_pdcsap_sc_tls.h5
+2026-12-10 15:04:46.034 | INFO     | quicklook.tql:plot_tql:3209 - #----------Runtime: 216.66 s----------#
+
+Generalized LS - statistical output
+-----------------------------------
+Number of input points:      45110
+Weighted mean of dataset:   1.000060
+Weighted rms of dataset:    0.001582
+Time base:                  1845.655820
+Number of frequency points:  20000
+
+Maximum power p [ZK]: 0.003972
+RMS of residuals:     0.001579
+  Mean weighted internal error:  0.001525
+Best sine frequency:  0.113047 +/- 0.000058
+Best sine period:     8.845906 +/- 0.004570
+Amplitude:            0.000140 +/- 0.000011
+-----------------------------------

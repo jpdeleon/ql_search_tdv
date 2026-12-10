@@ -1,0 +1,93 @@
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-12-10 15:46:28.350 | INFO     | quicklook.tql:__init__:490 - Generating quicklook for TIC8400842...
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/utils.py:2 │
+│ 56 in get_exofop_json                                                        │
+│                                                                              │
+│   253 │   if response.code != 200:                                           │
+│   254 │   │   raise ConnectionError(f"ExoFOP-TESS returned HTTP              │
+│       {response.code} for {target_name}")                                    │
+│   255 │   try:                                                               │
+│ ❱ 256 │   │   data_json = json.loads(response.read())                        │
+│   257 │   │   return data_json                                               │
+│   258 │   except (json.JSONDecodeError, UnicodeDecodeError) as e:            │
+│   259 │   │   raise ValueError(f"No TIC data found for {target_name}") from  │
+│       e                                                                      │
+│                                                                              │
+│ /ut2/jerome/.local/share/uv/python/cpython-3.10.20-linux-x86_64-gnu/lib/pyth │
+│ on3.10/json/__init__.py:346 in loads                                         │
+│                                                                              │
+│   343 │   if (cls is None and object_hook is None and                        │
+│   344 │   │   │   parse_int is None and parse_float is None and              │
+│   345 │   │   │   parse_constant is None and object_pairs_hook is None and   │
+│       not kw):                                                               │
+│ ❱ 346 │   │   return _default_decoder.decode(s)                              │
+│   347 │   if cls is None:                                                    │
+│   348 │   │   cls = JSONDecoder                                              │
+│   349 │   if object_hook is not None:                                        │
+│                                                                              │
+│ /ut2/jerome/.local/share/uv/python/cpython-3.10.20-linux-x86_64-gnu/lib/pyth │
+│ on3.10/json/decoder.py:337 in decode                                         │
+│                                                                              │
+│   334 │   │   containing a JSON document).                                   │
+│   335 │   │                                                                  │
+│   336 │   │   """                                                            │
+│ ❱ 337 │   │   obj, end = self.raw_decode(s, idx=_w(s, 0).end())              │
+│   338 │   │   end = _w(s, end).end()                                         │
+│   339 │   │   if end != len(s):                                              │
+│   340 │   │   │   raise JSONDecodeError("Extra data", s, end)                │
+│                                                                              │
+│ /ut2/jerome/.local/share/uv/python/cpython-3.10.20-linux-x86_64-gnu/lib/pyth │
+│ on3.10/json/decoder.py:355 in raw_decode                                     │
+│                                                                              │
+│   352 │   │   try:                                                           │
+│   353 │   │   │   obj, end = self.scan_once(s, idx)                          │
+│   354 │   │   except StopIteration as err:                                   │
+│ ❱ 355 │   │   │   raise JSONDecodeError("Expecting value", s, err.value)     │
+│       from None                                                              │
+│   356 │   │   return obj, end                                                │
+│   357                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/cli/app.py │
+│ :819 in run                                                                  │
+│                                                                              │
+│    816 │   │   │   raise typer.Exit(1)                                       │
+│    817 │   │   raise typer.Exit()                                            │
+│    818 │                                                                     │
+│ ❱  819 │   ql = TessQuickLook(                                               │
+│    820 │   │   target_name=target_name, sector=sector_arg,                   │
+│        pipeline=pipeline_lower, **ql_kwargs                                  │
+│    821 │   )                                                                 │
+│    822 │   _ = ql.plot_tql()                                                 │
+│                                                                              │
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/tql.py:493 │
+│ in __init__                                                                  │
+│                                                                              │
+│    490 │   │   logger.info(f"Generating quicklook for                        │
+│        {self.target_name}...")                                               │
+│    491 │   │   self.verbose = verbose                                        │
+│    492 │   │   self.show_plot = show_plot                                    │
+│ ❱  493 │   │   self.exofop_data = get_exofop_json(target_name)               │
+│    494 │   │   self.parse_exofop_info()                                      │
+│    495 │   │   self.custom_ephem = custom_ephem                              │
+│    496 │   │   self.parse_custom_ephem()                                     │
+│                                                                              │
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/utils.py:2 │
+│ 59 in get_exofop_json                                                        │
+│                                                                              │
+│   256 │   │   data_json = json.loads(response.read())                        │
+│   257 │   │   return data_json                                               │
+│   258 │   except (json.JSONDecodeError, UnicodeDecodeError) as e:            │
+│ ❱ 259 │   │   raise ValueError(f"No TIC data found for {target_name}") from  │
+│       e                                                                      │
+│   260                                                                        │
+│   261                                                                        │
+│   262 def _planet_rows(params_dict, planet):                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ValueError: No TIC data found for TIC8400842

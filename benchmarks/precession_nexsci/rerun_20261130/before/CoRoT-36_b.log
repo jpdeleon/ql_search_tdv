@@ -1,0 +1,71 @@
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-11-25 10:42:46.348 | INFO     | quicklook.tql:__init__:375 - Generating quicklook for TIC405004589...
+2026-11-25 10:42:49.773 | INFO     | quicklook.tql:parse_exofop_info:574 - Catalog names:
+	TIC 405004589
+	2MASS J18310024+0711001
+	APASS 39434047
+	CoRoT-36
+	CoRoTID 652345526
+	Gaia DR2 4477340334766250496
+	Gaia DR3 4477340334766250496
+	UCAC4 486-084674
+	WISE J183100.24+071100.1
+2026-11-25 10:42:49.811 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC405004589:
+2026-11-25 10:42:49.822 | INFO     | quicklook.tql:get_toi_ephem:1399 - Parameters for CoRoT-36 b:
+2026-11-25 10:42:49.822 | INFO     | quicklook.tql:get_toi_ephem:1415 - epoch: 2455662.52236, 0.1 d
+2026-11-25 10:42:49.823 | INFO     | quicklook.tql:get_toi_ephem:1415 - per: 5.616531, 2.3e-05 d
+2026-11-25 10:42:49.823 | INFO     | quicklook.tql:get_toi_ephem:1415 - dur: 4.98, 0.07 hr
+2026-11-25 10:42:50.845 | WARNING  | quicklook.tql:query_simbad:728 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+The Gaia ESA Archive will be down as of 25 November 12:00 CET for preparation of the Gaia DR4 release on 2 December 12:00 CET. In case of questions or feedback, please consult the Gaia helpdesk at https://www.cosmos.esa.int/web/gaia/gaia-helpdesk.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/cli/app.py:631 in run                             │
+│                                                                              │
+│   628 │   │   │   raise typer.Exit(1)                                        │
+│   629 │   │   raise typer.Exit()                                             │
+│   630 │                                                                      │
+│ ❱ 631 │   ql = TessQuickLook(                                                │
+│   632 │   │   target_name=target_name, sector=sector_arg,                    │
+│       pipeline=pipeline_lower, **ql_kwargs                                   │
+│   633 │   )                                                                  │
+│   634 │   _ = ql.plot_tql()                                                  │
+│                                                                              │
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/tql.py:407 in __init__                            │
+│                                                                              │
+│    404 │   │   # False skips the TESS TPF/Gaia/DSS neighbor panel (e.g.      │
+│        non-TESS light curves).                                               │
+│    405 │   │   self.neighbor_check = neighbor_check                          │
+│    406 │   │   self._check_cancel("before light-curve download")             │
+│ ❱  407 │   │   self.raw_lc = self.get_lc(                                    │
+│    408 │   │   │   author=pipeline,                                          │
+│    409 │   │   │   sector=sector,                                            │
+│    410 │   │   │   exptime=self.exptime,  # cadence=cadence                  │
+│                                                                              │
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/tql.py:817 in get_lc                              │
+│                                                                              │
+│    814 │   │   if len(search_result_all_lcs) == 0:                           │
+│    815 │   │   │   if kwargs.get("author", "").upper() == "TGLC":            │
+│    816 │   │   │   │   return                                                │
+│        self._get_tglc_lc_fallback(kwargs.get("sector"))                      │
+│ ❱  817 │   │   │   raise NoDataError(err_msg)                                │
+│    818 │   │                                                                 │
+│    819 │   │   # Extract all available sectors                               │
+│    820 │   │   self.all_sectors =                                            │
+│        self.get_unique_sectors(search_result_all_lcs)                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+NoDataError: Search using 'TIC405004589' did not yield any lightcurve results.

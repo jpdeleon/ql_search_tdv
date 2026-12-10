@@ -1,0 +1,525 @@
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-12-10 15:56:03.036 | INFO     | quicklook.tql:__init__:490 - Generating quicklook for TIC38846515...
+2026-12-10 15:56:07.386 | INFO     | quicklook.tql:parse_exofop_info:714 - Catalog names:
+	TIC 38846515
+	1SWASP J043550.32-640137.3
+	2MASS J04355033-6401373
+	APASS 29814627
+	CPD-64 356
+	Gaia DR2 4675352109658261376
+	Gaia DR3 4675352109659600000
+	GSC 08884-00719
+	TOI-106
+	TYC 8884-00719-1
+	TYC 8884-719-1
+	UCAC4 130-004345
+	WASP-100
+	WASP-100 A
+	WISE J043550.34-640137.4
+2026-12-10 15:56:07.421 | INFO     | quicklook.tql:get_planet_params:1506 - Querying ephemeris for TIC38846515:
+2026-12-10 15:56:07.424 | INFO     | quicklook.tql:get_toi_ephem:1548 - Parameters for TIC 38846515.01:
+2026-12-10 15:56:07.424 | INFO     | quicklook.tql:get_toi_ephem:1564 - epoch: 2460988.068249, 0.00010031652136480804 d
+2026-12-10 15:56:07.424 | INFO     | quicklook.tql:get_toi_ephem:1564 - per: 2.849382725978083, 2.0377202251834163e-07 d
+2026-12-10 15:56:07.424 | INFO     | quicklook.tql:get_toi_ephem:1564 - dur: 3.5488879829477424, 0.21952172996130134 hr
+2026-12-10 15:56:08.702 | WARNING  | quicklook.tql:query_simbad:875 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+2026-12-10 15:56:29.002 | INFO     | quicklook.tql:get_lc:972 - All available lightcurves:
+                author         mission  t_exptime
+0                 SPOC  TESS Sector 01      120.0
+1                 SPOC  TESS Sector 02      120.0
+2                 SPOC  TESS Sector 03      120.0
+3                 SPOC  TESS Sector 04      120.0
+4                 SPOC  TESS Sector 05      120.0
+5                 SPOC  TESS Sector 06      120.0
+6                 SPOC  TESS Sector 07      120.0
+7                 SPOC  TESS Sector 08      120.0
+8                 SPOC  TESS Sector 09      120.0
+9                 SPOC  TESS Sector 10      120.0
+10                SPOC  TESS Sector 11      120.0
+11                SPOC  TESS Sector 12      120.0
+12                SPOC  TESS Sector 13      120.0
+13                SPOC  TESS Sector 27       20.0
+14                SPOC  TESS Sector 28       20.0
+15                SPOC  TESS Sector 29       20.0
+16                SPOC  TESS Sector 30       20.0
+17                SPOC  TESS Sector 31       20.0
+18                SPOC  TESS Sector 32       20.0
+19                SPOC  TESS Sector 33       20.0
+20                SPOC  TESS Sector 27      120.0
+21                SPOC  TESS Sector 28      120.0
+22                SPOC  TESS Sector 29      120.0
+23                SPOC  TESS Sector 30      120.0
+24                SPOC  TESS Sector 31      120.0
+25                SPOC  TESS Sector 32      120.0
+26                SPOC  TESS Sector 33      120.0
+27                SPOC  TESS Sector 34       20.0
+28                SPOC  TESS Sector 35       20.0
+29                SPOC  TESS Sector 36       20.0
+30                SPOC  TESS Sector 37       20.0
+31                SPOC  TESS Sector 38       20.0
+32                SPOC  TESS Sector 39       20.0
+33                SPOC  TESS Sector 34      120.0
+34                SPOC  TESS Sector 35      120.0
+35                SPOC  TESS Sector 36      120.0
+36                SPOC  TESS Sector 37      120.0
+37                SPOC  TESS Sector 38      120.0
+38                SPOC  TESS Sector 39      120.0
+39                SPOC  TESS Sector 61       20.0
+40                SPOC  TESS Sector 62       20.0
+41                SPOC  TESS Sector 63       20.0
+42                SPOC  TESS Sector 64       20.0
+43                SPOC  TESS Sector 65       20.0
+44                SPOC  TESS Sector 67       20.0
+45                SPOC  TESS Sector 68       20.0
+46                SPOC  TESS Sector 69       20.0
+47                SPOC  TESS Sector 61      120.0
+48                SPOC  TESS Sector 62      120.0
+49                SPOC  TESS Sector 63      120.0
+50                SPOC  TESS Sector 64      120.0
+51                SPOC  TESS Sector 65      120.0
+52                SPOC  TESS Sector 67      120.0
+53                SPOC  TESS Sector 68      120.0
+54                SPOC  TESS Sector 69      120.0
+55                SPOC  TESS Sector 87      120.0
+56                SPOC  TESS Sector 97       20.0
+57                SPOC  TESS Sector 98       20.0
+58                SPOC  TESS Sector 88      120.0
+59                SPOC  TESS Sector 89      120.0
+60                SPOC  TESS Sector 90      120.0
+61                SPOC  TESS Sector 94      120.0
+62                SPOC  TESS Sector 95      120.0
+63                SPOC  TESS Sector 96      120.0
+64                SPOC  TESS Sector 97      120.0
+65                SPOC  TESS Sector 98      120.0
+66           TESS-SPOC  TESS Sector 01     1800.0
+67           TESS-SPOC  TESS Sector 02     1800.0
+68           TESS-SPOC  TESS Sector 03     1800.0
+69           TESS-SPOC  TESS Sector 04     1800.0
+70           TESS-SPOC  TESS Sector 05     1800.0
+71           TESS-SPOC  TESS Sector 06     1800.0
+72           TESS-SPOC  TESS Sector 07     1800.0
+73           TESS-SPOC  TESS Sector 08     1800.0
+74           TESS-SPOC  TESS Sector 09     1800.0
+75           TESS-SPOC  TESS Sector 10     1800.0
+76           TESS-SPOC  TESS Sector 11     1800.0
+77           TESS-SPOC  TESS Sector 12     1800.0
+78           TESS-SPOC  TESS Sector 13     1800.0
+79           TESS-SPOC  TESS Sector 27      600.0
+80           TESS-SPOC  TESS Sector 28      600.0
+81           TESS-SPOC  TESS Sector 29      600.0
+82           TESS-SPOC  TESS Sector 30      600.0
+83           TESS-SPOC  TESS Sector 31      600.0
+84           TESS-SPOC  TESS Sector 32      600.0
+85           TESS-SPOC  TESS Sector 33      600.0
+86           TESS-SPOC  TESS Sector 34      600.0
+87           TESS-SPOC  TESS Sector 35      600.0
+88           TESS-SPOC  TESS Sector 36      600.0
+89           TESS-SPOC  TESS Sector 37      600.0
+90           TESS-SPOC  TESS Sector 38      600.0
+91           TESS-SPOC  TESS Sector 39      600.0
+92           TESS-SPOC  TESS Sector 61      200.0
+93           TESS-SPOC  TESS Sector 62      200.0
+94           TESS-SPOC  TESS Sector 63      200.0
+95           TESS-SPOC  TESS Sector 64      200.0
+96           TESS-SPOC  TESS Sector 65      200.0
+97           TESS-SPOC  TESS Sector 67      200.0
+98           TESS-SPOC  TESS Sector 68      200.0
+99           TESS-SPOC  TESS Sector 69      200.0
+100                QLP  TESS Sector 01     1800.0
+101                QLP  TESS Sector 02     1800.0
+102                QLP  TESS Sector 04     1800.0
+103                QLP  TESS Sector 05     1800.0
+104                QLP  TESS Sector 06     1800.0
+105                QLP  TESS Sector 07     1800.0
+106                QLP  TESS Sector 08     1800.0
+107                QLP  TESS Sector 09     1800.0
+108                QLP  TESS Sector 10     1800.0
+109                QLP  TESS Sector 11     1800.0
+110                QLP  TESS Sector 12     1800.0
+111                QLP  TESS Sector 13     1800.0
+112                QLP  TESS Sector 27      600.0
+113                QLP  TESS Sector 28      600.0
+114                QLP  TESS Sector 29      600.0
+115                QLP  TESS Sector 30      600.0
+116                QLP  TESS Sector 31      600.0
+117                QLP  TESS Sector 32      600.0
+118                QLP  TESS Sector 33      600.0
+119                QLP  TESS Sector 34      600.0
+120                QLP  TESS Sector 35      600.0
+121                QLP  TESS Sector 36      600.0
+122                QLP  TESS Sector 37      600.0
+123                QLP  TESS Sector 38      600.0
+124                QLP  TESS Sector 39      600.0
+125                QLP  TESS Sector 61      200.0
+126                QLP  TESS Sector 62      200.0
+127                QLP  TESS Sector 63      200.0
+128                QLP  TESS Sector 64      200.0
+129                QLP  TESS Sector 65      200.0
+130                QLP  TESS Sector 67      200.0
+131                QLP  TESS Sector 68      200.0
+132                QLP  TESS Sector 69      200.0
+133                QLP  TESS Sector 87      200.0
+134                QLP  TESS Sector 88      200.0
+135                QLP  TESS Sector 89      200.0
+136                QLP  TESS Sector 90      200.0
+137                QLP  TESS Sector 94      200.0
+138                QLP  TESS Sector 95      200.0
+139                QLP  TESS Sector 96      200.0
+140                QLP  TESS Sector 97      200.0
+141                QLP  TESS Sector 98      200.0
+142              CDIPS  TESS Sector 27     1800.0
+143              CDIPS  TESS Sector 28     1800.0
+144              CDIPS  TESS Sector 29     1800.0
+145              CDIPS  TESS Sector 30     1800.0
+146              CDIPS  TESS Sector 31     1800.0
+147              CDIPS  TESS Sector 32     1800.0
+148              CDIPS  TESS Sector 33     1800.0
+149              CDIPS  TESS Sector 34     1800.0
+150              CDIPS  TESS Sector 35     1800.0
+151              CDIPS  TESS Sector 36     1800.0
+152              CDIPS  TESS Sector 37     1800.0
+153              CDIPS  TESS Sector 38     1800.0
+154              CDIPS  TESS Sector 39     1800.0
+155  GSFC-ELEANOR-LITE  TESS Sector 01     1800.0
+156  GSFC-ELEANOR-LITE  TESS Sector 02     1800.0
+157  GSFC-ELEANOR-LITE  TESS Sector 03     1800.0
+158  GSFC-ELEANOR-LITE  TESS Sector 04     1800.0
+159  GSFC-ELEANOR-LITE  TESS Sector 05     1800.0
+160  GSFC-ELEANOR-LITE  TESS Sector 06     1800.0
+161  GSFC-ELEANOR-LITE  TESS Sector 07     1800.0
+162  GSFC-ELEANOR-LITE  TESS Sector 08     1800.0
+163  GSFC-ELEANOR-LITE  TESS Sector 09     1800.0
+164  GSFC-ELEANOR-LITE  TESS Sector 10     1800.0
+165  GSFC-ELEANOR-LITE  TESS Sector 11     1800.0
+166  GSFC-ELEANOR-LITE  TESS Sector 12     1800.0
+167  GSFC-ELEANOR-LITE  TESS Sector 13     1800.0
+168                T16  TESS Sector 01     1800.0
+169                T16  TESS Sector 02     1800.0
+170                T16  TESS Sector 03     1800.0
+171                T16  TESS Sector 04     1800.0
+172                T16  TESS Sector 05     1800.0
+173                T16  TESS Sector 06     1800.0
+174                T16  TESS Sector 07     1800.0
+175                T16  TESS Sector 08     1800.0
+176                T16  TESS Sector 09     1800.0
+177                T16  TESS Sector 10     1800.0
+178               TARS  TESS Sector 01     1800.0
+179               TARS  TESS Sector 02     1800.0
+180               TARS  TESS Sector 03     1800.0
+181               TARS  TESS Sector 04     1800.0
+182               TARS  TESS Sector 05     1800.0
+183               TARS  TESS Sector 06     1800.0
+184               TARS  TESS Sector 07     1800.0
+185               TARS  TESS Sector 08     1800.0
+186               TARS  TESS Sector 09     1800.0
+187               TARS  TESS Sector 10     1800.0
+188               TARS  TESS Sector 11     1800.0
+189               TARS  TESS Sector 12     1800.0
+190               TARS  TESS Sector 13     1800.0
+191               TARS  TESS Sector 27      600.0
+192               TARS  TESS Sector 28      600.0
+193               TARS  TESS Sector 29      600.0
+194               TARS  TESS Sector 30      600.0
+195               TARS  TESS Sector 31      600.0
+196               TARS  TESS Sector 32      600.0
+197               TARS  TESS Sector 33      600.0
+198               TARS  TESS Sector 34      600.0
+199               TARS  TESS Sector 35      600.0
+200               TARS  TESS Sector 36      600.0
+201               TARS  TESS Sector 37      600.0
+202               TARS  TESS Sector 38      600.0
+203               TARS  TESS Sector 39      600.0
+204               TARS  TESS Sector 61      200.0
+205               TARS  TESS Sector 62      200.0
+206               TARS  TESS Sector 63      200.0
+207               TARS  TESS Sector 64      200.0
+208               TARS  TESS Sector 65      200.0
+209               TARS  TESS Sector 67      200.0
+210               TARS  TESS Sector 68      200.0
+211               TARS  TESS Sector 69      200.0
+212               TARS  TESS Sector 87      200.0
+213               TARS  TESS Sector 88      200.0
+214               TARS  TESS Sector 89      200.0
+215               TARS  TESS Sector 90      200.0
+216               TARS  TESS Sector 94      200.0
+217               TARS  TESS Sector 95      200.0
+218               TARS  TESS Sector 96      200.0
+219              TASOC  TESS Sector 01      120.0
+220              TASOC  TESS Sector 02      120.0
+221              TASOC  TESS Sector 03      120.0
+222              TASOC  TESS Sector 04      120.0
+223              TASOC  TESS Sector 05      120.0
+224              TASOC  TESS Sector 06      120.0
+225              TASOC  TESS Sector 01     1800.0
+226              TASOC  TESS Sector 01     1800.0
+227              TASOC  TESS Sector 02     1800.0
+228              TASOC  TESS Sector 02     1800.0
+229              TASOC  TESS Sector 03     1800.0
+230              TASOC  TESS Sector 03     1800.0
+231              TASOC  TESS Sector 04     1800.0
+232              TASOC  TESS Sector 04     1800.0
+233              TASOC  TESS Sector 05     1800.0
+234              TASOC  TESS Sector 05     1800.0
+235              TASOC  TESS Sector 06     1800.0
+236              TASOC  TESS Sector 06     1800.0
+237               TGLC  TESS Sector 01     1800.0
+238               TGLC  TESS Sector 02     1800.0
+239               TGLC  TESS Sector 03     1800.0
+240               TGLC  TESS Sector 04     1800.0
+241               TGLC  TESS Sector 05     1800.0
+242               TGLC  TESS Sector 06     1800.0
+243               TGLC  TESS Sector 07     1800.0
+244               TGLC  TESS Sector 08     1800.0
+245               TGLC  TESS Sector 09     1800.0
+246               TGLC  TESS Sector 10     1800.0
+247               TGLC  TESS Sector 11     1800.0
+2026-12-10 15:56:29.002 | INFO     | quicklook.tql:get_lc:981 - Available sectors: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 61, 62, 63, 64, 65, 67, 68, 69, 87, 88, 89, 90, 94, 95, 96, 97, 98]
+2026-12-10 15:56:29.038 | INFO     | quicklook.tql:get_lc:1053 - Filtered lightcurves based on query ({'author': 'spoc', 'exptime': 120, 'sector': None}):
+   author         mission  t_exptime
+0    SPOC  TESS Sector 01      120.0
+1    SPOC  TESS Sector 02      120.0
+2    SPOC  TESS Sector 03      120.0
+3    SPOC  TESS Sector 04      120.0
+4    SPOC  TESS Sector 05      120.0
+5    SPOC  TESS Sector 06      120.0
+6    SPOC  TESS Sector 07      120.0
+7    SPOC  TESS Sector 08      120.0
+8    SPOC  TESS Sector 09      120.0
+9    SPOC  TESS Sector 10      120.0
+10   SPOC  TESS Sector 11      120.0
+11   SPOC  TESS Sector 12      120.0
+12   SPOC  TESS Sector 13      120.0
+13   SPOC  TESS Sector 27      120.0
+14   SPOC  TESS Sector 28      120.0
+15   SPOC  TESS Sector 29      120.0
+16   SPOC  TESS Sector 30      120.0
+17   SPOC  TESS Sector 31      120.0
+18   SPOC  TESS Sector 32      120.0
+19   SPOC  TESS Sector 33      120.0
+20   SPOC  TESS Sector 34      120.0
+21   SPOC  TESS Sector 35      120.0
+22   SPOC  TESS Sector 36      120.0
+23   SPOC  TESS Sector 37      120.0
+24   SPOC  TESS Sector 38      120.0
+25   SPOC  TESS Sector 39      120.0
+26   SPOC  TESS Sector 61      120.0
+27   SPOC  TESS Sector 62      120.0
+28   SPOC  TESS Sector 63      120.0
+29   SPOC  TESS Sector 64      120.0
+30   SPOC  TESS Sector 65      120.0
+31   SPOC  TESS Sector 67      120.0
+32   SPOC  TESS Sector 68      120.0
+33   SPOC  TESS Sector 69      120.0
+34   SPOC  TESS Sector 87      120.0
+35   SPOC  TESS Sector 88      120.0
+36   SPOC  TESS Sector 89      120.0
+37   SPOC  TESS Sector 90      120.0
+38   SPOC  TESS Sector 94      120.0
+39   SPOC  TESS Sector 95      120.0
+40   SPOC  TESS Sector 96      120.0
+41   SPOC  TESS Sector 97      120.0
+42   SPOC  TESS Sector 98      120.0
+2026-12-10 15:56:29.038 | INFO     | quicklook.tql:get_lc:1058 - Downloading all spoc lcs...
+Warning: 33% (6393/19412) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 25% (4661/18749) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 24% (4721/19373) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 23% (4488/19811) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 26% (4773/18535) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 23% (4481/19631) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 27% (5264/19536) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 22% (4183/19402) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 21% (8112/38316) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 23% (9234/40278) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+2026-12-10 15:56:35.691 | INFO     | quicklook.tql:get_lc:1077 - Downloaded all spoc (exp=120 s) lcs in sectors 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 61, 62, 63, 64, 65, 67, 68, 69, 87, 88, 89, 90, 94, 95, 96, 97, 98.
+2026-12-10 15:56:35.691 | INFO     | quicklook.tql:get_lc:1136 - Applying sigma clip on raw lc with 
+2026-12-10 15:56:35.691 | INFO     | quicklook.tql:get_lc:1137 - (lower,upper)=(10.0, 5.0)...
+2026-12-10 15:56:36.715 | INFO     | quicklook.tql:flatten_raw_lc:2056 - Using notch method to flatten raw lc.
+2026-12-10 16:36:26.591 | INFO     | quicklook.tql:_tls_power_kwargs:1679 - use_priors=False: TLS will use Sun-like defaults (R_star=1, M_star=1)
+2026-12-10 16:36:26.594 | DEBUG    | quicklook.tql:_get_gpu_tls:126 - GPU TLS unavailable (No module named 'cupy'); using CPU TLS
+2026-12-10 16:36:26.594 | INFO     | quicklook.tql:run_tls:1625 - Running TLS on CPU
+2026-12-10 16:36:26.598 | INFO     | quicklook.tql:_tls_power_kwargs:1679 - use_priors=False: TLS will use Sun-like defaults (R_star=1, M_star=1)
+Transit Least Squares TLS 2.3.0 (12 Nov 2026)
+Creating model cache for 27 durations
+Searching 699909 data points, 7618 periods from 2.707 to 2.992 days
+Using 1 of 128 CPU threads
+  0%|          | 0/7618 periods | 00:00<?  0%|          | 3/7618 periods | 00:00<04:46  0%|          | 9/7618 periods | 00:00<03:04  0%|          | 15/7618 periods | 00:00<02:46  0%|          | 21/7618 periods | 00:00<02:38  0%|          | 26/7618 periods | 00:00<02:36  0%|          | 32/7618 periods | 00:00<02:33  0%|          | 38/7618 periods | 00:00<02:30  1%|          | 44/7618 periods | 00:00<02:29  1%|          | 50/7618 periods | 00:01<02:29  1%|          | 56/7618 periods | 00:01<02:28  1%|          | 62/7618 periods | 00:01<02:28  1%|          | 68/7618 periods | 00:01<02:27  1%|          | 74/7618 periods | 00:01<02:27  1%|          | 80/7618 periods | 00:01<02:27  1%|          | 86/7618 periods | 00:01<02:27  1%|          | 92/7618 periods | 00:01<02:27  1%|▏         | 98/7618 periods | 00:01<02:25  1%|▏         | 104/7618 periods | 00:02<02:26  1%|▏         | 110/7618 periods | 00:02<02:26  2%|▏         | 116/7618 periods | 00:02<02:25  2%|▏         | 122/7618 periods | 00:02<02:25  2%|▏         | 128/7618 periods | 00:02<02:25  2%|▏         | 134/7618 periods | 00:02<02:25  2%|▏         | 140/7618 periods | 00:02<02:25  2%|▏         | 146/7618 periods | 00:02<02:25  2%|▏         | 152/7618 periods | 00:03<02:25  2%|▏         | 158/7618 periods | 00:03<02:24  2%|▏         | 164/7618 periods | 00:03<02:24  2%|▏         | 170/7618 periods | 00:03<02:24  2%|▏         | 176/7618 periods | 00:03<02:23  2%|▏         | 182/7618 periods | 00:03<02:24  2%|▏         | 188/7618 periods | 00:03<02:24  3%|▎         | 194/7618 periods | 00:03<02:24  3%|▎         | 200/7618 periods | 00:03<02:24  3%|▎         | 206/7618 periods | 00:04<02:25  3%|▎         | 212/7618 periods | 00:04<02:24  3%|▎         | 218/7618 periods | 00:04<02:23  3%|▎         | 224/7618 periods | 00:04<02:23  3%|▎         | 230/7618 periods | 00:04<02:22  3%|▎         | 236/7618 periods | 00:04<02:22  3%|▎         | 242/7618 periods | 00:04<02:23  3%|▎         | 248/7618 periods | 00:04<02:23  3%|▎         | 254/7618 periods | 00:05<02:24  3%|▎         | 260/7618 periods | 00:05<02:23  3%|▎         | 266/7618 periods | 00:05<02:23  4%|▎         | 272/7618 periods | 00:05<02:22  4%|▎         | 278/7618 periods | 00:05<02:21  4%|▎         | 284/7618 periods | 00:05<02:23  4%|▍         | 290/7618 periods | 00:05<02:22  4%|▍         | 296/7618 periods | 00:05<02:23  4%|▍         | 302/7618 periods | 00:05<02:23  4%|▍         | 308/7618 periods | 00:06<02:22  4%|▍         | 314/7618 periods | 00:06<02:21  4%|▍         | 320/7618 periods | 00:06<02:21  4%|▍         | 326/7618 periods | 00:06<02:21  4%|▍         | 332/7618 periods | 00:06<02:21  4%|▍         | 338/7618 periods | 00:06<02:21  5%|▍         | 344/7618 periods | 00:06<02:21  5%|▍         | 350/7618 periods | 00:06<02:21  5%|▍         | 356/7618 periods | 00:06<02:21  5%|▍         | 362/7618 periods | 00:07<02:21  5%|▍         | 368/7618 periods | 00:07<02:21  5%|▍         | 374/7618 periods | 00:07<02:20  5%|▍         | 380/7618 periods | 00:07<02:20  5%|▌         | 386/7618 periods | 00:07<02:21  5%|▌         | 392/7618 periods | 00:07<02:20  5%|▌         | 398/7618 periods | 00:07<02:20  5%|▌         | 404/7618 periods | 00:07<02:21  5%|▌         | 410/7618 periods | 00:08<02:21  5%|▌         | 416/7618 periods | 00:08<02:21  6%|▌         | 422/7618 periods | 00:08<02:20  6%|▌         | 428/7618 periods | 00:08<02:21  6%|▌         | 434/7618 periods | 00:08<02:21  6%|▌         | 440/7618 periods | 00:08<02:21  6%|▌         | 446/7618 periods | 00:08<02:21  6%|▌         | 452/7618 periods | 00:08<02:20  6%|▌         | 458/7618 periods | 00:08<02:20  6%|▌         | 464/7618 periods | 00:09<02:19  6%|▌         | 470/7618 periods | 00:09<02:18  6%|▌         | 476/7618 periods | 00:09<02:18  6%|▋         | 482/7618 periods | 00:09<02:17  6%|▋         | 488/7618 periods | 00:09<02:17  6%|▋         | 494/7618 periods | 00:09<02:17  7%|▋         | 500/7618 periods | 00:09<02:17  7%|▋         | 506/7618 periods | 00:09<02:17  7%|▋         | 512/7618 periods | 00:10<02:17  7%|▋         | 518/7618 periods | 00:10<02:18  7%|▋         | 524/7618 periods | 00:10<02:18  7%|▋         | 530/7618 periods | 00:10<02:17  7%|▋         | 536/7618 periods | 00:10<02:17  7%|▋         | 542/7618 periods | 00:10<02:18  7%|▋         | 548/7618 periods | 00:10<02:18  7%|▋         | 554/7618 periods | 00:10<02:17  7%|▋         | 560/7618 periods | 00:10<02:16  7%|▋         | 566/7618 periods | 00:11<02:16  8%|▊         | 572/7618 periods | 00:11<02:16  8%|▊         | 578/7618 periods | 00:11<02:16  8%|▊         | 584/7618 periods | 00:11<02:16  8%|▊         | 590/7618 periods | 00:11<02:17  8%|▊         | 596/7618 periods | 00:11<02:16  8%|▊         | 602/7618 periods | 00:11<02:16  8%|▊         | 608/7618 periods | 00:11<02:16  8%|▊         | 614/7618 periods | 00:12<02:16  8%|▊         | 620/7618 periods | 00:12<02:16  8%|▊         | 626/7618 periods | 00:12<02:16  8%|▊         | 632/7618 periods | 00:12<02:15  8%|▊         | 638/7618 periods | 00:12<02:15  8%|▊         | 644/7618 periods | 00:12<02:15  9%|▊         | 650/7618 periods | 00:12<02:14  9%|▊         | 656/7618 periods | 00:12<02:15  9%|▊         | 662/7618 periods | 00:12<02:14  9%|▉         | 668/7618 periods | 00:13<02:15  9%|▉         | 674/7618 periods | 00:13<02:15  9%|▉         | 680/7618 periods | 00:13<02:15  9%|▉         | 686/7618 periods | 00:13<02:15  9%|▉         | 692/7618 periods | 00:13<02:15  9%|▉         | 698/7618 periods | 00:13<02:15  9%|▉         | 704/7618 periods | 00:13<02:16  9%|▉         | 710/7618 periods | 00:13<02:15  9%|▉         | 716/7618 periods | 00:14<02:15  9%|▉         | 722/7618 periods | 00:14<02:15 10%|▉         | 728/7618 periods | 00:14<02:15 10%|▉         | 734/7618 periods | 00:14<02:15 10%|▉         | 740/7618 periods | 00:14<02:13 10%|▉         | 746/7618 periods | 00:14<02:13 10%|▉         | 752/7618 periods | 00:14<02:13 10%|▉         | 758/7618 periods | 00:14<02:13 10%|█         | 764/7618 periods | 00:14<02:13 10%|█         | 770/7618 periods | 00:15<02:13 10%|█         | 776/7618 periods | 00:15<02:13 10%|█         | 782/7618 periods | 00:15<02:13 10%|█         | 788/7618 periods | 00:15<02:13 10%|█         | 794/7618 periods | 00:15<02:12 11%|█         | 800/7618 periods | 00:15<02:12 11%|█         | 806/7618 periods | 00:15<02:13 11%|█         | 812/7618 periods | 00:15<02:13 11%|█         | 818/7618 periods | 00:15<02:13 11%|█         | 824/7618 periods | 00:16<02:13 11%|█         | 830/7618 periods | 00:16<02:12 11%|█         | 836/7618 periods | 00:16<02:11 11%|█         | 842/7618 periods | 00:16<02:11 11%|█         | 848/7618 periods | 00:16<02:11 11%|█         | 854/7618 periods | 00:16<02:11 11%|█▏        | 860/7618 periods | 00:16<02:11 11%|█▏        | 866/7618 periods | 00:16<02:11 11%|█▏        | 872/7618 periods | 00:17<02:11 12%|█▏        | 878/7618 periods | 00:17<02:11 12%|█▏        | 884/7618 periods | 00:17<02:10 12%|█▏        | 890/7618 periods | 00:17<02:10 12%|█▏        | 896/7618 periods | 00:17<02:09 12%|█▏        | 902/7618 periods | 00:17<02:09 12%|█▏        | 908/7618 periods | 00:17<02:10 12%|█▏        | 914/7618 periods | 00:17<02:09 12%|█▏        | 920/7618 periods | 00:17<02:09 12%|█▏        | 926/7618 periods | 00:18<02:09 12%|█▏        | 932/7618 periods | 00:18<02:09 12%|█▏        | 938/7618 periods | 00:18<02:09 12%|█▏        | 944/7618 periods | 00:18<02:09 12%|█▏        | 950/7618 periods | 00:18<02:09 13%|█▎        | 956/7618 periods | 00:18<02:09 13%|█▎        | 962/7618 periods | 00:18<02:08 13%|█▎        | 968/7618 periods | 00:18<02:09 13%|█▎        | 974/7618 periods | 00:19<02:09 13%|█▎        | 980/7618 periods | 00:19<02:08 13%|█▎        | 986/7618 periods | 00:19<02:08 13%|█▎        | 992/7618 periods | 00:19<02:09 13%|█▎        | 998/7618 periods | 00:19<02:09 13%|█▎        | 1004/7618 periods | 00:19<02:09 13%|█▎        | 1010/7618 periods | 00:19<02:09 13%|█▎        | 1016/7618 periods | 00:19<02:08 13%|█▎        | 1022/7618 periods | 00:19<02:08 13%|█▎        | 1028/7618 periods | 00:20<02:09 14%|█▎        | 1034/7618 periods | 00:20<02:08 14%|█▎        | 1040/7618 periods | 00:20<02:08 14%|█▎        | 1046/7618 periods | 00:20<02:08 14%|█▍        | 1052/7618 periods | 00:20<02:08 14%|█▍        | 1058/7618 periods | 00:20<02:08 14%|█▍        | 1064/7618 periods | 00:20<02:07 14%|█▍        | 1070/7618 periods | 00:20<02:07 14%|█▍        | 1076/7618 periods | 00:21<02:06 14%|█▍        | 1082/7618 periods | 00:21<02:06 14%|█▍        | 1088/7618 periods | 00:21<02:05 14%|█▍        | 1094/7618 periods | 00:21<02:06 14%|█▍        | 1100/7618 periods | 00:21<02:06 15%|█▍        | 1106/7618 periods | 00:21<02:06 15%|█▍        | 1112/7618 periods | 00:21<02:05 15%|█▍        | 1118/7618 periods | 00:21<02:05 15%|█▍        | 1124/7618 periods | 00:21<02:05 15%|█▍        | 1130/7618 periods | 00:22<02:05 15%|█▍        | 1136/7618 periods | 00:22<02:04 15%|█▍        | 1142/7618 periods | 00:22<02:04 15%|█▌        | 1148/7618 periods | 00:22<02:05 15%|█▌        | 1154/7618 periods | 00:22<02:05 15%|█▌        | 1160/7618 periods | 00:22<02:05 15%|█▌        | 1166/7618 periods | 00:22<02:05 15%|█▌        | 1172/7618 periods | 00:22<02:06 15%|█▌        | 1178/7618 periods | 00:22<02:06 16%|█▌        | 1184/7618 periods | 00:23<02:06 16%|█▌        | 1190/7618 periods | 00:23<02:04 16%|█▌        | 1196/7618 periods | 00:23<02:04 16%|█▌        | 1202/7618 periods | 00:23<02:04 16%|█▌        | 1208/7618 periods | 00:23<02:04 16%|█▌        | 1214/7618 periods | 00:23<02:06 16%|█▌        | 1220/7618 periods | 00:23<02:04 16%|█▌        | 1226/7618 periods | 00:23<02:04 16%|█▌        | 1232/7618 periods | 00:24<02:04 16%|█▋        | 1238/7618 periods | 00:24<02:03 16%|█▋        | 1244/7618 periods | 00:24<02:02 16%|█▋        | 1250/7618 periods | 00:24<02:01 16%|█▋        | 1256/7618 periods | 00:24<02:02 17%|█▋        | 1262/7618 periods | 00:24<02:02 17%|█▋        | 1268/7618 periods | 00:24<02:02 17%|█▋        | 1274/7618 periods | 00:24<02:02 17%|█▋        | 1280/7618 periods | 00:24<02:03 17%|█▋        | 1286/7618 periods | 00:25<02:03 17%|█▋        | 1292/7618 periods | 00:25<02:03 17%|█▋        | 1298/7618 periods | 00:25<02:03 17%|█▋        | 1304/7618 periods | 00:25<02:03 17%|█▋        | 1310/7618 periods | 00:25<02:03 17%|█▋        | 1316/7618 periods | 00:25<02:02 17%|█▋        | 1322/7618 periods | 00:25<02:02 17%|█▋        | 1328/7618 periods | 00:25<02:01 18%|█▊        | 1334/7618 periods | 00:26<02:01 18%|█▊        | 1340/7618 periods | 00:26<02:01 18%|█▊        | 1346/7618 periods | 00:26<02:01 18%|█▊        | 1352/7618 periods | 00:26<02:00 18%|█▊        | 1358/7618 periods | 00:26<02:01 18%|█▊        | 1364/7618 periods | 00:26<02:01 18%|█▊        | 1370/7618 periods | 00:26<02:01 18%|█▊        | 1376/7618 periods | 00:26<02:01 18%|█▊        | 1382/7618 periods | 00:26<02:01 18%|█▊        | 1388/7618 periods | 00:27<02:01 18%|█▊        | 1394/7618 periods | 00:27<02:01 18%|█▊        | 1400/7618 periods | 00:27<02:01 18%|█▊        | 1406/7618 periods | 00:27<02:00 19%|█▊        | 1412/7618 periods | 00:27<02:00 19%|█▊        | 1418/7618 periods | 00:27<02:01 19%|█▊        | 1424/7618 periods | 00:27<02:00 19%|█▉        | 1430/7618 periods | 00:27<02:00 19%|█▉        | 1436/7618 periods | 00:28<02:00 19%|█▉        | 1442/7618 periods | 00:28<02:00 19%|█▉        | 1448/7618 periods | 00:28<01:59 19%|█▉        | 1454/7618 periods | 00:28<01:59 19%|█▉        | 1460/7618 periods | 00:28<02:00 19%|█▉        | 1466/7618 periods | 00:28<02:00 19%|█▉        | 1472/7618 periods | 00:28<02:00 19%|█▉        | 1478/7618 periods | 00:28<01:59 19%|█▉        | 1484/7618 periods | 00:28<01:59 20%|█▉        | 1490/7618 periods | 00:29<01:59 20%|█▉        | 1496/7618 periods | 00:29<01:59 20%|█▉        | 1502/7618 periods | 00:29<01:59 20%|█▉        | 1508/7618 periods | 00:29<01:58 20%|█▉        | 1514/7618 periods | 00:29<01:59 20%|█▉        | 1520/7618 periods | 00:29<01:58 20%|██        | 1526/7618 periods | 00:29<01:58 20%|██        | 1532/7618 periods | 00:29<01:57 20%|██        | 1538/7618 periods | 00:29<01:57 20%|██        | 1544/7618 periods | 00:30<01:57 20%|██        | 1550/7618 periods | 00:30<01:57 20%|██        | 1556/7618 periods | 00:30<01:57 21%|██        | 1562/7618 periods | 00:30<01:57 21%|██        | 1568/7618 periods | 00:30<01:56 21%|██        | 1574/7618 periods | 00:30<01:57 21%|██        | 1580/7618 periods | 00:30<01:58 21%|██        | 1586/7618 periods | 00:30<01:57 21%|██        | 1592/7618 periods | 00:31<01:57 21%|██        | 1598/7618 periods | 00:31<01:57 21%|██        | 1604/7618 periods | 00:31<01:57 21%|██        | 1610/7618 periods | 00:31<01:57 21%|██        | 1616/7618 periods | 00:31<01:57 21%|██▏       | 1622/7618 periods | 00:31<01:57 21%|██▏       | 1628/7618 periods | 00:31<01:56 21%|██▏       | 1634/7618 periods | 00:31<01:56 22%|██▏       | 1640/7618 periods | 00:31<01:56 22%|██▏       | 1646/7618 periods | 00:32<01:56 22%|██▏       | 1652/7618 periods | 00:32<01:56 22%|██▏       | 1658/7618 periods | 00:32<01:56 22%|██▏       | 1664/7618 periods | 00:32<01:56 22%|██▏       | 1670/7618 periods | 00:32<01:54 22%|██▏       | 1676/7618 periods | 00:32<01:54 22%|██▏       | 1682/7618 periods | 00:32<01:54 22%|██▏       | 1688/7618 periods | 00:32<01:54 22%|██▏       | 1694/7618 periods | 00:33<01:54 22%|██▏       | 1700/7618 periods | 00:33<01:55 22%|██▏       | 1706/7618 periods | 00:33<01:55 22%|██▏       | 1712/7618 periods | 00:33<01:54 23%|██▎       | 1718/7618 periods | 00:33<01:56 23%|██▎       | 1724/7618 periods | 00:33<01:55 23%|██▎       | 1730/7618 periods | 00:33<01:55 23%|██▎       | 1736/7618 periods | 00:33<01:54 23%|██▎       | 1742/7618 periods | 00:33<01:54 23%|██▎       | 1748/7618 periods | 00:34<01:54 23%|██▎       | 1754/7618 periods | 00:34<01:55 23%|██▎       | 1760/7618 periods | 00:34<01:54 23%|██▎       | 1766/7618 periods | 00:34<01:54 23%|██▎       | 1772/7618 periods | 00:34<01:53 23%|██▎       | 1778/7618 periods | 00:34<01:52 23%|██▎       | 1784/7618 periods | 00:34<01:53 23%|██▎       | 1790/7618 periods | 00:34<01:53 24%|██▎       | 1796/7618 periods | 00:35<01:53 24%|██▎       | 1802/7618 periods | 00:35<01:52 24%|██▎       | 1808/7618 periods | 00:35<01:52 24%|██▍       | 1814/7618 periods | 00:35<01:53 24%|██▍       | 1820/7618 periods | 00:35<01:52 24%|██▍       | 1826/7618 periods | 00:35<01:52 24%|██▍       | 1832/7618 periods | 00:35<01:52 24%|██▍       | 1838/7618 periods | 00:35<01:52 24%|██▍       | 1844/7618 periods | 00:35<01:51 24%|██▍       | 1850/7618 periods | 00:36<01:52 24%|██▍       | 1856/7618 periods | 00:36<01:52 24%|██▍       | 1862/7618 periods | 00:36<01:51 25%|██▍       | 1868/7618 periods | 00:36<01:51 25%|██▍       | 1874/7618 periods | 00:36<01:51 25%|██▍       | 1880/7618 periods | 00:36<01:51 25%|██▍       | 1886/7618 periods | 00:36<01:51 25%|██▍       | 1892/7618 periods | 00:36<01:51 25%|██▍       | 1898/7618 periods | 00:36<01:51 25%|██▍       | 1904/7618 periods | 00:37<01:51 25%|██▌       | 1910/7618 periods | 00:37<01:51 25%|██▌       | 1916/7618 periods | 00:37<01:51 25%|██▌       | 1922/7618 periods | 00:37<01:49 25%|██▌       | 1928/7618 periods | 00:37<01:49 25%|██▌       | 1934/7618 periods | 00:37<01:50 25%|██▌       | 1940/7618 periods | 00:37<01:50 26%|██▌       | 1946/7618 periods | 00:37<01:49 26%|██▌       | 1952/7618 periods | 00:38<01:49 26%|██▌       | 1958/7618 periods | 00:38<01:50 26%|██▌       | 1964/7618 periods | 00:38<01:50 26%|██▌       | 1970/7618 periods | 00:38<01:50 26%|██▌       | 1976/7618 periods | 00:38<01:49 26%|██▌       | 1982/7618 periods | 00:38<01:49 26%|██▌       | 1988/7618 periods | 00:38<01:48 26%|██▌       | 1994/7618 periods | 00:38<01:48 26%|██▋       | 2000/7618 periods | 00:38<01:48 26%|██▋       | 2006/7618 periods | 00:39<01:49 26%|██▋       | 2012/7618 periods | 00:39<01:49 26%|██▋       | 2018/7618 periods | 00:39<01:49 27%|██▋       | 2024/7618 periods | 00:39<01:48 27%|██▋       | 2030/7618 periods | 00:39<01:48 27%|██▋       | 2036/7618 periods | 00:39<01:48 27%|██▋       | 2042/7618 periods | 00:39<01:48 27%|██▋       | 2048/7618 periods | 00:39<01:48 27%|██▋       | 2054/7618 periods | 00:40<01:48 27%|██▋       | 2060/7618 periods | 00:40<01:48 27%|██▋       | 2066/7618 periods | 00:40<01:47 27%|██▋       | 2072/7618 periods | 00:40<01:47 27%|██▋       | 2078/7618 periods | 00:40<01:46 27%|██▋       | 2084/7618 periods | 00:40<01:47 27%|██▋       | 2090/7618 periods | 00:40<01:46 28%|██▊       | 2096/7618 periods | 00:40<01:46 28%|██▊       | 2102/7618 periods | 00:40<01:46 28%|██▊       | 2108/7618 periods | 00:41<01:46 28%|██▊       | 2114/7618 periods | 00:41<01:46 28%|██▊       | 2120/7618 periods | 00:41<01:46 28%|██▊       | 2126/7618 periods | 00:41<01:46 28%|██▊       | 2132/7618 periods | 00:41<01:45 28%|██▊       | 2138/7618 periods | 00:41<01:45 28%|██▊       | 2144/7618 periods | 00:41<01:45 28%|██▊       | 2150/7618 periods | 00:41<01:45 28%|██▊       | 2156/7618 periods | 00:41<01:45 28%|██▊       | 2162/7618 periods | 00:42<01:45 28%|██▊       | 2168/7618 periods | 00:42<01:44 29%|██▊       | 2174/7618 periods | 00:42<01:44 29%|██▊       | 2180/7618 periods | 00:42<01:44 29%|██▊       | 2186/7618 periods | 00:42<01:44 29%|██▉       | 2192/7618 periods | 00:42<01:44 29%|██▉       | 2198/7618 periods | 00:42<01:45 29%|██▉       | 2204/7618 periods | 00:42<01:45 29%|██▉       | 2210/7618 periods | 00:43<01:45 29%|██▉       | 2216/7618 periods | 00:43<01:44 29%|██▉       | 2222/7618 periods | 00:43<01:48 29%|██▉       | 2228/7618 periods | 00:43<01:48 29%|██▉       | 2234/7618 periods | 00:43<01:47 29%|██▉       | 2240/7618 periods | 00:43<01:46 29%|██▉       | 2246/7618 periods | 00:43<01:45 30%|██▉       | 2252/7618 periods | 00:43<01:45 30%|██▉       | 2258/7618 periods | 00:43<01:45 30%|██▉       | 2264/7618 periods | 00:44<01:44 30%|██▉       | 2270/7618 periods | 00:44<01:44 30%|██▉       | 2276/7618 periods | 00:44<01:44 30%|██▉       | 2282/7618 periods | 00:44<01:42 30%|███       | 2288/7618 periods | 00:44<01:43 30%|███       | 2294/7618 periods | 00:44<01:43 30%|███       | 2300/7618 periods | 00:44<01:43 30%|███       | 2306/7618 periods | 00:44<01:43 30%|███       | 2312/7618 periods | 00:45<01:42 30%|███       | 2318/7618 periods | 00:45<01:43 31%|███       | 2324/7618 periods | 00:45<01:42 31%|███       | 2330/7618 periods | 00:45<01:42 31%|███       | 2336/7618 periods | 00:45<01:42 31%|███       | 2342/7618 periods | 00:45<01:42 31%|███       | 2348/7618 periods | 00:45<01:42 31%|███       | 2354/7618 periods | 00:45<01:42 31%|███       | 2360/7618 periods | 00:45<01:42 31%|███       | 2366/7618 periods | 00:46<01:41 31%|███       | 2372/7618 periods | 00:46<01:41 31%|███       | 2378/7618 periods | 00:46<01:40 31%|███▏      | 2384/7618 periods | 00:46<01:40 31%|███▏      | 2390/7618 periods | 00:46<01:40 31%|███▏      | 2396/7618 periods | 00:46<01:40 32%|███▏      | 2402/7618 periods | 00:46<01:41 32%|███▏      | 2408/7618 periods | 00:46<01:40 32%|███▏      | 2414/7618 periods | 00:47<01:40 32%|███▏      | 2420/7618 periods | 00:47<01:40 32%|███▏      | 2426/7618 periods | 00:47<01:40 32%|███▏      | 2432/7618 periods | 00:47<01:40 32%|███▏      | 2438/7618 periods | 00:47<01:40 32%|███▏      | 2444/7618 periods | 00:47<01:40 32%|███▏      | 2450/7618 periods | 00:47<01:39 32%|███▏      | 2456/7618 periods | 00:47<01:39 32%|███▏      | 2462/7618 periods | 00:47<01:40 32%|███▏      | 2468/7618 periods | 00:48<01:40 32%|███▏      | 2474/7618 periods | 00:48<01:40 33%|███▎      | 2480/7618 periods | 00:48<01:39 33%|███▎      | 2486/7618 periods | 00:48<01:39 33%|███▎      | 2492/7618 periods | 00:48<01:39 33%|███▎      | 2498/7618 periods | 00:48<01:39 33%|███▎      | 2504/7618 periods | 00:48<01:39 33%|███▎      | 2510/7618 periods | 00:48<01:39 33%|███▎      | 2516/7618 periods | 00:48<01:39 33%|███▎      | 2522/7618 periods | 00:49<01:38 33%|███▎      | 2528/7618 periods | 00:49<01:38 33%|███▎      | 2534/7618 periods | 00:49<01:38 33%|███▎      | 2540/7618 periods | 00:49<01:38 33%|███▎      | 2546/7618 periods | 00:49<01:38 33%|███▎      | 2552/7618 periods | 00:49<01:38 34%|███▎      | 2558/7618 periods | 00:49<01:38 34%|███▎      | 2564/7618 periods | 00:49<01:38 34%|███▎      | 2570/7618 periods | 00:50<01:38 34%|███▍      | 2576/7618 periods | 00:50<01:38 34%|███▍      | 2582/7618 periods | 00:50<01:38 34%|███▍      | 2588/7618 periods | 00:50<01:37 34%|███▍      | 2594/7618 periods | 00:50<01:37 34%|███▍      | 2600/7618 periods | 00:50<01:37 34%|███▍      | 2606/7618 periods | 00:50<01:37 34%|███▍      | 2612/7618 periods | 00:50<01:37 34%|███▍      | 2618/7618 periods | 00:50<01:37 34%|███▍      | 2624/7618 periods | 00:51<01:37 35%|███▍      | 2630/7618 periods | 00:51<01:36 35%|███▍      | 2636/7618 periods | 00:51<01:36 35%|███▍      | 2642/7618 periods | 00:51<01:35 35%|███▍      | 2648/7618 periods | 00:51<01:36 35%|███▍      | 2654/7618 periods | 00:51<01:36 35%|███▍      | 2660/7618 periods | 00:51<01:36 35%|███▍      | 2666/7618 periods | 00:51<01:36 35%|███▌      | 2672/7618 periods | 00:52<01:36 35%|███▌      | 2678/7618 periods | 00:52<01:35 35%|███▌      | 2684/7618 periods | 00:52<01:36 35%|███▌      | 2690/7618 periods | 00:52<01:36 35%|███▌      | 2696/7618 periods | 00:52<01:36 35%|███▌      | 2702/7618 periods | 00:52<01:35 36%|███▌      | 2708/7618 periods | 00:52<01:35 36%|███▌      | 2714/7618 periods | 00:52<01:35 36%|███▌      | 2720/7618 periods | 00:52<01:35 36%|███▌      | 2726/7618 periods | 00:53<01:35 36%|███▌      | 2732/7618 periods | 00:53<01:36 36%|███▌      | 2738/7618 periods | 00:53<01:35 36%|███▌      | 2744/7618 periods | 00:53<01:35 36%|███▌      | 2750/7618 periods | 00:53<01:34 36%|███▌      | 2756/7618 periods | 00:53<01:35 36%|███▋      | 2762/7618 periods | 00:53<01:34 36%|███▋      | 2768/7618 periods | 00:53<01:34 36%|███▋      | 2774/7618 periods | 00:54<01:35 36%|███▋      | 2780/7618 periods | 00:54<01:34 37%|███▋      | 2786/7618 periods | 00:54<01:34 37%|███▋      | 2792/7618 periods | 00:54<01:34 37%|███▋      | 2798/7618 periods | 00:54<01:33 37%|███▋      | 2804/7618 periods | 00:54<01:33 37%|███▋      | 2810/7618 periods | 00:54<01:33 37%|███▋      | 2816/7618 periods | 00:54<01:33 37%|███▋      | 2822/7618 periods | 00:54<01:33 37%|███▋      | 2828/7618 periods | 00:55<01:33 37%|███▋      | 2834/7618 periods | 00:55<01:33 37%|███▋      | 2840/7618 periods | 00:55<01:33 37%|███▋      | 2846/7618 periods | 00:55<01:32 37%|███▋      | 2852/7618 periods | 00:55<01:32 38%|███▊      | 2858/7618 periods | 00:55<01:32 38%|███▊      | 2864/7618 periods | 00:55<01:31 38%|███▊      | 2870/7618 periods | 00:55<01:31 38%|███▊      | 2876/7618 periods | 00:56<01:32 38%|███▊      | 2882/7618 periods | 00:56<01:31 38%|███▊      | 2888/7618 periods | 00:56<01:32 38%|███▊      | 2894/7618 periods | 00:56<01:32 38%|███▊      | 2900/7618 periods | 00:56<01:31 38%|███▊      | 2906/7618 periods | 00:56<01:31 38%|███▊      | 2912/7618 periods | 00:56<01:31 38%|███▊      | 2918/7618 periods | 00:56<01:30 38%|███▊      | 2924/7618 periods | 00:56<01:30 38%|███▊      | 2930/7618 periods | 00:57<01:30 39%|███▊      | 2936/7618 periods | 00:57<01:30 39%|███▊      | 2942/7618 periods | 00:57<01:31 39%|███▊      | 2948/7618 periods | 00:57<01:31 39%|███▉      | 2954/7618 periods | 00:57<01:30 39%|███▉      | 2960/7618 periods | 00:57<01:29 39%|███▉      | 2966/7618 periods | 00:57<01:29 39%|███▉      | 2972/7618 periods | 00:57<01:30 39%|███▉      | 2978/7618 periods | 00:57<01:29 39%|███▉      | 2984/7618 periods | 00:58<01:30 39%|███▉      | 2990/7618 periods | 00:58<01:30 39%|███▉      | 2996/7618 periods | 00:58<01:30 39%|███▉      | 3002/7618 periods | 00:58<01:30 39%|███▉      | 3008/7618 periods | 00:58<01:29 40%|███▉      | 3014/7618 periods | 00:58<01:29 40%|███▉      | 3020/7618 periods | 00:58<01:30 40%|███▉      | 3026/7618 periods | 00:58<01:29 40%|███▉      | 3032/7618 periods | 00:59<01:29 40%|███▉      | 3038/7618 periods | 00:59<01:29 40%|███▉      | 3044/7618 periods | 00:59<01:29 40%|████      | 3050/7618 periods | 00:59<01:29 40%|████      | 3056/7618 periods | 00:59<01:28 40%|████      | 3062/7618 periods | 00:59<01:27 40%|████      | 3068/7618 periods | 00:59<01:27 40%|████      | 3074/7618 periods | 00:59<01:27 40%|████      | 3080/7618 periods | 00:59<01:27 41%|████      | 3086/7618 periods | 01:00<01:28 41%|████      | 3092/7618 periods | 01:00<01:28 41%|████      | 3098/7618 periods | 01:00<01:28 41%|████      | 3104/7618 periods | 01:00<01:27 41%|████      | 3110/7618 periods | 01:00<01:27 41%|████      | 3116/7618 periods | 01:00<01:27 41%|████      | 3122/7618 periods | 01:00<01:27 41%|████      | 3128/7618 periods | 01:00<01:27 41%|████      | 3134/7618 periods | 01:01<01:27 41%|████      | 3140/7618 periods | 01:01<01:27 41%|████▏     | 3146/7618 periods | 01:01<01:27 41%|████▏     | 3152/7618 periods | 01:01<01:27 41%|████▏     | 3158/7618 periods | 01:01<01:26 42%|████▏     | 3164/7618 periods | 01:01<01:26 42%|████▏     | 3170/7618 periods | 01:01<01:27 42%|████▏     | 3176/7618 periods | 01:01<01:26 42%|████▏     | 3182/7618 periods | 01:01<01:26 42%|████▏     | 3188/7618 periods | 01:02<01:25 42%|████▏     | 3194/7618 periods | 01:02<01:26 42%|████▏     | 3200/7618 periods | 01:02<01:25 42%|████▏     | 3206/7618 periods | 01:02<01:25 42%|████▏     | 3212/7618 periods | 01:02<01:25 42%|████▏     | 3218/7618 periods | 01:02<01:26 42%|████▏     | 3224/7618 periods | 01:02<01:25 42%|████▏     | 3230/7618 periods | 01:02<01:25 42%|████▏     | 3236/7618 periods | 01:03<01:25 43%|████▎     | 3242/7618 periods | 01:03<01:25 43%|████▎     | 3248/7618 periods | 01:03<01:24 43%|████▎     | 3254/7618 periods | 01:03<01:24 43%|████▎     | 3260/7618 periods | 01:03<01:24 43%|████▎     | 3266/7618 periods | 01:03<01:24 43%|████▎     | 3272/7618 periods | 01:03<01:23 43%|████▎     | 3278/7618 periods | 01:03<01:23 43%|████▎     | 3284/7618 periods | 01:03<01:23 43%|████▎     | 3290/7618 periods | 01:04<01:23 43%|████▎     | 3296/7618 periods | 01:04<01:23 43%|████▎     | 3302/7618 periods | 01:04<01:23 43%|████▎     | 3308/7618 periods | 01:04<01:23 44%|████▎     | 3314/7618 periods | 01:04<01:24 44%|████▎     | 3320/7618 periods | 01:04<01:24 44%|████▎     | 3326/7618 periods | 01:04<01:24 44%|████▎     | 3332/7618 periods | 01:04<01:23 44%|████▍     | 3338/7618 periods | 01:04<01:23 44%|████▍     | 3344/7618 periods | 01:05<01:23 44%|████▍     | 3350/7618 periods | 01:05<01:22 44%|████▍     | 3356/7618 periods | 01:05<01:23 44%|████▍     | 3362/7618 periods | 01:05<01:22 44%|████▍     | 3368/7618 periods | 01:05<01:22 44%|████▍     | 3374/7618 periods | 01:05<01:22 44%|████▍     | 3380/7618 periods | 01:05<01:22 44%|████▍     | 3386/7618 periods | 01:05<01:22 45%|████▍     | 3392/7618 periods | 01:06<01:22 45%|████▍     | 3398/7618 periods | 01:06<01:22 45%|████▍     | 3404/7618 periods | 01:06<01:21 45%|████▍     | 3410/7618 periods | 01:06<01:22 45%|████▍     | 3416/7618 periods | 01:06<01:22 45%|████▍     | 3422/7618 periods | 01:06<01:21 45%|████▍     | 3428/7618 periods | 01:06<01:21 45%|████▌     | 3434/7618 periods | 01:06<01:21 45%|████▌     | 3440/7618 periods | 01:06<01:20 45%|████▌     | 3446/7618 periods | 01:07<01:20 45%|████▌     | 3452/7618 periods | 01:07<01:20 45%|████▌     | 3458/7618 periods | 01:07<01:20 45%|████▌     | 3464/7618 periods | 01:07<01:20 46%|████▌     | 3470/7618 periods | 01:07<01:20 46%|████▌     | 3476/7618 periods | 01:07<01:20 46%|████▌     | 3482/7618 periods | 01:07<01:20 46%|████▌     | 3488/7618 periods | 01:07<01:20 46%|████▌     | 3494/7618 periods | 01:08<01:20 46%|████▌     | 3500/7618 periods | 01:08<01:20 46%|████▌     | 3506/7618 periods | 01:08<01:20 46%|████▌     | 3512/7618 periods | 01:08<01:20 46%|████▌     | 3518/7618 periods | 01:08<01:20 46%|████▋     | 3524/7618 periods | 01:08<01:19 46%|████▋     | 3530/7618 periods | 01:08<01:19 46%|████▋     | 3536/7618 periods | 01:08<01:19 46%|████▋     | 3542/7618 periods | 01:08<01:19 47%|████▋     | 3548/7618 periods | 01:09<01:19 47%|████▋     | 3554/7618 periods | 01:09<01:19 47%|████▋     | 3560/7618 periods | 01:09<01:19 47%|████▋     | 3566/7618 periods | 01:09<01:19 47%|████▋     | 3572/7618 periods | 01:09<01:18 47%|████▋     | 3578/7618 periods | 01:09<01:18 47%|████▋     | 3584/7618 periods | 01:09<01:18 47%|████▋     | 3590/7618 periods | 01:09<01:18 47%|████▋     | 3596/7618 periods | 01:10<01:18 47%|████▋     | 3602/7618 periods | 01:10<01:18 47%|████▋     | 3608/7618 periods | 01:10<01:18 47%|████▋     | 3614/7618 periods | 01:10<01:18 48%|████▊     | 3620/7618 periods | 01:10<01:17 48%|████▊     | 3626/7618 periods | 01:10<01:18 48%|████▊     | 3632/7618 periods | 01:10<01:18 48%|████▊     | 3638/7618 periods | 01:10<01:18 48%|████▊     | 3644/7618 periods | 01:10<01:17 48%|████▊     | 3650/7618 periods | 01:11<01:16 48%|████▊     | 3656/7618 periods | 01:11<01:17 48%|████▊     | 3662/7618 periods | 01:11<01:16 48%|████▊     | 3668/7618 periods | 01:11<01:16 48%|████▊     | 3674/7618 periods | 01:11<01:16 48%|████▊     | 3680/7618 periods | 01:11<01:16 48%|████▊     | 3686/7618 periods | 01:11<01:15 48%|████▊     | 3692/7618 periods | 01:11<01:16 49%|████▊     | 3698/7618 periods | 01:11<01:16 49%|████▊     | 3704/7618 periods | 01:12<01:15 49%|████▊     | 3710/7618 periods | 01:12<01:15 49%|████▉     | 3716/7618 periods | 01:12<01:15 49%|████▉     | 3722/7618 periods | 01:12<01:15 49%|████▉     | 3728/7618 periods | 01:12<01:15 49%|████▉     | 3734/7618 periods | 01:12<01:14 49%|████▉     | 3740/7618 periods | 01:12<01:14 49%|████▉     | 3746/7618 periods | 01:12<01:14 49%|████▉     | 3752/7618 periods | 01:13<01:14 49%|████▉     | 3758/7618 periods | 01:13<01:14 49%|████▉     | 3764/7618 periods | 01:13<01:14 49%|████▉     | 3770/7618 periods | 01:13<01:14 50%|████▉     | 3776/7618 periods | 01:13<01:14 50%|████▉     | 3782/7618 periods | 01:13<01:14 50%|████▉     | 3788/7618 periods | 01:13<01:14 50%|████▉     | 3794/7618 periods | 01:13<01:14 50%|████▉     | 3800/7618 periods | 01:13<01:14 50%|████▉     | 3806/7618 periods | 01:14<01:13 50%|█████     | 3812/7618 periods | 01:14<01:13 50%|█████     | 3818/7618 periods | 01:14<01:13 50%|█████     | 3824/7618 periods | 01:14<01:13 50%|█████     | 3830/7618 periods | 01:14<01:13 50%|█████     | 3836/7618 periods | 01:14<01:13 50%|█████     | 3842/7618 periods | 01:14<01:12 51%|█████     | 3848/7618 periods | 01:14<01:12 51%|█████     | 3854/7618 periods | 01:15<01:12 51%|█████     | 3860/7618 periods | 01:15<01:12 51%|█████     | 3866/7618 periods | 01:15<01:12 51%|█████     | 3872/7618 periods | 01:15<01:12 51%|█████     | 3878/7618 periods | 01:15<01:12 51%|█████     | 3884/7618 periods | 01:15<01:12 51%|█████     | 3890/7618 periods | 01:15<01:12 51%|█████     | 3896/7618 periods | 01:15<01:12 51%|█████     | 3902/7618 periods | 01:15<01:12 51%|█████▏    | 3908/7618 periods | 01:16<01:11 51%|█████▏    | 3914/7618 periods | 01:16<01:11 51%|█████▏    | 3920/7618 periods | 01:16<01:11 52%|█████▏    | 3926/7618 periods | 01:16<01:11 52%|█████▏    | 3932/7618 periods | 01:16<01:11 52%|█████▏    | 3938/7618 periods | 01:16<01:11 52%|█████▏    | 3944/7618 periods | 01:16<01:11 52%|█████▏    | 3950/7618 periods | 01:16<01:11 52%|█████▏    | 3956/7618 periods | 01:16<01:11 52%|█████▏    | 3962/7618 periods | 01:17<01:11 52%|█████▏    | 3968/7618 periods | 01:17<01:11 52%|█████▏    | 3974/7618 periods | 01:17<01:11 52%|█████▏    | 3980/7618 periods | 01:17<01:11 52%|█████▏    | 3986/7618 periods | 01:17<01:10 52%|█████▏    | 3992/7618 periods | 01:17<01:10 52%|█████▏    | 3998/7618 periods | 01:17<01:10 53%|█████▎    | 4004/7618 periods | 01:17<01:10 53%|█████▎    | 4010/7618 periods | 01:18<01:09 53%|█████▎    | 4016/7618 periods | 01:18<01:09 53%|█████▎    | 4022/7618 periods | 01:18<01:09 53%|█████▎    | 4028/7618 periods | 01:18<01:09 53%|█████▎    | 4034/7618 periods | 01:18<01:09 53%|█████▎    | 4040/7618 periods | 01:18<01:09 53%|█████▎    | 4046/7618 periods | 01:18<01:09 53%|█████▎    | 4052/7618 periods | 01:18<01:09 53%|█████▎    | 4058/7618 periods | 01:18<01:08 53%|█████▎    | 4064/7618 periods | 01:19<01:08 53%|█████▎    | 4070/7618 periods | 01:19<01:08 54%|█████▎    | 4076/7618 periods | 01:19<01:08 54%|█████▎    | 4082/7618 periods | 01:19<01:08 54%|█████▎    | 4088/7618 periods | 01:19<01:10 54%|█████▎    | 4094/7618 periods | 01:19<01:10 54%|█████▍    | 4100/7618 periods | 01:19<01:09 54%|█████▍    | 4106/7618 periods | 01:19<01:09 54%|█████▍    | 4112/7618 periods | 01:20<01:08 54%|█████▍    | 4118/7618 periods | 01:20<01:08 54%|█████▍    | 4124/7618 periods | 01:20<01:08 54%|█████▍    | 4130/7618 periods | 01:20<01:07 54%|█████▍    | 4136/7618 periods | 01:20<01:07 54%|█████▍    | 4142/7618 periods | 01:20<01:07 54%|█████▍    | 4148/7618 periods | 01:20<01:07 55%|█████▍    | 4154/7618 periods | 01:20<01:07 55%|█████▍    | 4160/7618 periods | 01:20<01:07 55%|█████▍    | 4166/7618 periods | 01:21<01:07 55%|█████▍    | 4172/7618 periods | 01:21<01:07 55%|█████▍    | 4178/7618 periods | 01:21<01:06 55%|█████▍    | 4184/7618 periods | 01:21<01:06 55%|█████▌    | 4190/7618 periods | 01:21<01:06 55%|█████▌    | 4196/7618 periods | 01:21<01:06 55%|█████▌    | 4202/7618 periods | 01:21<01:06 55%|█████▌    | 4208/7618 periods | 01:21<01:06 55%|█████▌    | 4214/7618 periods | 01:22<01:06 55%|█████▌    | 4220/7618 periods | 01:22<01:05 55%|█████▌    | 4226/7618 periods | 01:22<01:05 56%|█████▌    | 4232/7618 periods | 01:22<01:05 56%|█████▌    | 4238/7618 periods | 01:22<01:05 56%|█████▌    | 4244/7618 periods | 01:22<01:05 56%|█████▌    | 4250/7618 periods | 01:22<01:05 56%|█████▌    | 4256/7618 periods | 01:22<01:05 56%|█████▌    | 4262/7618 periods | 01:22<01:05 56%|█████▌    | 4268/7618 periods | 01:23<01:05 56%|█████▌    | 4274/7618 periods | 01:23<01:05 56%|█████▌    | 4280/7618 periods | 01:23<01:05 56%|█████▋    | 4286/7618 periods | 01:23<01:04 56%|█████▋    | 4292/7618 periods | 01:23<01:04 56%|█████▋    | 4298/7618 periods | 01:23<01:04 56%|█████▋    | 4304/7618 periods | 01:23<01:03 57%|█████▋    | 4310/7618 periods | 01:23<01:03 57%|█████▋    | 4316/7618 periods | 01:24<01:03 57%|█████▋    | 4322/7618 periods | 01:24<01:03 57%|█████▋    | 4328/7618 periods | 01:24<01:04 57%|█████▋    | 4334/7618 periods | 01:24<01:04 57%|█████▋    | 4340/7618 periods | 01:24<01:04 57%|█████▋    | 4346/7618 periods | 01:24<01:04 57%|█████▋    | 4352/7618 periods | 01:24<01:04 57%|█████▋    | 4358/7618 periods | 01:24<01:03 57%|█████▋    | 4364/7618 periods | 01:24<01:03 57%|█████▋    | 4370/7618 periods | 01:25<01:03 57%|█████▋    | 4376/7618 periods | 01:25<01:03 58%|█████▊    | 4382/7618 periods | 01:25<01:02 58%|█████▊    | 4388/7618 periods | 01:25<01:02 58%|█████▊    | 4394/7618 periods | 01:25<01:02 58%|█████▊    | 4400/7618 periods | 01:25<01:02 58%|█████▊    | 4406/7618 periods | 01:25<01:02 58%|█████▊    | 4412/7618 periods | 01:25<01:02 58%|█████▊    | 4418/7618 periods | 01:25<01:01 58%|█████▊    | 4424/7618 periods | 01:26<01:01 58%|█████▊    | 4430/7618 periods | 01:26<01:01 58%|█████▊    | 4436/7618 periods | 01:26<01:01 58%|█████▊    | 4442/7618 periods | 01:26<01:01 58%|█████▊    | 4448/7618 periods | 01:26<01:01 58%|█████▊    | 4454/7618 periods | 01:26<01:01 59%|█████▊    | 4460/7618 periods | 01:26<01:01 59%|█████▊    | 4466/7618 periods | 01:26<01:01 59%|█████▊    | 4472/7618 periods | 01:27<01:01 59%|█████▉    | 4478/7618 periods | 01:27<01:01 59%|█████▉    | 4484/7618 periods | 01:27<01:00 59%|█████▉    | 4490/7618 periods | 01:27<01:00 59%|█████▉    | 4496/7618 periods | 01:27<01:00 59%|█████▉    | 4502/7618 periods | 01:27<01:00 59%|█████▉    | 4508/7618 periods | 01:27<01:00 59%|█████▉    | 4514/7618 periods | 01:27<01:00 59%|█████▉    | 4520/7618 periods | 01:27<01:00 59%|█████▉    | 4526/7618 periods | 01:28<01:00 59%|█████▉    | 4532/7618 periods | 01:28<00:59 60%|█████▉    | 4538/7618 periods | 01:28<00:59 60%|█████▉    | 4544/7618 periods | 01:28<00:59 60%|█████▉    | 4550/7618 periods | 01:28<00:59 60%|█████▉    | 4556/7618 periods | 01:28<00:59 60%|█████▉    | 4562/7618 periods | 01:28<00:59 60%|█████▉    | 4568/7618 periods | 01:28<00:59 60%|██████    | 4574/7618 periods | 01:29<00:59 60%|██████    | 4580/7618 periods | 01:29<00:59 60%|██████    | 4586/7618 periods | 01:29<00:59 60%|██████    | 4592/7618 periods | 01:29<00:59 60%|██████    | 4598/7618 periods | 01:29<00:58 60%|██████    | 4604/7618 periods | 01:29<00:58 61%|██████    | 4610/7618 periods | 01:29<00:58 61%|██████    | 4616/7618 periods | 01:29<00:58 61%|██████    | 4622/7618 periods | 01:29<00:58 61%|██████    | 4628/7618 periods | 01:30<00:58 61%|██████    | 4634/7618 periods | 01:30<00:57 61%|██████    | 4640/7618 periods | 01:30<00:57 61%|██████    | 4646/7618 periods | 01:30<00:57 61%|██████    | 4652/7618 periods | 01:30<00:57 61%|██████    | 4658/7618 periods | 01:30<00:57 61%|██████    | 4664/7618 periods | 01:30<00:57 61%|██████▏   | 4670/7618 periods | 01:30<00:57 61%|██████▏   | 4676/7618 periods | 01:31<00:57 61%|██████▏   | 4682/7618 periods | 01:31<00:57 62%|██████▏   | 4688/7618 periods | 01:31<00:56 62%|██████▏   | 4694/7618 periods | 01:31<00:56 62%|██████▏   | 4700/7618 periods | 01:31<00:56 62%|██████▏   | 4706/7618 periods | 01:31<00:57 62%|██████▏   | 4712/7618 periods | 01:31<00:56 62%|██████▏   | 4718/7618 periods | 01:31<00:56 62%|██████▏   | 4724/7618 periods | 01:31<00:56 62%|██████▏   | 4730/7618 periods | 01:32<00:56 62%|██████▏   | 4736/7618 periods | 01:32<00:56 62%|██████▏   | 4742/7618 periods | 01:32<00:56 62%|██████▏   | 4748/7618 periods | 01:32<00:56 62%|██████▏   | 4754/7618 periods | 01:32<00:55 62%|██████▏   | 4760/7618 periods | 01:32<00:55 63%|██████▎   | 4766/7618 periods | 01:32<00:55 63%|██████▎   | 4772/7618 periods | 01:32<00:55 63%|██████▎   | 4778/7618 periods | 01:33<00:55 63%|██████▎   | 4784/7618 periods | 01:33<00:55 63%|██████▎   | 4790/7618 periods | 01:33<00:55 63%|██████▎   | 4796/7618 periods | 01:33<00:55 63%|██████▎   | 4802/7618 periods | 01:33<00:55 63%|██████▎   | 4808/7618 periods | 01:33<00:54 63%|██████▎   | 4814/7618 periods | 01:33<00:54 63%|██████▎   | 4820/7618 periods | 01:33<00:54 63%|██████▎   | 4826/7618 periods | 01:33<00:54 63%|██████▎   | 4832/7618 periods | 01:34<00:54 64%|██████▎   | 4838/7618 periods | 01:34<00:54 64%|██████▎   | 4844/7618 periods | 01:34<00:54 64%|██████▎   | 4850/7618 periods | 01:34<00:54 64%|██████▎   | 4856/7618 periods | 01:34<00:54 64%|██████▍   | 4862/7618 periods | 01:34<00:53 64%|██████▍   | 4868/7618 periods | 01:34<00:53 64%|██████▍   | 4874/7618 periods | 01:34<00:53 64%|██████▍   | 4880/7618 periods | 01:35<00:53 64%|██████▍   | 4886/7618 periods | 01:35<00:53 64%|██████▍   | 4892/7618 periods | 01:35<00:53 64%|██████▍   | 4898/7618 periods | 01:35<00:53 64%|██████▍   | 4904/7618 periods | 01:35<00:52 64%|██████▍   | 4910/7618 periods | 01:35<00:52 65%|██████▍   | 4916/7618 periods | 01:35<00:52 65%|██████▍   | 4922/7618 periods | 01:35<00:52 65%|██████▍   | 4928/7618 periods | 01:35<00:51 65%|██████▍   | 4934/7618 periods | 01:36<00:51 65%|██████▍   | 4940/7618 periods | 01:36<00:51 65%|██████▍   | 4946/7618 periods | 01:36<00:51 65%|██████▌   | 4952/7618 periods | 01:36<00:51 65%|██████▌   | 4958/7618 periods | 01:36<00:52 65%|██████▌   | 4964/7618 periods | 01:36<00:51 65%|██████▌   | 4970/7618 periods | 01:36<00:51 65%|██████▌   | 4976/7618 periods | 01:36<00:51 65%|██████▌   | 4982/7618 periods | 01:36<00:51 65%|██████▌   | 4988/7618 periods | 01:37<00:50 66%|██████▌   | 4994/7618 periods | 01:37<00:50 66%|██████▌   | 5000/7618 periods | 01:37<00:50 66%|██████▌   | 5006/7618 periods | 01:37<00:50 66%|██████▌   | 5012/7618 periods | 01:37<00:50 66%|██████▌   | 5018/7618 periods | 01:37<00:50 66%|██████▌   | 5024/7618 periods | 01:37<00:50 66%|██████▌   | 5030/7618 periods | 01:37<00:50 66%|██████▌   | 5036/7618 periods | 01:38<00:49 66%|██████▌   | 5042/7618 periods | 01:38<00:50 66%|██████▋   | 5048/7618 periods | 01:38<00:49 66%|██████▋   | 5054/7618 periods | 01:38<00:50 66%|██████▋   | 5060/7618 periods | 01:38<00:49 67%|██████▋   | 5066/7618 periods | 01:38<00:50 67%|██████▋   | 5072/7618 periods | 01:38<00:50 67%|██████▋   | 5078/7618 periods | 01:38<00:49 67%|██████▋   | 5084/7618 periods | 01:38<00:49 67%|██████▋   | 5090/7618 periods | 01:39<00:49 67%|██████▋   | 5096/7618 periods | 01:39<00:49 67%|██████▋   | 5102/7618 periods | 01:39<00:49 67%|██████▋   | 5108/7618 periods | 01:39<00:49 67%|██████▋   | 5114/7618 periods | 01:39<00:48 67%|██████▋   | 5120/7618 periods | 01:39<00:48 67%|██████▋   | 5126/7618 periods | 01:39<00:48 67%|██████▋   | 5132/7618 periods | 01:39<00:48 67%|██████▋   | 5138/7618 periods | 01:40<00:48 68%|██████▊   | 5144/7618 periods | 01:40<00:48 68%|██████▊   | 5150/7618 periods | 01:40<00:48 68%|██████▊   | 5156/7618 periods | 01:40<00:48 68%|██████▊   | 5162/7618 periods | 01:40<00:48 68%|██████▊   | 5168/7618 periods | 01:40<00:47 68%|██████▊   | 5174/7618 periods | 01:40<00:47 68%|██████▊   | 5180/7618 periods | 01:40<00:47 68%|██████▊   | 5186/7618 periods | 01:40<00:47 68%|██████▊   | 5192/7618 periods | 01:41<00:47 68%|██████▊   | 5198/7618 periods | 01:41<00:47 68%|██████▊   | 5204/7618 periods | 01:41<00:47 68%|██████▊   | 5210/7618 periods | 01:41<00:46 68%|██████▊   | 5216/7618 periods | 01:41<00:46 69%|██████▊   | 5222/7618 periods | 01:41<00:46 69%|██████▊   | 5228/7618 periods | 01:41<00:46 69%|██████▊   | 5234/7618 periods | 01:41<00:46 69%|██████▉   | 5240/7618 periods | 01:41<00:45 69%|██████▉   | 5246/7618 periods | 01:42<00:45 69%|██████▉   | 5252/7618 periods | 01:42<00:45 69%|██████▉   | 5258/7618 periods | 01:42<00:45 69%|██████▉   | 5264/7618 periods | 01:42<00:45 69%|██████▉   | 5270/7618 periods | 01:42<00:45 69%|██████▉   | 5276/7618 periods | 01:42<00:45 69%|██████▉   | 5282/7618 periods | 01:42<00:45 69%|██████▉   | 5288/7618 periods | 01:42<00:45 69%|██████▉   | 5294/7618 periods | 01:43<00:45 70%|██████▉   | 5300/7618 periods | 01:43<00:45 70%|██████▉   | 5306/7618 periods | 01:43<00:45 70%|██████▉   | 5312/7618 periods | 01:43<00:45 70%|██████▉   | 5318/7618 periods | 01:43<00:44 70%|██████▉   | 5324/7618 periods | 01:43<00:44 70%|██████▉   | 5330/7618 periods | 01:43<00:44 70%|███████   | 5336/7618 periods | 01:43<00:44 70%|███████   | 5342/7618 periods | 01:43<00:44 70%|███████   | 5348/7618 periods | 01:44<00:44 70%|███████   | 5354/7618 periods | 01:44<00:43 70%|███████   | 5360/7618 periods | 01:44<00:43 70%|███████   | 5366/7618 periods | 01:44<00:43 71%|███████   | 5372/7618 periods | 01:44<00:43 71%|███████   | 5378/7618 periods | 01:44<00:43 71%|███████   | 5384/7618 periods | 01:44<00:43 71%|███████   | 5390/7618 periods | 01:44<00:43 71%|███████   | 5396/7618 periods | 01:45<00:43 71%|███████   | 5402/7618 periods | 01:45<00:43 71%|███████   | 5408/7618 periods | 01:45<00:42 71%|███████   | 5414/7618 periods | 01:45<00:42 71%|███████   | 5420/7618 periods | 01:45<00:42 71%|███████   | 5426/7618 periods | 01:45<00:42 71%|███████▏  | 5432/7618 periods | 01:45<00:42 71%|███████▏  | 5438/7618 periods | 01:45<00:42 71%|███████▏  | 5444/7618 periods | 01:45<00:42 72%|███████▏  | 5450/7618 periods | 01:46<00:42 72%|███████▏  | 5456/7618 periods | 01:46<00:42 72%|███████▏  | 5462/7618 periods | 01:46<00:42 72%|███████▏  | 5468/7618 periods | 01:46<00:41 72%|███████▏  | 5474/7618 periods | 01:46<00:41 72%|███████▏  | 5480/7618 periods | 01:46<00:41 72%|███████▏  | 5486/7618 periods | 01:46<00:41 72%|███████▏  | 5492/7618 periods | 01:46<00:41 72%|███████▏  | 5498/7618 periods | 01:47<00:41 72%|███████▏  | 5504/7618 periods | 01:47<00:41 72%|███████▏  | 5510/7618 periods | 01:47<00:41 72%|███████▏  | 5516/7618 periods | 01:47<00:40 72%|███████▏  | 5522/7618 periods | 01:47<00:40 73%|███████▎  | 5528/7618 periods | 01:47<00:40 73%|███████▎  | 5534/7618 periods | 01:47<00:40 73%|███████▎  | 5540/7618 periods | 01:47<00:40 73%|███████▎  | 5546/7618 periods | 01:47<00:40 73%|███████▎  | 5552/7618 periods | 01:48<00:40 73%|███████▎  | 5558/7618 periods | 01:48<00:39 73%|███████▎  | 5564/7618 periods | 01:48<00:39 73%|███████▎  | 5570/7618 periods | 01:48<00:39 73%|███████▎  | 5576/7618 periods | 01:48<00:40 73%|███████▎  | 5582/7618 periods | 01:48<00:39 73%|███████▎  | 5588/7618 periods | 01:48<00:39 73%|███████▎  | 5594/7618 periods | 01:48<00:39 74%|███████▎  | 5600/7618 periods | 01:49<00:39 74%|███████▎  | 5606/7618 periods | 01:49<00:39 74%|███████▎  | 5612/7618 periods | 01:49<00:39 74%|███████▎  | 5618/7618 periods | 01:49<00:39 74%|███████▍  | 5624/7618 periods | 01:49<00:38 74%|███████▍  | 5630/7618 periods | 01:49<00:38 74%|███████▍  | 5636/7618 periods | 01:49<00:38 74%|███████▍  | 5642/7618 periods | 01:49<00:38 74%|███████▍  | 5648/7618 periods | 01:49<00:38 74%|███████▍  | 5654/7618 periods | 01:50<00:37 74%|███████▍  | 5660/7618 periods | 01:50<00:38 74%|███████▍  | 5666/7618 periods | 01:50<00:37 74%|███████▍  | 5672/7618 periods | 01:50<00:37 75%|███████▍  | 5678/7618 periods | 01:50<00:37 75%|███████▍  | 5684/7618 periods | 01:50<00:37 75%|███████▍  | 5690/7618 periods | 01:50<00:37 75%|███████▍  | 5696/7618 periods | 01:50<00:37 75%|███████▍  | 5702/7618 periods | 01:50<00:37 75%|███████▍  | 5708/7618 periods | 01:51<00:37 75%|███████▌  | 5714/7618 periods | 01:51<00:36 75%|███████▌  | 5720/7618 periods | 01:51<00:36 75%|███████▌  | 5726/7618 periods | 01:51<00:36 75%|███████▌  | 5732/7618 periods | 01:51<00:36 75%|███████▌  | 5738/7618 periods | 01:51<00:36 75%|███████▌  | 5744/7618 periods | 01:51<00:36 75%|███████▌  | 5750/7618 periods | 01:51<00:36 76%|███████▌  | 5756/7618 periods | 01:52<00:36 76%|███████▌  | 5762/7618 periods | 01:52<00:36 76%|███████▌  | 5768/7618 periods | 01:52<00:36 76%|███████▌  | 5774/7618 periods | 01:52<00:36 76%|███████▌  | 5780/7618 periods | 01:52<00:35 76%|███████▌  | 5786/7618 periods | 01:52<00:35 76%|███████▌  | 5792/7618 periods | 01:52<00:35 76%|███████▌  | 5798/7618 periods | 01:52<00:35 76%|███████▌  | 5804/7618 periods | 01:52<00:35 76%|███████▋  | 5810/7618 periods | 01:53<00:35 76%|███████▋  | 5816/7618 periods | 01:53<00:35 76%|███████▋  | 5822/7618 periods | 01:53<00:35 77%|███████▋  | 5828/7618 periods | 01:53<00:34 77%|███████▋  | 5834/7618 periods | 01:53<00:34 77%|███████▋  | 5840/7618 periods | 01:53<00:34 77%|███████▋  | 5846/7618 periods | 01:53<00:34 77%|███████▋  | 5852/7618 periods | 01:53<00:34 77%|███████▋  | 5858/7618 periods | 01:54<00:34 77%|███████▋  | 5864/7618 periods | 01:54<00:34 77%|███████▋  | 5870/7618 periods | 01:54<00:34 77%|███████▋  | 5876/7618 periods | 01:54<00:34 77%|███████▋  | 5882/7618 periods | 01:54<00:33 77%|███████▋  | 5888/7618 periods | 01:54<00:33 77%|███████▋  | 5894/7618 periods | 01:54<00:33 77%|███████▋  | 5900/7618 periods | 01:54<00:33 78%|███████▊  | 5906/7618 periods | 01:54<00:33 78%|███████▊  | 5912/7618 periods | 01:55<00:33 78%|███████▊  | 5918/7618 periods | 01:55<00:33 78%|███████▊  | 5924/7618 periods | 01:55<00:33 78%|███████▊  | 5930/7618 periods | 01:55<00:32 78%|███████▊  | 5936/7618 periods | 01:55<00:32 78%|███████▊  | 5942/7618 periods | 01:55<00:32 78%|███████▊  | 5948/7618 periods | 01:55<00:32 78%|███████▊  | 5954/7618 periods | 01:55<00:32 78%|███████▊  | 5960/7618 periods | 01:56<00:32 78%|███████▊  | 5966/7618 periods | 01:56<00:32 78%|███████▊  | 5972/7618 periods | 01:56<00:32 78%|███████▊  | 5978/7618 periods | 01:56<00:31 79%|███████▊  | 5984/7618 periods | 01:56<00:31 79%|███████▊  | 5990/7618 periods | 01:56<00:31 79%|███████▊  | 5996/7618 periods | 01:56<00:31 79%|███████▉  | 6002/7618 periods | 01:56<00:31 79%|███████▉  | 6008/7618 periods | 01:56<00:31 79%|███████▉  | 6014/7618 periods | 01:57<00:30 79%|███████▉  | 6020/7618 periods | 01:57<00:30 79%|███████▉  | 6026/7618 periods | 01:57<00:30 79%|███████▉  | 6032/7618 periods | 01:57<00:30 79%|███████▉  | 6038/7618 periods | 01:57<00:30 79%|███████▉  | 6044/7618 periods | 01:57<00:30 79%|███████▉  | 6050/7618 periods | 01:57<00:30 79%|███████▉  | 6056/7618 periods | 01:57<00:30 80%|███████▉  | 6062/7618 periods | 01:57<00:30 80%|███████▉  | 6068/7618 periods | 01:58<00:30 80%|███████▉  | 6074/7618 periods | 01:58<00:30 80%|███████▉  | 6080/7618 periods | 01:58<00:30 80%|███████▉  | 6086/7618 periods | 01:58<00:29 80%|███████▉  | 6092/7618 periods | 01:58<00:29 80%|████████  | 6098/7618 periods | 01:58<00:29 80%|████████  | 6104/7618 periods | 01:58<00:29 80%|████████  | 6110/7618 periods | 01:58<00:29 80%|████████  | 6116/7618 periods | 01:59<00:29 80%|████████  | 6122/7618 periods | 01:59<00:29 80%|████████  | 6128/7618 periods | 01:59<00:29 81%|████████  | 6134/7618 periods | 01:59<00:28 81%|████████  | 6140/7618 periods | 01:59<00:28 81%|████████  | 6146/7618 periods | 01:59<00:28 81%|████████  | 6152/7618 periods | 01:59<00:28 81%|████████  | 6158/7618 periods | 01:59<00:28 81%|████████  | 6164/7618 periods | 01:59<00:28 81%|████████  | 6170/7618 periods | 02:00<00:28 81%|████████  | 6176/7618 periods | 02:00<00:28 81%|████████  | 6182/7618 periods | 02:00<00:28 81%|████████  | 6188/7618 periods | 02:00<00:27 81%|████████▏ | 6194/7618 periods | 02:00<00:27 81%|████████▏ | 6200/7618 periods | 02:00<00:27 81%|████████▏ | 6206/7618 periods | 02:00<00:27 82%|████████▏ | 6212/7618 periods | 02:00<00:27 82%|████████▏ | 6218/7618 periods | 02:01<00:27 82%|████████▏ | 6224/7618 periods | 02:01<00:27 82%|████████▏ | 6230/7618 periods | 02:01<00:27 82%|████████▏ | 6236/7618 periods | 02:01<00:26 82%|████████▏ | 6242/7618 periods | 02:01<00:26 82%|████████▏ | 6248/7618 periods | 02:01<00:26 82%|████████▏ | 6254/7618 periods | 02:01<00:26 82%|████████▏ | 6260/7618 periods | 02:01<00:26 82%|████████▏ | 6266/7618 periods | 02:01<00:26 82%|████████▏ | 6272/7618 periods | 02:02<00:26 82%|████████▏ | 6278/7618 periods | 02:02<00:26 82%|████████▏ | 6284/7618 periods | 02:02<00:25 83%|████████▎ | 6290/7618 periods | 02:02<00:25 83%|████████▎ | 6296/7618 periods | 02:02<00:28 83%|████████▎ | 6302/7618 periods | 02:02<00:27 83%|████████▎ | 6308/7618 periods | 02:02<00:26 83%|████████▎ | 6314/7618 periods | 02:02<00:26 83%|████████▎ | 6320/7618 periods | 02:03<00:25 83%|████████▎ | 6326/7618 periods | 02:03<00:25 83%|████████▎ | 6332/7618 periods | 02:03<00:25 83%|████████▎ | 6338/7618 periods | 02:03<00:25 83%|████████▎ | 6344/7618 periods | 02:03<00:24 83%|████████▎ | 6350/7618 periods | 02:03<00:24 83%|████████▎ | 6356/7618 periods | 02:03<00:24 84%|████████▎ | 6362/7618 periods | 02:03<00:24 84%|████████▎ | 6368/7618 periods | 02:03<00:24 84%|████████▎ | 6374/7618 periods | 02:04<00:24 84%|████████▎ | 6380/7618 periods | 02:04<00:24 84%|████████▍ | 6386/7618 periods | 02:04<00:23 84%|████████▍ | 6392/7618 periods | 02:04<00:23 84%|████████▍ | 6398/7618 periods | 02:04<00:23 84%|████████▍ | 6404/7618 periods | 02:04<00:23 84%|████████▍ | 6410/7618 periods | 02:04<00:23 84%|████████▍ | 6416/7618 periods | 02:04<00:23 84%|████████▍ | 6422/7618 periods | 02:05<00:23 84%|████████▍ | 6428/7618 periods | 02:05<00:23 84%|████████▍ | 6434/7618 periods | 02:05<00:23 85%|████████▍ | 6440/7618 periods | 02:05<00:22 85%|████████▍ | 6446/7618 periods | 02:05<00:22 85%|████████▍ | 6452/7618 periods | 02:05<00:22 85%|████████▍ | 6458/7618 periods | 02:05<00:22 85%|████████▍ | 6464/7618 periods | 02:05<00:22 85%|████████▍ | 6470/7618 periods | 02:05<00:22 85%|████████▌ | 6476/7618 periods | 02:06<00:22 85%|████████▌ | 6482/7618 periods | 02:06<00:22 85%|████████▌ | 6488/7618 periods | 02:06<00:21 85%|████████▌ | 6494/7618 periods | 02:06<00:21 85%|████████▌ | 6500/7618 periods | 02:06<00:21 85%|████████▌ | 6506/7618 periods | 02:06<00:21 85%|████████▌ | 6512/7618 periods | 02:06<00:21 86%|████████▌ | 6518/7618 periods | 02:06<00:21 86%|████████▌ | 6524/7618 periods | 02:07<00:21 86%|████████▌ | 6530/7618 periods | 02:07<00:21 86%|████████▌ | 6536/7618 periods | 02:07<00:21 86%|████████▌ | 6542/7618 periods | 02:07<00:21 86%|████████▌ | 6548/7618 periods | 02:07<00:20 86%|████████▌ | 6554/7618 periods | 02:07<00:20 86%|████████▌ | 6560/7618 periods | 02:07<00:20 86%|████████▌ | 6566/7618 periods | 02:07<00:20 86%|████████▋ | 6572/7618 periods | 02:07<00:20 86%|████████▋ | 6578/7618 periods | 02:08<00:20 86%|████████▋ | 6584/7618 periods | 02:08<00:20 87%|████████▋ | 6590/7618 periods | 02:08<00:19 87%|████████▋ | 6596/7618 periods | 02:08<00:19 87%|████████▋ | 6602/7618 periods | 02:08<00:19 87%|████████▋ | 6608/7618 periods | 02:08<00:19 87%|████████▋ | 6614/7618 periods | 02:08<00:19 87%|████████▋ | 6620/7618 periods | 02:08<00:19 87%|████████▋ | 6626/7618 periods | 02:09<00:19 87%|████████▋ | 6632/7618 periods | 02:09<00:19 87%|████████▋ | 6638/7618 periods | 02:09<00:19 87%|████████▋ | 6644/7618 periods | 02:09<00:18 87%|████████▋ | 6650/7618 periods | 02:09<00:18 87%|████████▋ | 6656/7618 periods | 02:09<00:18 87%|████████▋ | 6662/7618 periods | 02:09<00:18 88%|████████▊ | 6668/7618 periods | 02:09<00:18 88%|████████▊ | 6674/7618 periods | 02:09<00:18 88%|████████▊ | 6680/7618 periods | 02:10<00:18 88%|████████▊ | 6686/7618 periods | 02:10<00:18 88%|████████▊ | 6692/7618 periods | 02:10<00:17 88%|████████▊ | 6698/7618 periods | 02:10<00:17 88%|████████▊ | 6704/7618 periods | 02:10<00:17 88%|████████▊ | 6710/7618 periods | 02:10<00:17 88%|████████▊ | 6716/7618 periods | 02:10<00:17 88%|████████▊ | 6722/7618 periods | 02:10<00:17 88%|████████▊ | 6728/7618 periods | 02:11<00:17 88%|████████▊ | 6734/7618 periods | 02:11<00:17 88%|████████▊ | 6740/7618 periods | 02:11<00:17 89%|████████▊ | 6746/7618 periods | 02:11<00:17 89%|████████▊ | 6752/7618 periods | 02:11<00:16 89%|████████▊ | 6758/7618 periods | 02:11<00:16 89%|████████▉ | 6764/7618 periods | 02:11<00:16 89%|████████▉ | 6770/7618 periods | 02:11<00:16 89%|████████▉ | 6776/7618 periods | 02:11<00:16 89%|████████▉ | 6782/7618 periods | 02:12<00:16 89%|████████▉ | 6788/7618 periods | 02:12<00:16 89%|████████▉ | 6794/7618 periods | 02:12<00:15 89%|████████▉ | 6800/7618 periods | 02:12<00:15 89%|████████▉ | 6806/7618 periods | 02:12<00:15 89%|████████▉ | 6812/7618 periods | 02:12<00:15 89%|████████▉ | 6818/7618 periods | 02:12<00:15 90%|████████▉ | 6824/7618 periods | 02:12<00:15 90%|████████▉ | 6830/7618 periods | 02:12<00:15 90%|████████▉ | 6836/7618 periods | 02:13<00:15 90%|████████▉ | 6842/7618 periods | 02:13<00:15 90%|████████▉ | 6848/7618 periods | 02:13<00:14 90%|████████▉ | 6854/7618 periods | 02:13<00:14 90%|█████████ | 6860/7618 periods | 02:13<00:14 90%|█████████ | 6866/7618 periods | 02:13<00:14 90%|█████████ | 6872/7618 periods | 02:13<00:14 90%|█████████ | 6878/7618 periods | 02:13<00:14 90%|█████████ | 6884/7618 periods | 02:14<00:14 90%|█████████ | 6890/7618 periods | 02:14<00:14 91%|█████████ | 6896/7618 periods | 02:14<00:14 91%|█████████ | 6902/7618 periods | 02:14<00:13 91%|█████████ | 6908/7618 periods | 02:14<00:13 91%|█████████ | 6914/7618 periods | 02:14<00:13 91%|█████████ | 6920/7618 periods | 02:14<00:13 91%|█████████ | 6926/7618 periods | 02:14<00:13 91%|█████████ | 6932/7618 periods | 02:14<00:13 91%|█████████ | 6938/7618 periods | 02:15<00:13 91%|█████████ | 6944/7618 periods | 02:15<00:13 91%|█████████ | 6950/7618 periods | 02:15<00:12 91%|█████████▏| 6956/7618 periods | 02:15<00:12 91%|█████████▏| 6962/7618 periods | 02:15<00:12 91%|█████████▏| 6968/7618 periods | 02:15<00:12 92%|█████████▏| 6974/7618 periods | 02:15<00:12 92%|█████████▏| 6980/7618 periods | 02:15<00:12 92%|█████████▏| 6986/7618 periods | 02:16<00:12 92%|█████████▏| 6992/7618 periods | 02:16<00:12 92%|█████████▏| 6998/7618 periods | 02:16<00:12 92%|█████████▏| 7004/7618 periods | 02:16<00:11 92%|█████████▏| 7010/7618 periods | 02:16<00:11 92%|█████████▏| 7016/7618 periods | 02:16<00:11 92%|█████████▏| 7022/7618 periods | 02:16<00:11 92%|█████████▏| 7028/7618 periods | 02:16<00:11 92%|█████████▏| 7034/7618 periods | 02:16<00:11 92%|█████████▏| 7040/7618 periods | 02:17<00:11 92%|█████████▏| 7046/7618 periods | 02:17<00:11 93%|█████████▎| 7052/7618 periods | 02:17<00:11 93%|█████████▎| 7058/7618 periods | 02:17<00:10 93%|█████████▎| 7064/7618 periods | 02:17<00:10 93%|█████████▎| 7070/7618 periods | 02:17<00:10 93%|█████████▎| 7076/7618 periods | 02:17<00:10 93%|█████████▎| 7082/7618 periods | 02:17<00:10 93%|█████████▎| 7088/7618 periods | 02:18<00:10 93%|█████████▎| 7094/7618 periods | 02:18<00:10 93%|█████████▎| 7100/7618 periods | 02:18<00:10 93%|█████████▎| 7106/7618 periods | 02:18<00:09 93%|█████████▎| 7112/7618 periods | 02:18<00:09 93%|█████████▎| 7118/7618 periods | 02:18<00:09 94%|█████████▎| 7124/7618 periods | 02:18<00:09 94%|█████████▎| 7130/7618 periods | 02:18<00:09 94%|█████████▎| 7136/7618 periods | 02:18<00:09 94%|█████████▍| 7142/7618 periods | 02:19<00:09 94%|█████████▍| 7148/7618 periods | 02:19<00:09 94%|█████████▍| 7154/7618 periods | 02:19<00:09 94%|█████████▍| 7160/7618 periods | 02:19<00:08 94%|█████████▍| 7166/7618 periods | 02:19<00:08 94%|█████████▍| 7172/7618 periods | 02:19<00:08 94%|█████████▍| 7178/7618 periods | 02:19<00:08 94%|█████████▍| 7184/7618 periods | 02:19<00:08 94%|█████████▍| 7190/7618 periods | 02:19<00:08 94%|█████████▍| 7196/7618 periods | 02:20<00:08 95%|█████████▍| 7202/7618 periods | 02:20<00:08 95%|█████████▍| 7208/7618 periods | 02:20<00:07 95%|█████████▍| 7214/7618 periods | 02:20<00:07 95%|█████████▍| 7220/7618 periods | 02:20<00:07 95%|█████████▍| 7226/7618 periods | 02:20<00:07 95%|█████████▍| 7232/7618 periods | 02:20<00:07 95%|█████████▌| 7238/7618 periods | 02:20<00:07 95%|█████████▌| 7244/7618 periods | 02:21<00:07 95%|█████████▌| 7250/7618 periods | 02:21<00:07 95%|█████████▌| 7256/7618 periods | 02:21<00:07 95%|█████████▌| 7262/7618 periods | 02:21<00:06 95%|█████████▌| 7268/7618 periods | 02:21<00:06 95%|█████████▌| 7274/7618 periods | 02:21<00:06 96%|█████████▌| 7280/7618 periods | 02:21<00:06 96%|█████████▌| 7286/7618 periods | 02:21<00:06 96%|█████████▌| 7292/7618 periods | 02:21<00:06 96%|█████████▌| 7298/7618 periods | 02:22<00:06 96%|█████████▌| 7304/7618 periods | 02:22<00:06 96%|█████████▌| 7310/7618 periods | 02:22<00:05 96%|█████████▌| 7316/7618 periods | 02:22<00:05 96%|█████████▌| 7322/7618 periods | 02:22<00:05 96%|█████████▌| 7328/7618 periods | 02:22<00:05 96%|█████████▋| 7334/7618 periods | 02:22<00:05 96%|█████████▋| 7340/7618 periods | 02:22<00:05 96%|█████████▋| 7346/7618 periods | 02:23<00:05 97%|█████████▋| 7352/7618 periods | 02:23<00:05 97%|█████████▋| 7358/7618 periods | 02:23<00:05 97%|█████████▋| 7364/7618 periods | 02:23<00:04 97%|█████████▋| 7370/7618 periods | 02:23<00:04 97%|█████████▋| 7376/7618 periods | 02:23<00:04 97%|█████████▋| 7382/7618 periods | 02:23<00:04 97%|█████████▋| 7388/7618 periods | 02:23<00:04 97%|█████████▋| 7394/7618 periods | 02:23<00:04 97%|█████████▋| 7400/7618 periods | 02:24<00:04 97%|█████████▋| 7406/7618 periods | 02:24<00:04 97%|█████████▋| 7412/7618 periods | 02:24<00:04 97%|█████████▋| 7418/7618 periods | 02:24<00:03 97%|█████████▋| 7424/7618 periods | 02:24<00:03 98%|█████████▊| 7430/7618 periods | 02:24<00:03 98%|█████████▊| 7436/7618 periods | 02:24<00:03 98%|█████████▊| 7442/7618 periods | 02:24<00:03 98%|█████████▊| 7448/7618 periods | 02:25<00:03 98%|█████████▊| 7454/7618 periods | 02:25<00:03 98%|█████████▊| 7460/7618 periods | 02:25<00:03 98%|█████████▊| 7466/7618 periods | 02:25<00:02 98%|█████████▊| 7472/7618 periods | 02:25<00:02 98%|█████████▊| 7478/7618 periods | 02:25<00:02 98%|█████████▊| 7484/7618 periods | 02:25<00:02 98%|█████████▊| 7490/7618 periods | 02:25<00:02 98%|█████████▊| 7496/7618 periods | 02:25<00:02 98%|█████████▊| 7502/7618 periods | 02:26<00:02 99%|█████████▊| 7508/7618 periods | 02:26<00:02 99%|█████████▊| 7514/7618 periods | 02:26<00:02 99%|█████████▊| 7520/7618 periods | 02:26<00:01 99%|█████████▉| 7526/7618 periods | 02:26<00:01 99%|█████████▉| 7532/7618 periods | 02:26<00:01 99%|█████████▉| 7538/7618 periods | 02:26<00:01 99%|█████████▉| 7544/7618 periods | 02:26<00:01 99%|█████████▉| 7550/7618 periods | 02:27<00:01 99%|█████████▉| 7556/7618 periods | 02:27<00:01 99%|█████████▉| 7562/7618 periods | 02:27<00:01 99%|█████████▉| 7568/7618 periods | 02:27<00:00 99%|█████████▉| 7574/7618 periods | 02:27<00:00100%|█████████▉| 7580/7618 periods | 02:27<00:00100%|█████████▉| 7586/7618 periods | 02:27<00:00100%|█████████▉| 7592/7618 periods | 02:27<00:00100%|█████████▉| 7598/7618 periods | 02:27<00:00100%|█████████▉| 7604/7618 periods | 02:28<00:00100%|█████████▉| 7610/7618 periods | 02:28<00:00100%|█████████▉| 7616/7618 periods | 02:28<00:00100%|██████████| 7618/7618 periods | 02:28<00:00
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/transitleastsquares/main.py:389: UserWarning: 599 of 954 transits without data. The true period may be twice the given period.
+  warnings.warn(
+2026-12-10 16:38:56.419 | INFO     | quicklook.tql:run_epoch_check:1759 - Epoch check (TFOP ephem): 350 covered transit(s), stacked dip SNR=675.9 (random-phase 95th pct 28.4) -> DETECTED
+2026-12-10 16:38:56.994 | INFO     | quicklook.tql:_stellar_prior_kwargs:2009 - Using ExoFOP stellar priors for the TDV a/Rs prior: {'R_star': 1.8, 'R_star_min': 1.7, 'R_star_max': 1.9, 'M_star': 1.4, 'M_star_min': 1.2, 'M_star_max': 1.7}
+2026-12-10 16:40:19.340 | WARNING  | quicklook.tdv_pipeline:_warn_if_transits_look_misplaced:222 - TDV search: mid-times off the ephemeris. If the planet has transit timing variations, rerun with --ttv-search on the same ephemeris.
+2026-12-10 16:40:19.340 | INFO     | quicklook.tdv_pipeline:_log_tdv_results:320 - TDV search: 43 sector(s) fitted over 7.33 yr, db/dt=0.0001±0.0004/yr (0.3 sigma, dBIC=-3.6) -> no significant trend (0.3 sigma, dBIC=-3.6) [flags: contamination_varies, t0_offset]
+2026-12-10 16:40:19.340 | INFO     | quicklook.tql:plot_tql:2915 - Creating panels...
+2026-12-10 16:40:19.399 | INFO     | quicklook.tql:plot_tql:2919 - Plotting raw light curve...
+2026-12-10 16:40:19.817 | INFO     | quicklook.tql:plot_tql:2932 - Running Lomb-Scargle periodogram...
+2026-12-10 16:40:20.424 | INFO     | quicklook.tql:init_gls:2035 - Estimating rotation period using Generalized Lomb-Scargle (GLS) periodogram...
+2026-12-10 16:40:51.250 | INFO     | quicklook.tql:plot_tql:2982 - Appending TLS results...
+2026-12-10 16:40:51.251 | INFO     | quicklook.tql:get_planet_params:1506 - Querying ephemeris for TIC38846515:
+2026-12-10 16:40:51.254 | INFO     | quicklook.tql:plot_tql:2986 - Plotting phase-folded light curve...
+2026-12-10 16:40:54.145 | INFO     | quicklook.tql:plot_tql:3042 - Plotting TLS periodogram...
+2026-12-10 16:40:54.148 | INFO     | quicklook.tql:plot_tql:3053 - Plotting flattened light curve...
+2026-12-10 16:40:54.549 | INFO     | quicklook.tql:plot_tql:3058 - Plotting TPF...
+2026-12-10 16:41:12.252 | INFO     | quicklook.tql:get_tpf:1409 - All available TPFs:
+       author         mission  t_exptime
+0        SPOC  TESS Sector 01      120.0
+1        SPOC  TESS Sector 02      120.0
+2        SPOC  TESS Sector 03      120.0
+3        SPOC  TESS Sector 04      120.0
+4        SPOC  TESS Sector 05      120.0
+5        SPOC  TESS Sector 06      120.0
+6        SPOC  TESS Sector 07      120.0
+7        SPOC  TESS Sector 08      120.0
+8        SPOC  TESS Sector 09      120.0
+9        SPOC  TESS Sector 10      120.0
+10       SPOC  TESS Sector 11      120.0
+11       SPOC  TESS Sector 12      120.0
+12       SPOC  TESS Sector 13      120.0
+13       SPOC  TESS Sector 27       20.0
+14       SPOC  TESS Sector 28       20.0
+15       SPOC  TESS Sector 29       20.0
+16       SPOC  TESS Sector 30       20.0
+17       SPOC  TESS Sector 31       20.0
+18       SPOC  TESS Sector 32       20.0
+19       SPOC  TESS Sector 33       20.0
+20       SPOC  TESS Sector 27      120.0
+21       SPOC  TESS Sector 28      120.0
+22       SPOC  TESS Sector 29      120.0
+23       SPOC  TESS Sector 30      120.0
+24       SPOC  TESS Sector 31      120.0
+25       SPOC  TESS Sector 32      120.0
+26       SPOC  TESS Sector 33      120.0
+27       SPOC  TESS Sector 34       20.0
+28       SPOC  TESS Sector 35       20.0
+29       SPOC  TESS Sector 36       20.0
+30       SPOC  TESS Sector 37       20.0
+31       SPOC  TESS Sector 38       20.0
+32       SPOC  TESS Sector 39       20.0
+33       SPOC  TESS Sector 34      120.0
+34       SPOC  TESS Sector 35      120.0
+35       SPOC  TESS Sector 36      120.0
+36       SPOC  TESS Sector 37      120.0
+37       SPOC  TESS Sector 38      120.0
+38       SPOC  TESS Sector 39      120.0
+39       SPOC  TESS Sector 61       20.0
+40       SPOC  TESS Sector 62       20.0
+41       SPOC  TESS Sector 63       20.0
+42       SPOC  TESS Sector 64       20.0
+43       SPOC  TESS Sector 65       20.0
+44       SPOC  TESS Sector 67       20.0
+45       SPOC  TESS Sector 68       20.0
+46       SPOC  TESS Sector 69       20.0
+47       SPOC  TESS Sector 61      120.0
+48       SPOC  TESS Sector 62      120.0
+49       SPOC  TESS Sector 63      120.0
+50       SPOC  TESS Sector 64      120.0
+51       SPOC  TESS Sector 65      120.0
+52       SPOC  TESS Sector 67      120.0
+53       SPOC  TESS Sector 68      120.0
+54       SPOC  TESS Sector 69      120.0
+55       SPOC  TESS Sector 87      120.0
+56       SPOC  TESS Sector 97       20.0
+57       SPOC  TESS Sector 98       20.0
+58       SPOC  TESS Sector 88      120.0
+59       SPOC  TESS Sector 89      120.0
+60       SPOC  TESS Sector 90      120.0
+61       SPOC  TESS Sector 94      120.0
+62       SPOC  TESS Sector 95      120.0
+63       SPOC  TESS Sector 96      120.0
+64       SPOC  TESS Sector 97      120.0
+65       SPOC  TESS Sector 98      120.0
+66  TESS-SPOC  TESS Sector 01     1800.0
+67  TESS-SPOC  TESS Sector 02     1800.0
+68  TESS-SPOC  TESS Sector 03     1800.0
+69  TESS-SPOC  TESS Sector 04     1800.0
+70  TESS-SPOC  TESS Sector 05     1800.0
+71  TESS-SPOC  TESS Sector 06     1800.0
+72  TESS-SPOC  TESS Sector 07     1800.0
+73  TESS-SPOC  TESS Sector 08     1800.0
+74  TESS-SPOC  TESS Sector 09     1800.0
+75  TESS-SPOC  TESS Sector 10     1800.0
+76  TESS-SPOC  TESS Sector 11     1800.0
+77  TESS-SPOC  TESS Sector 12     1800.0
+78  TESS-SPOC  TESS Sector 13     1800.0
+79  TESS-SPOC  TESS Sector 27      600.0
+80  TESS-SPOC  TESS Sector 28      600.0
+81  TESS-SPOC  TESS Sector 29      600.0
+82  TESS-SPOC  TESS Sector 30      600.0
+83  TESS-SPOC  TESS Sector 31      600.0
+84  TESS-SPOC  TESS Sector 32      600.0
+85  TESS-SPOC  TESS Sector 33      600.0
+86  TESS-SPOC  TESS Sector 34      600.0
+87  TESS-SPOC  TESS Sector 35      600.0
+88  TESS-SPOC  TESS Sector 36      600.0
+89  TESS-SPOC  TESS Sector 37      600.0
+90  TESS-SPOC  TESS Sector 38      600.0
+91  TESS-SPOC  TESS Sector 39      600.0
+92  TESS-SPOC  TESS Sector 61      200.0
+93  TESS-SPOC  TESS Sector 62      200.0
+94  TESS-SPOC  TESS Sector 63      200.0
+95  TESS-SPOC  TESS Sector 64      200.0
+96  TESS-SPOC  TESS Sector 65      200.0
+97  TESS-SPOC  TESS Sector 67      200.0
+98  TESS-SPOC  TESS Sector 68      200.0
+99  TESS-SPOC  TESS Sector 69      200.0
+2026-12-10 16:41:12.261 | INFO     | quicklook.tql:get_tpf:1416 - Using SPOC TPF...
+2026-12-10 16:41:20.361 | INFO     | quicklook.tql:get_tpf:1426 - Downloading TPF...
+Warning: 26% (64867/247996) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+2026-12-10 16:41:23.598 | INFO     | quicklook.tql:get_tpf:1438 - Downloaded SPOC (exp=20.0 s) TPF in sector 98.
+2026-12-10 16:41:25.393 | INFO     | quicklook.tql:plot_tql:3091 - Querying DSS data...
+2026-12-10 16:41:25.798 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:958 - Plotting nearby Gaia sources on survey image.
+2026-12-10 16:41:26.269 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:984 - Querying dss1 (2.18 arcmin x 2.18 arcmin) archival image...
+2026-12-10 16:41:26.550 | INFO     | quicklook.tql:plot_tql:3141 - Plotting odd-even transit...
+2026-12-10 16:41:27.833 | INFO     | quicklook.tql:plot_tql:3153 - Plotting secondary eclipse...
+WARNING: TimeDeltaMissingUnitWarning: Numerical value without unit or explicit format passed to TimeDelta, assuming days [astropy.time.core]
+2026-12-10 16:41:33.094 | INFO     | quicklook.tql:plot_tql:3166 - Creating summary panel...
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2605: RuntimeWarning: invalid value encountered in do_format (vectorized)
+  outputs = ufunc(*inputs)
+2026-12-10 16:42:07.121 | INFO     | quicklook.tql:plot_tql:3190 - Saved: benchmarks/precession_nexsci/rerun_notch_gp/WASP-100_b/TIC38846515_sall_pdcsap_sc.png
+2026-12-10 16:42:08.446 | INFO     | quicklook.tdv_pipeline:_save_tdv_figure:339 - Saved: benchmarks/precession_nexsci/rerun_notch_gp/WASP-100_b/TIC38846515_sall_pdcsap_sc_tdv.png
+2026-12-10 16:42:08.947 | INFO     | quicklook.tql:plot_tql:3200 - Saved: benchmarks/precession_nexsci/rerun_notch_gp/WASP-100_b/TIC38846515_sall_pdcsap_sc_tls.h5
+2026-12-10 16:42:08.948 | INFO     | quicklook.tql:plot_tql:3209 - #----------Runtime: 2765.91 s----------#
+
+Generalized LS - statistical output
+-----------------------------------
+Number of input points:      22742
+Weighted mean of dataset:   1.000088
+Weighted rms of dataset:    0.000341
+Time base:                  2718.775193
+Number of frequency points:  27187
+
+Maximum power p [ZK]: 0.013674
+RMS of residuals:     0.000339
+  Mean weighted internal error:  0.000219
+Best sine frequency:  0.140512 +/- 0.000031
+Best sine period:     7.116832 +/- 0.001564
+Amplitude:            0.000056 +/- 0.000003
+-----------------------------------
