@@ -1,0 +1,9 @@
+target,method,windows,common_cadences,slope_min_yr,error_min_yr,geometry_flag,reason
+Kepler-46 b,biweight,27,1212,4.0269866969995824,1.9853139938250766,False,"no significant trend (2.3 sigma, dBIC=2.5)"
+Kepler-46 b,gp,27,1212,6.682940809899759,3.1388961658334007,False,"no significant trend (1.2 sigma, dBIC=-0.6)"
+KOI-13 b,biweight,54,1885,0.4351739814832792,0.10851498570780274,False,trend at 3.1 sigma but flagged: b_at_boundary
+KOI-13 b,gp,54,1885,0.3643718253824377,0.49254840819327117,False,"no significant trend (0.5 sigma, dBIC=-2.7)"
+Kepler-108 c,biweight,5,796,nan,nan,False,"needs >= 2 usable sectors with transits; excluded: S3 no_transit, S7 no_transit, S9 no_transit, S13 no_transit, S15 no_transit"
+Kepler-108 c,gp,5,796,nan,nan,False,"needs >= 2 usable sectors with transits; excluded: S3 no_transit, S7 no_transit, S13 no_transit, S15 no_transit"
+TOI-1518 b,biweight,15,7776,3.48258134138063,0.28251156693246343,True,b drifts at 11.9 sigma (dBIC=246.1)
+TOI-1518 b,notch,15,7776,3.7615512962506137,0.9416778882468219,True,b drifts at 5.0 sigma (dBIC=23.1)
