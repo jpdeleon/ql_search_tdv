@@ -38,6 +38,16 @@ def outcome(control, target, root):
     row["stage"] = calls[-1] if calls else "startup"
     paths = list(folder.glob("*_tls.h5"))
     if exit_code or len(paths) != 1:
+        fits = re.findall(r"_log_tdv_results[^\n]*? - TDV search: (.+)", log)
+        periods = re.findall(r"TTV search \(tls\):[^\n]*? P=([0-9.]+) d", log)
+        if periods:
+            row["logged_tls_period_d"] = float(periods[-1])
+        if fits:
+            return dict(
+                row,
+                status="fit logged; native bundle incomplete",
+                logged_tdv_result=fits[-1],
+            )
         return dict(row, status="failed or incomplete output; see run.log")
     with h5py.File(paths[0]) as h:
         d = json.loads(h.attrs["_scalar_data"])

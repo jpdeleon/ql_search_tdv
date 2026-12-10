@@ -70,3 +70,24 @@ def test_startup_failure_preserves_existing_product(tmp_path):
     assert png.exists() and not removed
     assert row["status"] == "run failed or incomplete"
     assert "missing dependency" in (tmp_path / "summary.md").read_text()
+
+
+def test_completed_fit_with_killed_plot_is_not_recovery(tmp_path):
+    t = {"target": "test b"}
+    f = tmp_path / "test_b"
+    f.mkdir()
+    (f / "exit.txt").write_text("137\n")
+    (f / "run.log").write_text(
+        "quicklook.ttv_pipeline:_log_ttv_results:1 - TTV search (tls): 2 transit(s) fitted, P=17.25039 d, TTVs detected\n"
+        "quicklook.tdv_pipeline:_log_tdv_results:2 - TDV search: 35 sector(s) fitted -> no significant trend\n"
+        "quicklook.tql:init_gls:3 - Estimating rotation period\n"
+    )
+    r = outcome({"signal": "test b", "sign_t14": "1"}, t, tmp_path)
+    assert (r["exit"], r["stage"], r["logged_tls_period_d"]) == (
+        137,
+        "init_gls",
+        17.25039,
+    )
+    assert r["status"] == "fit logged; native bundle incomplete"
+    assert "35 sector(s)" in r["logged_tdv_result"]
+    assert "slope_min_yr" not in r

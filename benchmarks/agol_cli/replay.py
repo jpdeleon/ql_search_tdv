@@ -65,9 +65,15 @@ def main():
         if row["timing"] == "yes":
             command.append("--ttv-search")
         (dest / "command.txt").write_text(shlex.join(command) + "\n")
+        # Keep the supervisor outside the fit's memory-limited scope so it can
+        # record a failed child and continue finalizing the batch.
+        limits = Path(__file__).resolve().parents[2] / "scripts/limits.sh"
         with (dest / "run.log").open("w") as log:
-            result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT)
-        (dest / "exit.txt").write_text(f"{result.returncode}\n")
+            result = subprocess.run(
+                [str(limits), "1", *command], stdout=log, stderr=subprocess.STDOUT
+            )
+        code = result.returncode if result.returncode >= 0 else 128 - result.returncode
+        (dest / "exit.txt").write_text(f"{code}\n")
     write_audit(args.output)
     summarize = Path(__file__).resolve().parents[1] / "summarize_quicklook.py"
     subprocess.run(

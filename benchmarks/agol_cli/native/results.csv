@@ -1,6 +1,6 @@
 target,method,exptime_s,status,result,duration_slope_min_yr,impact_parameter_slope_per_yr,flags,error,missing_products
 TOI-1355_b,biweight,120,candidate,b drifts at 16.9 sigma (dBIC=284.3),-5.325 ± 0.2962,0.01481 ± 0.0008756,"grazing_degeneracy,contamination_varies",,
 TOI-1518_b,biweight,120,candidate,b drifts at 17.4 sigma (dBIC=985.9),3.312 ± 0.1386,-0.01313 ± 0.0007536,nonlinear,,
-TOI-216.02,biweight,120,running,Timing diagnostics completed; native TDV bundle pending,,,,,
+TOI-216.02,biweight,120,run failed or incomplete,"35 sector(s) fitted over 7.08 yr, db/dt=0.0279±0.0127/yr (2.2 sigma, dBIC=48.5) -> no significant trend (2.2 sigma, dBIC=48.5); excluded: S5 no_transit, S33 no_transit, S34 no_transit, S62 no_transit, S67 no_transit, S90 no_transit, S94 no_transit, S98 no_transit [flags: excluded_sectors, grazing_degeneracy, b_at_boundary, contamination_varies, t0_offset, low_b, nonlinear]",,,,,
 TOI-2535_b,biweight,120,candidate,b drifts at 5.1 sigma (dBIC=25.2); excluded: S101 no_transit,-25.32 ± 3.527,0.1326 ± 0.02605,"excluded_sectors,t0_offset",,
 WASP-33_b,biweight,120,TDV diagnostic,trend at 3.2 sigma but flagged: b_at_boundary,-0.4256 ± 0.0892,0.03038 ± 0.009482,"b_at_boundary,low_b,depth_change",,
