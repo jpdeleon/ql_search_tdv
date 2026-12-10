@@ -1,0 +1,1 @@
+/mnt_ut2/raid_ut2/home/jerome/github/research/project/quicklook/.venv/bin/quicklook run --name TIC190496853 --sector all --exptime 120 --period-limits 4.42852 4.89468 --tdv-search --tdv-mode planet --flatten-method notch --cores 1 --verbose --save --outdir benchmarks/precession_nexsci/rerun_notch_gp/TOI-615_b

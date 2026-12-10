@@ -1,0 +1,83 @@
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-11-25 10:43:03.716 | INFO     | quicklook.tql:__init__:375 - Generating quicklook for TIC157910432...
+2026-11-25 10:43:07.165 | INFO     | quicklook.tql:parse_exofop_info:574 - Catalog names:
+	TIC 157910432
+	2MASS J15024486-0301530
+	Gaia DR2 6339097679918871168
+	Gaia DR3 6339097679918871168
+	HD 133112
+	HIP 73608
+	TYC 5004-00900-1
+	UCAC4 435-060899
+	WASP-189
+	WISE J150244.84-030153.1
+2026-11-25 10:43:07.188 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC157910432:
+2026-11-25 10:43:07.190 | INFO     | quicklook.tql:get_toi_ephem:1399 - Parameters for WASP-189 b:
+2026-11-25 10:43:07.190 | INFO     | quicklook.tql:get_toi_ephem:1415 - epoch: 2458926.541696, 0.1 d
+2026-11-25 10:43:07.190 | INFO     | quicklook.tql:get_toi_ephem:1415 - per: 2.724033, 0.1 d
+2026-11-25 10:43:07.190 | INFO     | quicklook.tql:get_toi_ephem:1415 - dur: 4.3336, 0.0054 hr
+2026-11-25 10:43:08.218 | WARNING  | quicklook.tql:query_simbad:728 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+2026-11-25 10:43:43.649 | INFO     | quicklook.tql:get_lc:825 - All available lightcurves:
+      author         mission  t_exptime
+0       SPOC  TESS Sector 51      120.0
+1  TESS-SPOC  TESS Sector 51      600.0
+2        QLP  TESS Sector 51      600.0
+3       TARS  TESS Sector 51      600.0
+2026-11-25 10:43:43.650 | INFO     | quicklook.tql:get_lc:834 - Available sectors: [51]
+2026-11-25 10:43:43.734 | INFO     | quicklook.tql:get_lc:906 - Filtered lightcurves based on query ({'author': 'spoc', 'exptime': 120, 'sector': None}):
+  author         mission  t_exptime
+0   SPOC  TESS Sector 51      120.0
+2026-11-25 10:43:43.735 | INFO     | quicklook.tql:get_lc:911 - Downloading all spoc lcs...
+The Gaia ESA Archive will be down as of 25 November 12:00 CET for preparation of the Gaia DR4 release on 2 December 12:00 CET. In case of questions or feedback, please consult the Gaia helpdesk at https://www.cosmos.esa.int/web/gaia/gaia-helpdesk.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/cli/app.py:631 in run                             │
+│                                                                              │
+│   628 │   │   │   raise typer.Exit(1)                                        │
+│   629 │   │   raise typer.Exit()                                             │
+│   630 │                                                                      │
+│ ❱ 631 │   ql = TessQuickLook(                                                │
+│   632 │   │   target_name=target_name, sector=sector_arg,                    │
+│       pipeline=pipeline_lower, **ql_kwargs                                   │
+│   633 │   )                                                                  │
+│   634 │   _ = ql.plot_tql()                                                  │
+│                                                                              │
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/tql.py:407 in __init__                            │
+│                                                                              │
+│    404 │   │   # False skips the TESS TPF/Gaia/DSS neighbor panel (e.g.      │
+│        non-TESS light curves).                                               │
+│    405 │   │   self.neighbor_check = neighbor_check                          │
+│    406 │   │   self._check_cancel("before light-curve download")             │
+│ ❱  407 │   │   self.raw_lc = self.get_lc(                                    │
+│    408 │   │   │   author=pipeline,                                          │
+│    409 │   │   │   sector=sector,                                            │
+│    410 │   │   │   exptime=self.exptime,  # cadence=cadence                  │
+│                                                                              │
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/tql.py:914 in get_lc                              │
+│                                                                              │
+│    911 │   │   │   │   logger.info(msg)                                      │
+│    912 │   │   │   filtered_sectors = self.get_unique_sectors(search_result) │
+│    913 │   │   │   if len(filtered_sectors) <= 1:                            │
+│ ❱  914 │   │   │   │   raise NoDataError(f"Only {len(filtered_sectors)}      │
+│        sector is available.")                                                │
+│    915 │   │   │   lc = self._download_with_retry(                           │
+│    916 │   │   │   │   lambda: self._stitch_masked(search_result,            │
+│        kwargs["author"])                                                     │
+│    917 │   │   │   )                                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+NoDataError: Only 1 sector is available.

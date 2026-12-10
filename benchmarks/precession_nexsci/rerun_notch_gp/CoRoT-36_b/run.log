@@ -1,0 +1,67 @@
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-12-10 15:25:09.051 | INFO     | quicklook.tql:__init__:490 - Generating quicklook for TIC405004589...
+2026-12-10 15:25:13.219 | INFO     | quicklook.tql:parse_exofop_info:714 - Catalog names:
+	TIC 405004589
+	2MASS J18310024+0711001
+	APASS 39434047
+	CoRoT-36
+	CoRoTID 652345526
+	Gaia DR2 4477340334766250496
+	Gaia DR3 4477340334766250496
+	UCAC4 486-084674
+	WISE J183100.24+071100.1
+2026-12-10 15:25:13.254 | INFO     | quicklook.tql:get_planet_params:1506 - Querying ephemeris for TIC405004589:
+2026-12-10 15:25:13.256 | INFO     | quicklook.tql:get_toi_ephem:1548 - Parameters for CoRoT-36 b:
+2026-12-10 15:25:13.257 | INFO     | quicklook.tql:get_toi_ephem:1564 - epoch: 2455662.52236, 0.1 d
+2026-12-10 15:25:13.257 | INFO     | quicklook.tql:get_toi_ephem:1564 - per: 5.616531, 2.3e-05 d
+2026-12-10 15:25:13.257 | INFO     | quicklook.tql:get_toi_ephem:1564 - dur: 4.98, 0.07 hr
+2026-12-10 15:25:14.280 | WARNING  | quicklook.tql:query_simbad:875 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/cli/app.py │
+│ :819 in run                                                                  │
+│                                                                              │
+│    816 │   │   │   raise typer.Exit(1)                                       │
+│    817 │   │   raise typer.Exit()                                            │
+│    818 │                                                                     │
+│ ❱  819 │   ql = TessQuickLook(                                               │
+│    820 │   │   target_name=target_name, sector=sector_arg,                   │
+│        pipeline=pipeline_lower, **ql_kwargs                                  │
+│    821 │   )                                                                 │
+│    822 │   _ = ql.plot_tql()                                                 │
+│                                                                              │
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/tql.py:523 │
+│ in __init__                                                                  │
+│                                                                              │
+│    520 │   │   # False skips the TESS TPF/Gaia/DSS neighbor panel (e.g.      │
+│        non-TESS light curves).                                               │
+│    521 │   │   self.neighbor_check = neighbor_check                          │
+│    522 │   │   self._check_cancel("before light-curve download")             │
+│ ❱  523 │   │   self.raw_lc = self.get_lc(                                    │
+│    524 │   │   │   author=pipeline,                                          │
+│    525 │   │   │   sector=sector,                                            │
+│    526 │   │   │   exptime=self.exptime,  # cadence=cadence                  │
+│                                                                              │
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/tql.py:964 │
+│ in get_lc                                                                    │
+│                                                                              │
+│    961 │   │   if len(search_result_all_lcs) == 0:                           │
+│    962 │   │   │   if kwargs.get("author", "").upper() == "TGLC":            │
+│    963 │   │   │   │   return                                                │
+│        self._get_tglc_lc_fallback(kwargs.get("sector"))                      │
+│ ❱  964 │   │   │   raise NoDataError(err_msg)                                │
+│    965 │   │                                                                 │
+│    966 │   │   # Extract all available sectors                               │
+│    967 │   │   self.all_sectors =                                            │
+│        self.get_unique_sectors(search_result_all_lcs)                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+NoDataError: Search using 'TIC405004589' did not yield any lightcurve results.

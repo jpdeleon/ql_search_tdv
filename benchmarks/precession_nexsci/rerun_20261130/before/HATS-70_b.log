@@ -1,0 +1,296 @@
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-11-25 10:53:52.925 | INFO     | quicklook.tql:__init__:375 - Generating quicklook for TIC98545929...
+2026-11-25 10:53:56.816 | INFO     | quicklook.tql:parse_exofop_info:574 - Catalog names:
+	TIC 98545929
+	2MASS J07162509-3114397
+	APASS 15357844
+	Gaia DR2 5605119586158973440
+	Gaia DR3 5605119586158973440
+	HATS-70
+	TOI-1916
+	TYC 7103-00114-1
+	TYC 7103-114-1
+	UCAC4 294-018925
+	WISE J071625.08-311439.8
+2026-11-25 10:53:56.848 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC98545929:
+2026-11-25 10:53:56.850 | INFO     | quicklook.tql:get_toi_ephem:1399 - Parameters for TIC 98545929.01:
+2026-11-25 10:53:56.851 | INFO     | quicklook.tql:get_toi_ephem:1415 - epoch: 2459251.405758, 0.0016225 d
+2026-11-25 10:53:56.851 | INFO     | quicklook.tql:get_toi_ephem:1415 - per: 1.88823101642076, 5.473485e-06 d
+2026-11-25 10:53:56.851 | INFO     | quicklook.tql:get_toi_ephem:1415 - dur: 3.66938935313672, 0.120839 hr
+2026-11-25 10:53:57.882 | WARNING  | quicklook.tql:query_simbad:728 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+2026-11-25 10:54:25.124 | INFO     | quicklook.tql:get_lc:825 - All available lightcurves:
+               author          mission  t_exptime
+0                SPOC   TESS Sector 33       20.0
+1                SPOC   TESS Sector 33      120.0
+2                SPOC   TESS Sector 34       20.0
+3                SPOC   TESS Sector 34      120.0
+4                SPOC   TESS Sector 61      120.0
+5                SPOC   TESS Sector 87      120.0
+6                SPOC   TESS Sector 88      120.0
+7                SPOC  TESS Sector 108       20.0
+8                SPOC  TESS Sector 108      120.0
+9           TESS-SPOC   TESS Sector 33      600.0
+10          TESS-SPOC   TESS Sector 34      600.0
+11          TESS-SPOC   TESS Sector 61      200.0
+12                QLP   TESS Sector 07     1800.0
+13                QLP   TESS Sector 33      600.0
+14                QLP   TESS Sector 34      600.0
+15                QLP   TESS Sector 61      200.0
+16                QLP   TESS Sector 87      200.0
+17                QLP   TESS Sector 88      200.0
+18              CDIPS   TESS Sector 33     1800.0
+19              CDIPS   TESS Sector 34     1800.0
+20  GSFC-ELEANOR-LITE   TESS Sector 07     1800.0
+21                T16   TESS Sector 07     1800.0
+22               TGLC   TESS Sector 07     1800.0
+2026-11-25 10:54:25.143 | INFO     | quicklook.tql:get_lc:834 - Available sectors: [7, 33, 34, 61, 87, 88, 108]
+2026-11-25 10:54:25.256 | INFO     | quicklook.tql:get_lc:906 - Filtered lightcurves based on query ({'author': 'spoc', 'exptime': 120, 'sector': None}):
+  author          mission  t_exptime
+0   SPOC   TESS Sector 33      120.0
+1   SPOC   TESS Sector 34      120.0
+2   SPOC   TESS Sector 61      120.0
+3   SPOC   TESS Sector 87      120.0
+4   SPOC   TESS Sector 88      120.0
+5   SPOC  TESS Sector 108      120.0
+2026-11-25 10:54:25.256 | INFO     | quicklook.tql:get_lc:911 - Downloading all spoc lcs...
+Warning: 23% (4322/18918) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 29% (5279/18475) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+2026-11-25 10:54:40.547 | INFO     | quicklook.tql:get_lc:930 - Downloaded all spoc (exp=120 s) lcs in sectors 33, 34, 61, 87, 88, 108.
+2026-11-25 10:54:40.563 | INFO     | quicklook.tql:get_lc:989 - Applying sigma clip on raw lc with 
+2026-11-25 10:54:40.563 | INFO     | quicklook.tql:get_lc:990 - (lower,upper)=(10.0, 5.0)...
+2026-11-25 10:54:40.898 | INFO     | quicklook.tql:flatten_raw_lc:1868 - Using biweight method to flatten raw lc.
+2026-11-25 10:54:45.422 | INFO     | quicklook.tql:_tls_power_kwargs:1508 - use_priors=False: TLS will use Sun-like defaults (R_star=1, M_star=1)
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/gputls/core.py:8: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+2026-11-25 10:54:46.702 | INFO     | quicklook.tql:run_tls:1462 - Running GTLS on GPU
+The Gaia ESA Archive will be down as of 25 November 12:00 CET for preparation of the Gaia DR4 release on 2 December 12:00 CET. In case of questions or feedback, please consult the Gaia helpdesk at https://www.cosmos.esa.int/web/gaia/gaia-helpdesk.
+GPU Transit Least Squares GTLS 0.5.1 (Jan-2026)
+Searching 94458 data points, 6802 periods from 1.794 to 1.983 days
+  0%|          | 0/324 [00:00<?, ?it/s]  0%|          | 1/324 [00:00<02:10,  2.47it/s]  2%|▏         | 6/324 [00:00<00:25, 12.67it/s]  2%|▏         | 8/324 [00:00<00:22, 14.34it/s]  3%|▎         | 10/324 [00:00<00:20, 15.69it/s]  4%|▍         | 13/324 [00:00<00:17, 17.45it/s]  5%|▍         | 15/324 [00:01<00:18, 17.09it/s]  6%|▌         | 18/324 [00:01<00:18, 16.82it/s]  6%|▌         | 20/324 [00:01<00:17, 17.09it/s]  7%|▋         | 22/324 [00:01<00:19, 15.14it/s]  7%|▋         | 24/324 [00:01<00:21, 14.12it/s]  8%|▊         | 26/324 [00:01<00:19, 15.28it/s]  9%|▊         | 28/324 [00:01<00:20, 14.59it/s] 10%|▉         | 31/324 [00:02<00:19, 15.09it/s] 10%|█         | 33/324 [00:02<00:19, 14.84it/s] 11%|█         | 35/324 [00:02<00:20, 13.76it/s] 12%|█▏        | 38/324 [00:02<00:19, 14.65it/s] 12%|█▏        | 40/324 [00:02<00:19, 14.33it/s] 13%|█▎        | 42/324 [00:02<00:19, 14.15it/s] 14%|█▎        | 44/324 [00:03<00:19, 14.58it/s] 14%|█▍        | 46/324 [00:03<00:18, 15.41it/s] 15%|█▍        | 48/324 [00:03<00:18, 15.03it/s] 15%|█▌        | 50/324 [00:03<00:17, 16.04it/s] 16%|█▋        | 53/324 [00:03<00:14, 18.86it/s] 17%|█▋        | 55/324 [00:03<00:17, 15.46it/s] 18%|█▊        | 58/324 [00:03<00:14, 17.75it/s] 19%|█▉        | 61/324 [00:03<00:13, 20.15it/s] 20%|█▉        | 64/324 [00:04<00:11, 22.30it/s] 21%|██        | 68/324 [00:04<00:09, 25.92it/s] 22%|██▏       | 71/324 [00:04<00:10, 23.98it/s] 23%|██▎       | 74/324 [00:04<00:09, 25.02it/s] 24%|██▍       | 77/324 [00:04<00:10, 23.90it/s] 25%|██▌       | 81/324 [00:04<00:09, 26.29it/s] 26%|██▌       | 84/324 [00:04<00:09, 25.50it/s] 27%|██▋       | 88/324 [00:04<00:08, 28.22it/s] 28%|██▊       | 91/324 [00:05<00:09, 25.81it/s] 29%|██▉       | 95/324 [00:05<00:08, 27.74it/s] 31%|███       | 99/324 [00:05<00:07, 30.04it/s] 32%|███▏      | 103/324 [00:05<00:07, 29.73it/s] 33%|███▎      | 107/324 [00:05<00:08, 26.70it/s] 34%|███▍      | 110/324 [00:05<00:08, 26.35it/s] 35%|███▌      | 114/324 [00:05<00:07, 27.61it/s] 36%|███▋      | 118/324 [00:05<00:07, 28.47it/s] 37%|███▋      | 121/324 [00:06<00:08, 24.81it/s] 38%|███▊      | 124/324 [00:06<00:08, 24.16it/s] 39%|███▉      | 127/324 [00:06<00:07, 24.83it/s] 40%|████      | 131/324 [00:06<00:07, 26.44it/s] 41%|████▏     | 134/324 [00:06<00:07, 26.46it/s] 42%|████▏     | 137/324 [00:06<00:07, 26.27it/s] 43%|████▎     | 140/324 [00:06<00:06, 26.73it/s] 44%|████▍     | 144/324 [00:06<00:06, 28.90it/s] 46%|████▌     | 148/324 [00:07<00:05, 29.68it/s] 47%|████▋     | 151/324 [00:07<00:06, 26.08it/s] 48%|████▊     | 155/324 [00:07<00:06, 28.06it/s] 49%|████▉     | 159/324 [00:07<00:05, 28.87it/s] 50%|█████     | 162/324 [00:07<00:05, 27.80it/s] 51%|█████     | 165/324 [00:07<00:05, 27.99it/s] 52%|█████▏    | 168/324 [00:07<00:06, 25.56it/s] 53%|█████▎    | 171/324 [00:08<00:06, 23.61it/s] 54%|█████▎    | 174/324 [00:08<00:06, 23.36it/s] 55%|█████▍    | 178/324 [00:08<00:05, 25.88it/s] 56%|█████▌    | 182/324 [00:08<00:05, 27.56it/s] 57%|█████▋    | 186/324 [00:08<00:04, 30.31it/s] 59%|█████▊    | 190/324 [00:08<00:04, 31.76it/s] 60%|█████▉    | 194/324 [00:08<00:04, 30.14it/s] 61%|██████    | 198/324 [00:08<00:04, 29.32it/s] 63%|██████▎   | 203/324 [00:09<00:03, 32.31it/s] 64%|██████▍   | 207/324 [00:09<00:03, 33.05it/s] 65%|██████▌   | 211/324 [00:09<00:03, 33.42it/s] 66%|██████▋   | 215/324 [00:09<00:03, 34.43it/s] 68%|██████▊   | 219/324 [00:09<00:03, 34.38it/s] 69%|██████▉   | 223/324 [00:09<00:03, 33.65it/s] 70%|███████   | 227/324 [00:09<00:02, 33.31it/s] 71%|███████▏  | 231/324 [00:09<00:02, 31.81it/s] 73%|███████▎  | 235/324 [00:10<00:02, 33.36it/s] 74%|███████▍  | 239/324 [00:10<00:02, 33.52it/s] 75%|███████▌  | 243/324 [00:10<00:02, 28.41it/s] 76%|███████▌  | 246/324 [00:10<00:02, 28.24it/s] 77%|███████▋  | 250/324 [00:10<00:02, 30.82it/s] 78%|███████▊  | 254/324 [00:10<00:02, 32.55it/s] 80%|███████▉  | 258/324 [00:10<00:01, 33.93it/s] 81%|████████  | 262/324 [00:10<00:01, 34.58it/s] 82%|████████▏ | 266/324 [00:10<00:01, 34.11it/s] 83%|████████▎ | 270/324 [00:11<00:01, 33.86it/s] 85%|████████▍ | 274/324 [00:11<00:01, 32.89it/s] 86%|████████▌ | 278/324 [00:11<00:01, 33.26it/s] 87%|████████▋ | 282/324 [00:11<00:01, 33.97it/s] 88%|████████▊ | 286/324 [00:11<00:01, 33.68it/s] 90%|████████▉ | 290/324 [00:11<00:01, 33.90it/s] 91%|█████████ | 294/324 [00:11<00:00, 33.74it/s] 92%|█████████▏| 298/324 [00:11<00:00, 32.74it/s] 93%|█████████▎| 302/324 [00:12<00:00, 31.06it/s] 94%|█████████▍| 306/324 [00:12<00:00, 29.24it/s] 95%|█████████▌| 309/324 [00:12<00:00, 28.80it/s] 96%|█████████▋| 312/324 [00:12<00:00, 28.94it/s] 97%|█████████▋| 315/324 [00:12<00:00, 28.60it/s] 98%|█████████▊| 318/324 [00:12<00:00, 28.11it/s] 99%|█████████▉| 321/324 [00:12<00:00, 27.62it/s]100%|██████████| 324/324 [00:12<00:00, 26.08it/s]100%|██████████| 324/324 [00:22<00:00, 14.19it/s]
+2026-11-25 10:55:23.400 | INFO     | quicklook.tql:run_epoch_check:1581 - Epoch check (TFOP ephem): 71 covered transit(s), stacked dip SNR=59.2 (random-phase 95th pct 4.6) -> DETECTED
+2026-11-25 10:55:23.780 | INFO     | quicklook.tql:_stellar_prior_kwargs:1823 - Using ExoFOP stellar priors for the precession a/Rs prior: {'R_star': 2.1, 'R_star_min': 2.0, 'R_star_max': 2.2, 'M_star': 2.1, 'M_star_min': 1.8, 'M_star_max': 2.4}
+2026-11-25 10:57:16.950 | INFO     | quicklook.precession_pipeline:_log_precession_results:259 - Precession search: 6 sector(s) fitted over 5.72 yr, db/dt=0.0064±0.0174/yr (0.4 sigma, dBIC=-1.7) -> no significant trend (0.4 sigma, dBIC=-1.7) [flags: contamination_varies]
+2026-11-25 10:57:16.950 | INFO     | quicklook.tql:plot_tql:2725 - Creating panels...
+2026-11-25 10:57:17.034 | INFO     | quicklook.tql:plot_tql:2729 - Plotting raw light curve...
+2026-11-25 10:57:17.155 | INFO     | quicklook.tql:plot_tql:2744 - Running Lomb-Scargle periodogram...
+2026-11-25 10:57:17.215 | INFO     | quicklook.tql:init_gls:1849 - Estimating rotation period using Generalized Lomb-Scargle (GLS) periodogram...
+2026-11-25 10:57:31.003 | INFO     | quicklook.tql:plot_tql:2794 - Appending TLS results...
+2026-11-25 10:57:31.004 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC98545929:
+2026-11-25 10:57:31.005 | INFO     | quicklook.tql:plot_tql:2798 - Plotting phase-folded light curve...
+2026-11-25 10:57:31.336 | INFO     | quicklook.tql:plot_tql:2854 - Plotting TLS periodogram...
+2026-11-25 10:57:31.340 | INFO     | quicklook.tql:plot_tql:2865 - Plotting flattened light curve...
+2026-11-25 10:57:31.449 | INFO     | quicklook.tql:plot_tql:2870 - Plotting TPF...
+2026-11-25 10:57:32.840 | INFO     | quicklook.tql:get_tpf:1262 - All available TPFs:
+       author          mission  t_exptime
+0        SPOC   TESS Sector 33       20.0
+1        SPOC   TESS Sector 33      120.0
+2        SPOC   TESS Sector 34       20.0
+3        SPOC   TESS Sector 34      120.0
+4        SPOC   TESS Sector 61      120.0
+5        SPOC   TESS Sector 87      120.0
+6        SPOC   TESS Sector 88      120.0
+7        SPOC  TESS Sector 108       20.0
+8        SPOC  TESS Sector 108      120.0
+9   TESS-SPOC   TESS Sector 33      600.0
+10  TESS-SPOC   TESS Sector 34      600.0
+11  TESS-SPOC   TESS Sector 61      200.0
+2026-11-25 10:57:32.848 | INFO     | quicklook.tql:get_tpf:1269 - Using SPOC TPF...
+Generalized LS - statistical output
+-----------------------------------
+Number of input points:      88163
+Weighted mean of dataset:   1.000286
+Weighted rms of dataset:    0.004676
+Time base:                  2116.605723
+Number of frequency points:   1124
+
+Maximum power p [ZK]: 0.000263
+RMS of residuals:     0.004675
+  Mean weighted internal error:  0.004927
+Best sine frequency:  0.511179 +/- 0.000064
+Best sine period:     1.956263 +/- 0.000245
+Amplitude:            0.000107 +/- 0.000022
+-----------------------------------
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/cli/app.py:634 in run                             │
+│                                                                              │
+│   631 │   ql = TessQuickLook(                                                │
+│   632 │   │   target_name=target_name, sector=sector_arg,                    │
+│       pipeline=pipeline_lower, **ql_kwargs                                   │
+│   633 │   )                                                                  │
+│ ❱ 634 │   _ = ql.plot_tql()                                                  │
+│   635 │   if not save:                                                       │
+│   636 │   │   pl.show()                                                      │
+│   637 │   pl.close()                                                         │
+│                                                                              │
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/tql.py:2872 in plot_tql                           │
+│                                                                              │
+│   2869 │   │   if self.verbose:                                              │
+│   2870 │   │   │   logger.info("Plotting TPF...")                            │
+│   2871 │   │   ax = axes.flatten()[5]                                        │
+│ ❱ 2872 │   │   if not self.neighbor_check or not self._load_tpf():           │
+│   2873 │   │   │   ax.text(                                                  │
+│   2874 │   │   │   │   0.5,                                                  │
+│   2875 │   │   │   │   0.5,                                                  │
+│                                                                              │
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/tql.py:1307 in _load_tpf                          │
+│                                                                              │
+│   1304 │   │   │   logger.info(err_msg)                                      │
+│   1305 │   │   │   raise NotImplementedError(err_msg)                        │
+│   1306 │   │   if self.pipeline not in FULL_FRAME_TESS_PIPELINES:            │
+│ ❱ 1307 │   │   │   self.tpf = self.get_tpf(sector=self._tpf_sector,          │
+│        author=self.pipeline)                                                 │
+│   1308 │   │   │   self.sap_mask = "pipeline"                                │
+│   1309 │   │   │   return True                                               │
+│   1310 │   │   if self.verbose:                                              │
+│                                                                              │
+│ /tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-g │
+│ allery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook │
+│ _snapshot_nexsci/quicklook/tql.py:1272 in get_tpf                            │
+│                                                                              │
+│   1269 │   │   │   logger.info(f"Using {kwargs.get('author').upper()}        │
+│        TPF...")                                                              │
+│   1270 │   │                                                                 │
+│   1271 │   │   # Search using the specified author and sector                │
+│ ❱ 1272 │   │   search_result = lk.search_targetpixelfile(self.query_name,    │
+│        **kwargs)                                                             │
+│   1273 │   │   if len(search_result) == 0:                                   │
+│   1274 │   │   │   raise NoDataError(                                        │
+│   1275 │   │   │   │   f"Search using '{self.query_name}' {kwargs} did not   │
+│        yield any TPF results."                                               │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/memoization/caching/plain_cache.py:42 in wrapper                        │
+│                                                                              │
+│    39 │   │   else:                                                          │
+│    40 │   │   │   with lock:                                                 │
+│    41 │   │   │   │   misses += 1                                            │
+│ ❱  42 │   │   │   result = user_function(*args, **kwargs)                    │
+│    43 │   │   │   cache[key] = values_toolkit.make_cache_value(result, ttl)  │
+│    44 │   │   │   key_argument_map[key] = (args, kwargs)                     │
+│    45 │   │   │   return result                                              │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/lightkurve/search.py:694 in search_targetpixelfile                      │
+│                                                                              │
+│    691 │   │   >>> search_targetpixelfile('Kepler-10', radius=100,           │
+│        quarter=4).download_all()  # doctest: +SKIP                           │
+│    692 │   """                                                               │
+│    693 │   try:                                                              │
+│ ❱  694 │   │   return _search_products(                                      │
+│    695 │   │   │   target,                                                   │
+│    696 │   │   │   radius=radius,                                            │
+│    697 │   │   │   filetype="Target Pixel",                                  │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/lightkurve/search.py:1019 in _search_products                           │
+│                                                                              │
+│   1016 │   if filetype.lower() != "ffi":                                     │
+│   1017 │   │   from astroquery.mast import Observations                      │
+│   1018 │   │                                                                 │
+│ ❱ 1019 │   │   products = Observations.get_product_list(observations)        │
+│   1020 │   │   result = join(                                                │
+│   1021 │   │   │   observations,                                             │
+│   1022 │   │   │   products,                                                 │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/astroquery/utils/class_or_instance.py:25 in f                           │
+│                                                                              │
+│   22 │   def __get__(self, obj, cls):                                        │
+│   23 │   │   def f(*args, **kwds):                                           │
+│   24 │   │   │   if obj is not None:                                         │
+│ ❱ 25 │   │   │   │   return self.fn(obj, *args, **kwds)                      │
+│   26 │   │   │   else:                                                       │
+│   27 │   │   │   │   return self.fn(cls, *args, **kwds)                      │
+│   28 │   │   functools.update_wrapper(f, self.fn)                            │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/astroquery/utils/process_asyncs.py:28 in newmethod                      │
+│                                                                              │
+│   25 │   │   def newmethod(self, *args, **kwargs):                           │
+│   26 │   │   │   verbose = kwargs.pop('verbose', False)                      │
+│   27 │   │   │                                                               │
+│ ❱ 28 │   │   │   response = getattr(self, async_method_name)(*args,          │
+│      **kwargs)                                                               │
+│   29 │   │   │   if kwargs.get('get_query_payload') or                       │
+│      kwargs.get('field_help'):                                               │
+│   30 │   │   │   │   return response                                         │
+│   31 │   │   │   # mast is doing something weird by stacking the responses   │
+│      into a list while also using async_to_sync                              │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/astroquery/utils/class_or_instance.py:25 in f                           │
+│                                                                              │
+│   22 │   def __get__(self, obj, cls):                                        │
+│   23 │   │   def f(*args, **kwds):                                           │
+│   24 │   │   │   if obj is not None:                                         │
+│ ❱ 25 │   │   │   │   return self.fn(obj, *args, **kwds)                      │
+│   26 │   │   │   else:                                                       │
+│   27 │   │   │   │   return self.fn(cls, *args, **kwds)                      │
+│   28 │   │   functools.update_wrapper(f, self.fn)                            │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/astroquery/mast/observations.py:545 in get_product_list_async           │
+│                                                                              │
+│    542 │   │   service = self._caom_products                                 │
+│    543 │   │   params = {'obsid': ','.join(observations)}                    │
+│    544 │   │                                                                 │
+│ ❱  545 │   │   return                                                        │
+│        self._portal_api_connection.service_request_async(service, params)    │
+│    546 │                                                                     │
+│    547 │   def filter_products(self, products, *, mrp_only=False,            │
+│        extension=None, **filters):                                           │
+│    548 │   │   """                                                           │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/astroquery/utils/class_or_instance.py:25 in f                           │
+│                                                                              │
+│   22 │   def __get__(self, obj, cls):                                        │
+│   23 │   │   def f(*args, **kwds):                                           │
+│   24 │   │   │   if obj is not None:                                         │
+│ ❱ 25 │   │   │   │   return self.fn(obj, *args, **kwds)                      │
+│   26 │   │   │   else:                                                       │
+│   27 │   │   │   │   return self.fn(cls, *args, **kwds)                      │
+│   28 │   │   functools.update_wrapper(f, self.fn)                            │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/astroquery/mast/discovery_portal.py:364 in service_request_async        │
+│                                                                              │
+│   361 │   │   │   mashup_request[prop] = value                               │
+│   362 │   │                                                                  │
+│   363 │   │   req_string = _prepare_service_request_string(mashup_request)   │
+│ ❱ 364 │   │   response = self._request("POST", self.MAST_REQUEST_URL,        │
+│       data=req_string, headers=headers,                                      │
+│   365 │   │   │   │   │   │   │   │    retrieve_all=retrieve_all)            │
+│   366 │   │                                                                  │
+│   367 │   │   return response                                                │
+│                                                                              │
+│ /ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-pack │
+│ ages/astroquery/mast/discovery_portal.py:188 in _request                     │
+│                                                                              │
+│   185 │   │   │   │   │   │   │   │   │   │   │   │   │   │                  │
+│       stream=stream, auth=auth)                                              │
+│   186 │   │   │   │                                                          │
+│   187 │   │   │   │   if (time.time() - start_time) >= self.TIMEOUT:         │
+│ ❱ 188 │   │   │   │   │   raise TimeoutError("Timeout limit of {}            │
+│       exceeded.".format(self.TIMEOUT))                                       │
+│   189 │   │   │   │                                                          │
+│   190 │   │   │   │   # Raising error based on HTTP status if necessary      │
+│   191 │   │   │   │   response.raise_for_status()                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TimeoutError: Timeout limit of 600 exceeded.

@@ -47,3 +47,9 @@ Verify after start-up:
 - `ps -u $USER -o nlwp,pcpu,args` shows 1-2 threads per worker, at most ~100% CPU each.
 - `taskset -cp <pid>` lists at most 30 CPUs; `uptime` load stays well below 128; stop the job at once if it does not.
 - Run only one large job at a time, and watch load and free memory while it runs.
+
+## Finishing a survey or benchmark run
+
+Summarize each target’s outcome in its run directory, including failures and skipped fits. Record the detrending method, cadence, measured slopes and uncertainties when available, and link the native diagnostics. Update the batch index after the jobs finish.
+
+For native Quicklook batches with per-target `command.txt` and `run.log`, run `scripts/limits.sh 1 ../quicklook/.venv/bin/python benchmarks/summarize_quicklook.py BATCH_DIR --clean-stale` after completion. Keep distinct historical runs available for comparison. Delete superseded generated products only when their provenance identifies them as stale, and remove redundant plot checkpoints after verifying that their originals are identical.

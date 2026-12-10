@@ -1,0 +1,206 @@
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-11-25 10:40:38.980 | INFO     | quicklook.tql:__init__:375 - Generating quicklook for TIC158324245...
+2026-11-25 10:40:43.286 | INFO     | quicklook.tql:parse_exofop_info:574 - Catalog names:
+	TIC 158324245
+	2MASS J19075308+4652061
+	APASS 53684953
+	Gaia DR2 2130632159134827392
+	Gaia DR3 2130632159136095104
+	Kepler-13
+	Kepler-13 A
+	KIC 9941662
+	KOI-13
+	KOI-13 A
+	TOI-1161
+	TYC 3542-00064-2
+	UCAC4 685-065714
+	WISE J190753.08+465205.8
+2026-11-25 10:40:43.384 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC158324245:
+2026-11-25 10:40:43.386 | INFO     | quicklook.tql:get_toi_ephem:1399 - Parameters for TIC 158324245.01:
+2026-11-25 10:40:43.386 | INFO     | quicklook.tql:get_toi_ephem:1415 - epoch: 2460556.484069, 0.0002348 d
+2026-11-25 10:40:43.386 | INFO     | quicklook.tql:get_toi_ephem:1415 - per: 1.7635881, 5e-07 d
+2026-11-25 10:40:43.386 | INFO     | quicklook.tql:get_toi_ephem:1415 - dur: 3.092, 0.018 hr
+2026-11-25 10:40:44.434 | WARNING  | quicklook.tql:query_simbad:728 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+2026-11-25 10:41:03.050 | INFO     | quicklook.tql:get_lc:825 - All available lightcurves:
+       author         mission  t_exptime
+0        SPOC  TESS Sector 14      120.0
+1        SPOC  TESS Sector 15      120.0
+2        SPOC  TESS Sector 26      120.0
+3        SPOC  TESS Sector 40      120.0
+4        SPOC  TESS Sector 41      120.0
+5        SPOC  TESS Sector 53      120.0
+6        SPOC  TESS Sector 54      120.0
+7        SPOC  TESS Sector 55      120.0
+8        SPOC  TESS Sector 74       20.0
+9        SPOC  TESS Sector 75       20.0
+10       SPOC  TESS Sector 80       20.0
+11       SPOC  TESS Sector 82       20.0
+12       SPOC  TESS Sector 74      120.0
+13       SPOC  TESS Sector 75      120.0
+14       SPOC  TESS Sector 80      120.0
+15       SPOC  TESS Sector 82      120.0
+16  TESS-SPOC  TESS Sector 14     1800.0
+17  TESS-SPOC  TESS Sector 15     1800.0
+18  TESS-SPOC  TESS Sector 26     1800.0
+19  TESS-SPOC  TESS Sector 40      600.0
+20  TESS-SPOC  TESS Sector 41      600.0
+21  TESS-SPOC  TESS Sector 53      600.0
+22  TESS-SPOC  TESS Sector 54      600.0
+23  TESS-SPOC  TESS Sector 55      600.0
+24  TESS-SPOC  TESS Sector 74      200.0
+25  TESS-SPOC  TESS Sector 75      200.0
+26  TESS-SPOC  TESS Sector 80      200.0
+27  TESS-SPOC  TESS Sector 82      200.0
+28        QLP  TESS Sector 14     1800.0
+29        QLP  TESS Sector 15     1800.0
+30        QLP  TESS Sector 26     1800.0
+31        QLP  TESS Sector 40      600.0
+32        QLP  TESS Sector 41      600.0
+33        QLP  TESS Sector 53      600.0
+34        QLP  TESS Sector 54      600.0
+35        QLP  TESS Sector 55      600.0
+36        QLP  TESS Sector 74      200.0
+37        QLP  TESS Sector 75      200.0
+38        QLP  TESS Sector 80      200.0
+39        QLP  TESS Sector 82      200.0
+40      CDIPS  TESS Sector 15     1800.0
+41      CDIPS  TESS Sector 26     1800.0
+42      CDIPS  TESS Sector 40     1800.0
+43      CDIPS  TESS Sector 41     1800.0
+44      CDIPS  TESS Sector 53     1800.0
+45      CDIPS  TESS Sector 54     1800.0
+46      CDIPS  TESS Sector 55     1800.0
+47      TASOC  TESS Sector 14      120.0
+48      TASOC  TESS Sector 15      120.0
+49      TASOC  TESS Sector 14     1800.0
+50      TASOC  TESS Sector 14     1800.0
+51      TASOC  TESS Sector 15     1800.0
+52      TASOC  TESS Sector 15     1800.0
+53      TASOC  TESS Sector 26      120.0
+54      TASOC  TESS Sector 26     1800.0
+55      TASOC  TESS Sector 26     1800.0
+2026-11-25 10:41:03.053 | INFO     | quicklook.tql:get_lc:834 - Available sectors: [14, 15, 26, 40, 41, 53, 54, 55, 74, 75, 80, 82]
+2026-11-25 10:41:03.169 | INFO     | quicklook.tql:get_lc:906 - Filtered lightcurves based on query ({'author': 'spoc', 'exptime': 120, 'sector': None}):
+   author         mission  t_exptime
+0    SPOC  TESS Sector 14      120.0
+1    SPOC  TESS Sector 15      120.0
+2    SPOC  TESS Sector 26      120.0
+3    SPOC  TESS Sector 40      120.0
+4    SPOC  TESS Sector 41      120.0
+5    SPOC  TESS Sector 53      120.0
+6    SPOC  TESS Sector 54      120.0
+7    SPOC  TESS Sector 55      120.0
+8    SPOC  TESS Sector 74      120.0
+9    SPOC  TESS Sector 75      120.0
+10   SPOC  TESS Sector 80      120.0
+11   SPOC  TESS Sector 82      120.0
+2026-11-25 10:41:03.169 | INFO     | quicklook.tql:get_lc:911 - Downloading all spoc lcs...
+Warning: 21% (3587/17336) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+Warning: 37% (6801/18597) of the cadences will be ignored due to the quality mask (quality_bitmask=24319).
+2026-11-25 10:41:39.017 | INFO     | quicklook.tql:get_lc:930 - Downloaded all spoc (exp=120 s) lcs in sectors 14, 15, 26, 40, 41, 53, 54, 55, 74, 75, 80, 82.
+2026-11-25 10:41:39.017 | INFO     | quicklook.tql:get_lc:989 - Applying sigma clip on raw lc with 
+2026-11-25 10:41:39.017 | INFO     | quicklook.tql:get_lc:990 - (lower,upper)=(10.0, 5.0)...
+2026-11-25 10:41:39.957 | INFO     | quicklook.tql:flatten_raw_lc:1868 - Using biweight method to flatten raw lc.
+2026-11-25 10:41:52.893 | INFO     | quicklook.tql:_tls_power_kwargs:1508 - use_priors=False: TLS will use Sun-like defaults (R_star=1, M_star=1)
+/ut2/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/gputls/core.py:8: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+2026-11-25 10:41:55.307 | INFO     | quicklook.tql:run_tls:1462 - Running GTLS on GPU
+The Gaia ESA Archive will be down as of 25 November 12:00 CET for preparation of the Gaia DR4 release on 2 December 12:00 CET. In case of questions or feedback, please consult the Gaia helpdesk at https://www.cosmos.esa.int/web/gaia/gaia-helpdesk.
+GPU Transit Least Squares GTLS 0.5.1 (Jan-2026)
+Searching 199234 data points, 6167 periods from 1.675 to 1.852 days
+  0%|          | 0/281 [00:00<?, ?it/s]  0%|          | 1/281 [00:00<04:00,  1.17it/s]  1%|          | 3/281 [00:01<01:42,  2.71it/s]  1%|▏         | 4/281 [00:01<01:44,  2.66it/s]  2%|▏         | 5/281 [00:02<01:43,  2.67it/s]  2%|▏         | 6/281 [00:02<01:43,  2.65it/s]  2%|▏         | 7/281 [00:02<01:44,  2.63it/s]  3%|▎         | 8/281 [00:03<01:43,  2.64it/s]  3%|▎         | 9/281 [00:03<01:41,  2.67it/s]  4%|▎         | 10/281 [00:03<01:42,  2.65it/s]  4%|▍         | 11/281 [00:04<01:43,  2.61it/s]  4%|▍         | 12/281 [00:04<01:40,  2.66it/s]  5%|▍         | 13/281 [00:05<01:41,  2.64it/s]  5%|▍         | 14/281 [00:05<01:35,  2.81it/s]  5%|▌         | 15/281 [00:05<01:36,  2.76it/s]  6%|▌         | 16/281 [00:06<01:36,  2.73it/s]  6%|▌         | 17/281 [00:06<01:38,  2.69it/s]  6%|▋         | 18/281 [00:06<01:35,  2.76it/s]  7%|▋         | 19/281 [00:07<01:40,  2.62it/s]  7%|▋         | 20/281 [00:07<01:38,  2.66it/s]  7%|▋         | 21/281 [00:07<01:33,  2.79it/s]  8%|▊         | 22/281 [00:08<01:29,  2.91it/s]  8%|▊         | 23/281 [00:08<01:26,  2.98it/s]  9%|▊         | 24/281 [00:08<01:24,  3.04it/s]  9%|▉         | 25/281 [00:09<01:23,  3.07it/s]  9%|▉         | 26/281 [00:09<01:22,  3.09it/s] 10%|▉         | 27/281 [00:09<01:20,  3.17it/s] 10%|▉         | 28/281 [00:10<01:21,  3.10it/s] 10%|█         | 29/281 [00:10<01:20,  3.13it/s] 11%|█         | 30/281 [00:10<01:20,  3.11it/s] 11%|█         | 31/281 [00:11<01:16,  3.25it/s] 11%|█▏        | 32/281 [00:11<01:08,  3.61it/s] 12%|█▏        | 33/281 [00:11<01:11,  3.47it/s] 12%|█▏        | 34/281 [00:11<01:11,  3.45it/s] 12%|█▏        | 35/281 [00:12<01:14,  3.31it/s] 13%|█▎        | 36/281 [00:12<01:17,  3.18it/s] 13%|█▎        | 37/281 [00:12<01:16,  3.21it/s] 14%|█▎        | 38/281 [00:13<01:16,  3.17it/s] 14%|█▍        | 39/281 [00:13<01:16,  3.15it/s] 14%|█▍        | 40/281 [00:13<01:15,  3.18it/s] 15%|█▍        | 41/281 [00:14<01:16,  3.15it/s] 15%|█▍        | 42/281 [00:14<01:15,  3.17it/s] 15%|█▌        | 43/281 [00:14<01:15,  3.16it/s] 16%|█▌        | 44/281 [00:15<01:15,  3.13it/s] 16%|█▌        | 45/281 [00:15<01:14,  3.16it/s] 16%|█▋        | 46/281 [00:15<01:14,  3.15it/s] 17%|█▋        | 47/281 [00:16<01:14,  3.14it/s] 17%|█▋        | 48/281 [00:16<01:13,  3.19it/s] 17%|█▋        | 49/281 [00:16<01:13,  3.17it/s] 18%|█▊        | 50/281 [00:16<01:10,  3.27it/s] 18%|█▊        | 51/281 [00:17<01:04,  3.58it/s] 19%|█▊        | 52/281 [00:17<00:59,  3.86it/s] 19%|█▉        | 53/281 [00:17<00:55,  4.11it/s] 19%|█▉        | 54/281 [00:17<00:51,  4.39it/s] 20%|█▉        | 55/281 [00:17<00:50,  4.44it/s] 20%|█▉        | 56/281 [00:18<00:48,  4.65it/s] 20%|██        | 57/281 [00:18<00:47,  4.73it/s] 21%|██        | 58/281 [00:18<00:46,  4.78it/s] 21%|██        | 59/281 [00:18<00:45,  4.88it/s] 21%|██▏       | 60/281 [00:18<00:45,  4.87it/s] 22%|██▏       | 61/281 [00:19<00:45,  4.87it/s] 22%|██▏       | 62/281 [00:19<00:43,  4.98it/s] 22%|██▏       | 63/281 [00:19<00:44,  4.93it/s] 23%|██▎       | 64/281 [00:19<00:44,  4.88it/s] 23%|██▎       | 65/281 [00:19<00:38,  5.68it/s] 23%|██▎       | 66/281 [00:20<00:33,  6.41it/s] 24%|██▍       | 67/281 [00:20<00:36,  5.85it/s] 24%|██▍       | 68/281 [00:20<00:38,  5.47it/s] 25%|██▍       | 69/281 [00:20<00:40,  5.22it/s] 25%|██▍       | 70/281 [00:20<00:41,  5.07it/s] 25%|██▌       | 71/281 [00:21<00:42,  4.98it/s] 26%|██▌       | 72/281 [00:21<00:42,  4.93it/s] 26%|██▌       | 73/281 [00:21<00:42,  4.88it/s] 26%|██▋       | 74/281 [00:21<00:42,  4.84it/s] 27%|██▋       | 75/281 [00:21<00:42,  4.79it/s] 27%|██▋       | 76/281 [00:22<00:42,  4.77it/s] 27%|██▋       | 77/281 [00:22<00:42,  4.77it/s] 28%|██▊       | 78/281 [00:22<00:43,  4.64it/s] 28%|██▊       | 79/281 [00:22<00:43,  4.70it/s] 28%|██▊       | 80/281 [00:23<00:45,  4.42it/s] 29%|██▉       | 81/281 [00:23<00:42,  4.67it/s] 29%|██▉       | 82/281 [00:23<00:42,  4.67it/s] 30%|██▉       | 83/281 [00:23<00:43,  4.56it/s] 30%|██▉       | 84/281 [00:23<00:45,  4.35it/s] 30%|███       | 85/281 [00:24<00:45,  4.35it/s] 31%|███       | 86/281 [00:24<00:39,  4.91it/s] 31%|███       | 87/281 [00:24<00:37,  5.22it/s] 31%|███▏      | 88/281 [00:24<00:38,  4.97it/s] 32%|███▏      | 89/281 [00:24<00:40,  4.73it/s] 32%|███▏      | 90/281 [00:25<00:41,  4.62it/s] 32%|███▏      | 91/281 [00:25<00:40,  4.68it/s] 33%|███▎      | 92/281 [00:25<00:41,  4.57it/s] 33%|███▎      | 93/281 [00:25<00:40,  4.62it/s] 33%|███▎      | 94/281 [00:26<00:41,  4.54it/s] 34%|███▍      | 95/281 [00:26<00:39,  4.67it/s] 34%|███▍      | 96/281 [00:26<00:40,  4.58it/s] 35%|███▍      | 97/281 [00:26<00:40,  4.59it/s] 35%|███▍      | 98/281 [00:26<00:38,  4.70it/s] 35%|███▌      | 99/281 [00:27<00:38,  4.71it/s] 36%|███▌      | 100/281 [00:27<00:38,  4.70it/s] 36%|███▌      | 101/281 [00:27<00:38,  4.69it/s] 36%|███▋      | 102/281 [00:27<00:38,  4.68it/s] 37%|███▋      | 103/281 [00:27<00:38,  4.65it/s] 37%|███▋      | 104/281 [00:28<00:38,  4.63it/s] 37%|███▋      | 105/281 [00:28<00:37,  4.68it/s] 38%|███▊      | 106/281 [00:28<00:37,  4.67it/s] 38%|███▊      | 107/281 [00:28<00:37,  4.70it/s] 38%|███▊      | 108/281 [00:29<00:37,  4.59it/s] 39%|███▉      | 109/281 [00:29<00:35,  4.80it/s] 39%|███▉      | 110/281 [00:29<00:36,  4.69it/s] 40%|███▉      | 111/281 [00:29<00:35,  4.79it/s] 40%|███▉      | 112/281 [00:29<00:34,  4.83it/s] 40%|████      | 113/281 [00:30<00:35,  4.73it/s] 41%|████      | 114/281 [00:30<00:34,  4.83it/s] 41%|████      | 115/281 [00:30<00:34,  4.77it/s] 41%|████▏     | 116/281 [00:30<00:35,  4.65it/s] 42%|████▏     | 117/281 [00:30<00:36,  4.55it/s] 42%|████▏     | 118/281 [00:31<00:35,  4.57it/s] 42%|████▏     | 119/281 [00:31<00:33,  4.86it/s] 43%|████▎     | 120/281 [00:31<00:32,  5.00it/s] 43%|████▎     | 121/281 [00:31<00:33,  4.81it/s] 43%|████▎     | 122/281 [00:31<00:33,  4.72it/s] 44%|████▍     | 123/281 [00:32<00:32,  4.89it/s] 44%|████▍     | 124/281 [00:32<00:28,  5.43it/s] 45%|████▍     | 126/281 [00:32<00:21,  7.27it/s] 45%|████▌     | 127/281 [00:32<00:19,  7.73it/s] 46%|████▌     | 129/281 [00:32<00:17,  8.84it/s] 47%|████▋     | 131/281 [00:32<00:14, 10.12it/s] 47%|████▋     | 133/281 [00:32<00:12, 11.41it/s] 48%|████▊     | 135/281 [00:33<00:12, 11.89it/s] 49%|████▉     | 137/281 [00:33<00:11, 12.08it/s] 49%|████▉     | 139/281 [00:33<00:11, 12.85it/s] 50%|█████     | 141/281 [00:33<00:10, 13.37it/s] 51%|█████     | 143/281 [00:33<00:10, 13.50it/s] 52%|█████▏    | 145/281 [00:33<00:10, 13.57it/s] 53%|█████▎    | 148/281 [00:34<00:08, 15.32it/s] 53%|█████▎    | 150/281 [00:34<00:08, 15.39it/s] 54%|█████▍    | 152/281 [00:34<00:09, 14.22it/s] 55%|█████▍    | 154/281 [00:34<00:09, 14.05it/s] 56%|█████▌    | 156/281 [00:34<00:09, 13.81it/s] 56%|█████▌    | 158/281 [00:34<00:08, 13.90it/s] 57%|█████▋    | 160/281 [00:34<00:08, 14.18it/s] 58%|█████▊    | 162/281 [00:35<00:08, 13.43it/s] 58%|█████▊    | 164/281 [00:35<00:08, 13.49it/s] 59%|█████▉    | 166/281 [00:35<00:09, 12.64it/s] 60%|█████▉    | 168/281 [00:35<00:09, 11.97it/s] 60%|██████    | 170/281 [00:35<00:09, 11.31it/s] 61%|██████    | 172/281 [00:35<00:09, 11.47it/s] 62%|██████▏   | 174/281 [00:36<00:08, 12.02it/s] 63%|██████▎   | 176/281 [00:36<00:09, 11.64it/s] 63%|██████▎   | 178/281 [00:36<00:09, 11.38it/s] 64%|██████▍   | 180/281 [00:36<00:09, 11.11it/s] 65%|██████▍   | 182/281 [00:36<00:08, 11.29it/s] 65%|██████▌   | 184/281 [00:37<00:09, 10.76it/s] 66%|██████▌   | 186/281 [00:37<00:09, 10.38it/s] 67%|██████▋   | 188/281 [00:37<00:09,  9.85it/s] 68%|██████▊   | 190/281 [00:37<00:08, 10.34it/s] 68%|██████▊   | 192/281 [00:37<00:08, 10.10it/s] 69%|██████▉   | 194/281 [00:38<00:08, 10.55it/s] 70%|██████▉   | 196/281 [00:38<00:08, 10.31it/s] 70%|███████   | 198/281 [00:38<00:08, 10.35it/s] 71%|███████   | 200/281 [00:38<00:07, 10.73it/s] 72%|███████▏  | 202/281 [00:38<00:07, 10.40it/s] 73%|███████▎  | 204/281 [00:38<00:07, 10.59it/s] 73%|███████▎  | 206/281 [00:39<00:07, 10.26it/s] 74%|███████▍  | 208/281 [00:39<00:07, 10.31it/s] 75%|███████▍  | 210/281 [00:39<00:06, 10.35it/s] 75%|███████▌  | 212/281 [00:39<00:06, 10.42it/s] 76%|███████▌  | 214/281 [00:39<00:06, 10.26it/s] 77%|███████▋  | 216/281 [00:40<00:06, 10.06it/s] 78%|███████▊  | 218/281 [00:40<00:06, 10.13it/s] 78%|███████▊  | 220/281 [00:40<00:05, 10.52it/s] 79%|███████▉  | 222/281 [00:40<00:05, 10.56it/s] 80%|███████▉  | 224/281 [00:40<00:05, 10.33it/s] 80%|████████  | 226/281 [00:41<00:05, 10.10it/s] 81%|████████  | 228/281 [00:41<00:05,  9.82it/s] 82%|████████▏ | 230/281 [00:41<00:05, 10.01it/s] 83%|████████▎ | 232/281 [00:41<00:04, 10.16it/s] 83%|████████▎ | 234/281 [00:41<00:04, 10.52it/s] 84%|████████▍ | 236/281 [00:42<00:04, 10.77it/s] 85%|████████▍ | 238/281 [00:42<00:03, 10.87it/s] 85%|████████▌ | 240/281 [00:42<00:03, 10.39it/s] 86%|████████▌ | 242/281 [00:42<00:03, 10.65it/s] 87%|████████▋ | 244/281 [00:42<00:03, 10.49it/s] 88%|████████▊ | 246/281 [00:43<00:03, 10.49it/s] 88%|████████▊ | 248/281 [00:43<00:03, 10.55it/s] 89%|████████▉ | 250/281 [00:43<00:02, 10.61it/s] 90%|████████▉ | 252/281 [00:43<00:02, 10.73it/s] 90%|█████████ | 254/281 [00:43<00:02, 10.85it/s] 91%|█████████ | 256/281 [00:43<00:02, 10.82it/s] 92%|█████████▏| 258/281 [00:44<00:02, 10.63it/s] 93%|█████████▎| 260/281 [00:44<00:01, 10.64it/s] 93%|█████████▎| 262/281 [00:44<00:01, 10.37it/s] 94%|█████████▍| 264/281 [00:44<00:01, 10.39it/s] 95%|█████████▍| 266/281 [00:44<00:01, 10.13it/s] 95%|█████████▌| 268/281 [00:45<00:01, 10.25it/s] 96%|█████████▌| 270/281 [00:45<00:01, 10.03it/s] 97%|█████████▋| 272/281 [00:45<00:00, 10.26it/s] 98%|█████████▊| 274/281 [00:45<00:00, 10.00it/s] 98%|█████████▊| 276/281 [00:45<00:00,  9.71it/s] 99%|█████████▊| 277/281 [00:46<00:00,  9.48it/s] 99%|█████████▉| 279/281 [00:46<00:00,  9.89it/s]100%|██████████| 281/281 [00:46<00:00,  9.97it/s]100%|██████████| 281/281 [01:16<00:00,  3.68it/s]
+2026-11-25 10:43:43.921 | INFO     | quicklook.tql:run_epoch_check:1581 - Epoch check (TFOP ephem): 159 covered transit(s), stacked dip SNR=426.2 (random-phase 95th pct 6.9) -> DETECTED
+2026-11-25 10:43:44.173 | WARNING  | quicklook.tql:_stellar_prior_kwargs:1816 - ExoFOP stellar params present but unusable; skipping priors
+2026-11-25 10:47:22.886 | INFO     | quicklook.precession_pipeline:_log_precession_results:259 - Precession search: 12 sector(s) fitted -> unusable b uncertainties
+2026-11-25 10:47:22.886 | INFO     | quicklook.tql:plot_tql:2725 - Creating panels...
+2026-11-25 10:47:23.024 | INFO     | quicklook.tql:plot_tql:2729 - Plotting raw light curve...
+2026-11-25 10:47:23.487 | INFO     | quicklook.tql:plot_tql:2744 - Running Lomb-Scargle periodogram...
+2026-11-25 10:47:23.759 | INFO     | quicklook.tql:init_gls:1849 - Estimating rotation period using Generalized Lomb-Scargle (GLS) periodogram...
+2026-11-25 10:48:37.738 | INFO     | quicklook.tql:plot_tql:2794 - Appending TLS results...
+2026-11-25 10:48:37.739 | INFO     | quicklook.tql:get_planet_params:1359 - Querying ephemeris for TIC158324245:
+2026-11-25 10:48:37.741 | INFO     | quicklook.tql:plot_tql:2798 - Plotting phase-folded light curve...
+2026-11-25 10:48:42.000 | INFO     | quicklook.tql:plot_tql:2854 - Plotting TLS periodogram...
+2026-11-25 10:48:42.010 | INFO     | quicklook.tql:plot_tql:2865 - Plotting flattened light curve...
+2026-11-25 10:48:44.099 | INFO     | quicklook.tql:plot_tql:2870 - Plotting TPF...
+2026-11-25 10:48:46.081 | INFO     | quicklook.tql:get_tpf:1262 - All available TPFs:
+       author         mission  t_exptime
+0        SPOC  TESS Sector 14      120.0
+1        SPOC  TESS Sector 15      120.0
+2        SPOC  TESS Sector 26      120.0
+3        SPOC  TESS Sector 40      120.0
+4        SPOC  TESS Sector 41      120.0
+5        SPOC  TESS Sector 53      120.0
+6        SPOC  TESS Sector 54      120.0
+7        SPOC  TESS Sector 55      120.0
+8        SPOC  TESS Sector 74       20.0
+9        SPOC  TESS Sector 75       20.0
+10       SPOC  TESS Sector 80       20.0
+11       SPOC  TESS Sector 82       20.0
+12       SPOC  TESS Sector 74      120.0
+13       SPOC  TESS Sector 75      120.0
+14       SPOC  TESS Sector 80      120.0
+15       SPOC  TESS Sector 82      120.0
+16  TESS-SPOC  TESS Sector 14     1800.0
+17  TESS-SPOC  TESS Sector 15     1800.0
+18  TESS-SPOC  TESS Sector 26     1800.0
+19  TESS-SPOC  TESS Sector 40      600.0
+20  TESS-SPOC  TESS Sector 41      600.0
+21  TESS-SPOC  TESS Sector 53      600.0
+22  TESS-SPOC  TESS Sector 54      600.0
+23  TESS-SPOC  TESS Sector 55      600.0
+24  TESS-SPOC  TESS Sector 74      200.0
+25  TESS-SPOC  TESS Sector 75      200.0
+26  TESS-SPOC  TESS Sector 80      200.0
+27  TESS-SPOC  TESS Sector 82      200.0
+2026-11-25 10:48:46.114 | INFO     | quicklook.tql:get_tpf:1269 - Using SPOC TPF...
+2026-11-25 10:49:02.708 | INFO     | quicklook.tql:get_tpf:1279 - Downloading TPF...
+2026-11-25 10:49:38.732 | INFO     | quicklook.tql:get_tpf:1291 - Downloaded SPOC (exp=20.0 s) TPF in sector 82.
+2026-11-25 10:49:40.899 | INFO     | quicklook.tql:plot_tql:2901 - Querying DSS data...
+2026-11-25 10:49:42.479 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:959 - Plotting nearby Gaia sources on survey image.
+2026-11-25 10:49:43.977 | INFO     | quicklook.plot:plot_gaia_sources_on_survey:986 - Querying dss1 (2.18 arcmin x 2.18 arcmin) archival image...
+2026-11-25 10:49:45.790 | INFO     | quicklook.tql:plot_tql:2951 - Plotting odd-even transit...
+2026-11-25 10:49:47.726 | INFO     | quicklook.tql:plot_tql:2963 - Plotting secondary eclipse...
+WARNING: TimeDeltaMissingUnitWarning: Numerical value without unit or explicit format passed to TimeDelta, assuming days [astropy.time.core]
+2026-11-25 10:49:54.171 | INFO     | quicklook.tql:plot_tql:2976 - Creating summary panel...
+2026-11-25 10:49:54.171 | DEBUG    | quicklook.tql:_summary_sections:2140 - Could not parse stellar param 'srad': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:49:54.171 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'srad_e': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:49:54.171 | DEBUG    | quicklook.tql:_summary_sections:2140 - Could not parse stellar param 'mass': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:49:54.172 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'mass_e': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:49:54.172 | DEBUG    | quicklook.tql:_summary_sections:2140 - Could not parse stellar param 'logg': float() argument must be a string or a real number, not 'NoneType'
+2026-11-25 10:49:54.172 | DEBUG    | quicklook.tql:_summary_sections:2150 - Could not parse stellar param 'logg_e': float() argument must be a string or a real number, not 'NoneType'
+/tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-gallery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook_snapshot_nexsci/quicklook/tql.py:2999: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  fig.savefig(png_file, dpi=150, bbox_inches="tight")
+/tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-gallery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook_snapshot_nexsci/quicklook/tql.py:2999: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  fig.savefig(png_file, dpi=150, bbox_inches="tight")
+/tmp/claude-1003/-mnt-ut2-raid-ut2-home-jerome-github-research-project-tql-gallery-gallery-TOI/121bf46a-da78-450b-80db-0b7c22bd7ed9/scratchpad/quicklook_snapshot_nexsci/quicklook/tql.py:2999: UserWarning: Creating legend with loc="best" can be slow with large amounts of data.
+  fig.savefig(png_file, dpi=150, bbox_inches="tight")
+2026-11-25 10:50:56.367 | INFO     | quicklook.tql:plot_tql:3000 - Saved: TIC158324245_sall_pdcsap_sc.png
+2026-11-25 10:50:57.934 | INFO     | quicklook.precession_pipeline:_save_precession_figure:275 - Saved: TIC158324245_sall_pdcsap_sc_precession.png
+2026-11-25 10:50:58.107 | INFO     | quicklook.tql:plot_tql:3010 - Saved: TIC158324245_sall_pdcsap_sc_tls.h5
+2026-11-25 10:50:58.107 | INFO     | quicklook.tql:plot_tql:3019 - #----------Runtime: 619.13 s----------#
+
+Generalized LS - statistical output
+-----------------------------------
+Number of input points:     187030
+Weighted mean of dataset:   1.000176
+Weighted rms of dataset:    0.001611
+Time base:                  1875.891246
+Number of frequency points:   1067
+
+Maximum power p [ZK]: 0.000616
+RMS of residuals:     0.001610
+  Mean weighted internal error:  0.001519
+Best sine frequency:  0.569823 +/- 0.000038
+Best sine period:     1.754931 +/- 0.000116
+Amplitude:            0.000057 +/- 0.000005
+-----------------------------------

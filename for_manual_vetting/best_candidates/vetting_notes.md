@@ -7,7 +7,6 @@ These are preliminary notes from the step-6 trend plots and the step-7 `challeng
 | Lead | Nominal | Failing refits | Assessment |
 |---|---|---|---|
 | TOI-6041 b | 6.5σ, −6.1 min/yr | without S18: 2.4σ at −5.8; TESS-SPOC 200 s: 1.8σ at −4.3 | **Follow up.** Every refit keeps the slope; the failures come from too few epochs, not a contradiction. |
-| KELT-9 b | 9.1σ, −0.66 min/yr, db/dt +0.030 ± 0.003 /yr | SPOC 20 s: 2.9σ at −0.91 | **Likely already known.** Physical, but probably the published precession of KELT-9 b (see below). |
 | Kepler-210 c | 5.0σ, −2.8 min/yr | high limb darkening: 1.6σ; without Q13–17: 2.1σ | **Likely systematic.** Rp/Rs rises about 12% along with b. |
 | TOI-620 b | 4.8σ, −3.3 min/yr | SAP: 0.4σ at −1.3; slow eccentric prior: 0.2σ at −0.5 | **Reject.** The trend depends on the reduction. |
 
@@ -28,16 +27,6 @@ These are preliminary notes from the step-6 trend plots and the step-7 `challeng
   - Get a ground-based transit to extend the baseline.
   - Fit the TTVs.
   - Check whether the two catalog references already report a change in duration or b.
-
-## KELT-9 b
-
-- b rises smoothly from 0.00 to 0.18 over five years, and the timing offsets drift linearly.
-- The 17σ secondary eclipse is the planet's known occultation, not a sign of an eclipsing binary.
-- KELT-9 b orbits a rapidly rotating, gravity-darkened A star on a near-polar orbit. Nodal precession has been reported for it from TESS data; this note is from memory, so check the references.
-- Caveats:
-  - The model has no gravity darkening.
-  - The first two epochs have b pinned at the boundary (`b_at_boundary`).
-- Treat it as a control-like recovery of a known effect, not a new candidate.
 
 ## Kepler-210 c
 

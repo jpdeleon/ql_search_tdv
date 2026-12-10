@@ -1,0 +1,61 @@
+TOI,n_sectors,baseline_yr,dbdt,dbdt_err,sigma,dbic,verdict,flags,is_candidate
+TOI-1355_b,5.0,2.0,0.0148,0.0009,16.9,284.5,CANDIDATE,"grazing_degeneracy, contamination_varies",True
+TOI-1518_b,5.0,2.06,-0.0127,0.001,12.6,874.1,CANDIDATE,,True
+WASP-167_b,5.0,7.0,-0.0047,0.0006,7.4,53.3,CANDIDATE,"contamination_varies, t0_offset",True
+HAT-P-70_b,2.0,5.0,-0.0073,0.0016,4.7,21.7,CANDIDATE,"contamination_varies, t0_offset",True
+XO-6_b,9.0,4.48,-0.0017,0.0006,3.0,7.1,CANDIDATE,contamination_varies,True
+WASP-66_b,6.0,6.94,0.0252,0.0,9660461660.6,16.1,trend at 9660461660.6 sigma but flagged: b_at_boundary,"b_at_boundary, contamination_varies",False
+XO-3_b,4.0,4.98,-0.0025,0.0009,2.7,6.8,no significant trend,,False
+WASP-33_b,3.0,4.98,0.0145,0.0077,1.9,2.4,no significant trend,"b_at_boundary, depth_change",False
+WASP-93_b,3.0,4.99,-0.0017,0.0011,1.6,1.4,no significant trend,contamination_varies,False
+HAT-P-47_b,2.0,2.01,-0.0041,0.0027,1.5,1.7,no significant trend,t0_offset,False
+TOI-1431_b,9.0,5.14,0.0004,0.0003,1.5,2.6,no significant trend,t0_offset,False
+TOI-2109_b,2.0,2.01,-0.0024,0.0016,1.5,1.5,no significant trend,t0_offset,False
+WASP-100_b,43.0,7.33,0.0006,0.0005,1.3,-2.1,no significant trend,"contamination_varies, t0_offset",False
+WASP-180_A_b,3.0,4.01,-0.0095,0.0082,1.1,0.2,no significant trend,,False
+BD-14_3065_b,3.0,2.97,-0.0023,0.0023,1.0,0.6,no significant trend,,False
+KELT-1_b,3.0,4.98,0.0277,0.0268,1.0,7.7,no significant trend,b_at_boundary,False
+MASCARA-4_b,4.0,4.02,-0.0046,0.0045,1.0,7.7,no significant trend,"t0_offset, nonlinear",False
+KELT-7_b,9.0,6.11,-0.0004,0.0005,0.9,-1.3,no significant trend,,False
+TOI-778_b,3.0,6.06,-0.0007,0.0009,0.9,-0.4,no significant trend,,False
+NGTS-33_b,3.0,1.71,0.0023,0.0033,0.7,-0.6,no significant trend,contamination_varies,False
+HAT-P-49_b,4.0,3.04,0.028,0.0495,0.6,0.3,no significant trend,"b_at_boundary, contamination_varies, shape_sign_mismatch, nonlinear",False
+HAT-P-56_b,5.0,2.15,-0.0013,0.0022,0.6,-1.2,no significant trend,"contamination_varies, shape_sign_mismatch",False
+HATS-56_b,6.0,4.9,-0.0012,0.0021,0.6,-1.5,no significant trend,contamination_varies,False
+TOI-1994_b,6.0,4.86,0.0024,0.0036,0.6,-1.4,no significant trend,contamination_varies,False
+TOI-615_b,3.0,4.02,0.0012,0.002,0.6,-0.7,no significant trend,contamination_varies,False
+WASP-17_b,3.0,5.9,0.0091,0.0145,0.6,-0.7,no significant trend,,False
+HATS-39_b,4.0,5.65,0.0055,0.012,0.5,-0.7,no significant trend,contamination_varies,False
+KELT-20_b,7.0,5.03,-0.0002,0.0005,0.5,-1.7,no significant trend,"contamination_varies, t0_offset",False
+HATS-70_b,6.0,5.72,0.0064,0.0174,0.4,-1.7,no significant trend,contamination_varies,False
+WASP-108_b,6.0,6.76,-0.0066,0.0157,0.4,-0.9,no significant trend,"b_at_boundary, contamination_varies, nonlinear",False
+WASP-178_b,4.0,4.97,-0.0009,0.0022,0.4,-0.7,no significant trend,"contamination_varies, nonlinear",False
+HATS-58_A_b,5.0,4.91,-0.0005,0.002,0.3,-1.5,no significant trend,contamination_varies,False
+KELT-19_A_b,2.0,5.93,-0.0006,0.0017,0.3,-0.6,no significant trend,t0_offset,False
+TOI-4773_b,3.0,3.65,-0.0006,0.0022,0.3,-1.0,no significant trend,contamination_varies,False
+TOI-5806_b,2.0,1.94,-0.0007,0.0028,0.3,-0.6,no significant trend,"grazing_degeneracy, t0_offset",False
+WASP-79_b,7.0,7.87,-0.0002,0.0007,0.3,-1.6,no significant trend,nonlinear,False
+HAT-P-6_b,2.0,1.99,0.0004,0.0027,0.2,-0.7,no significant trend,t0_offset,False
+HAT-P-14_b,5.0,4.1,-0.0001,0.0008,0.1,-1.6,no significant trend,,False
+KELT-21_b,5.0,3.05,-0.0037,0.0329,0.1,-1.4,no significant trend,"b_at_boundary, contamination_varies, nonlinear",False
+Kepler-1517_b,10.0,5.0,0.0007,0.0046,0.1,-2.3,no significant trend,"contamination_varies, shape_sign_mismatch",False
+TOI-2152_A_b,7.0,2.06,0.0006,0.0073,0.1,-1.9,no significant trend,contamination_varies,False
+WASP-172_b,5.0,4.97,0.0003,0.0027,0.1,-1.6,no significant trend,"contamination_varies, t0_offset",False
+HATS-64_b,4.0,4.93,-0.0005,0.0129,0.0,-1.4,no significant trend,,False
+KELT-17_b,5.0,2.07,0.0,0.0028,0.0,-1.6,no significant trend,t0_offset,False
+CoRoT-36_b,,,,,,,no result,,False
+CoRoT-3_b,,,,,,,no result,,False
+HAT-P-67_b,,,,,,,no result,,False
+HAT-P-69_b,,,,,,,no result,,False
+HD_2685_b,,,,,,,no result,,False
+K2-260_b,,,,,,,no result,,False
+KELT-18_b,,,,,,,no result,,False
+KELT-9_b,,,,,,,no result,,False
+KOI-13_b,,,,,,,no result,,False
+MASCARA-1_b,,,,,,,no result,,False
+TOI-1516_b,,,,,,,no result,,False
+TOI-159_b,,,,,,,no result,,False
+TOI-4153_b,,,,,,,no result,,False
+WASP-121_b,,,,,,,no result,,False
+WASP-188_b,,,,,,,no result,,False
+WASP-189_b,,,,,,,no result,,False

@@ -1,0 +1,79 @@
+/raid_ut2/home/jerome/github/research/project/quicklook/.venv/lib/python3.10/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+2026-12-10 15:25:30.588 | INFO     | quicklook.tql:__init__:490 - Generating quicklook for TIC157910432...
+2026-12-10 15:25:34.287 | INFO     | quicklook.tql:parse_exofop_info:714 - Catalog names:
+	TIC 157910432
+	2MASS J15024486-0301530
+	Gaia DR2 6339097679918871168
+	Gaia DR3 6339097679918871168
+	HD 133112
+	HIP 73608
+	TYC 5004-00900-1
+	UCAC4 435-060899
+	WASP-189
+	WISE J150244.84-030153.1
+2026-12-10 15:25:34.318 | INFO     | quicklook.tql:get_planet_params:1506 - Querying ephemeris for TIC157910432:
+2026-12-10 15:25:34.320 | INFO     | quicklook.tql:get_toi_ephem:1548 - Parameters for WASP-189 b:
+2026-12-10 15:25:34.320 | INFO     | quicklook.tql:get_toi_ephem:1564 - epoch: 2458926.541696, 0.1 d
+2026-12-10 15:25:34.320 | INFO     | quicklook.tql:get_toi_ephem:1564 - per: 2.724033, 0.1 d
+2026-12-10 15:25:34.320 | INFO     | quicklook.tql:get_toi_ephem:1564 - dur: 4.3336, 0.0054 hr
+2026-12-10 15:25:35.350 | WARNING  | quicklook.tql:query_simbad:875 - Simbad query failed (DALServiceError: Unable to access the capabilities endpoint at:
+- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found
+- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found
+
+This could mean:
+1. The service URL is incorrect
+2. The service is temporarily unavailable
+3. The service doesn't support this protocol
+4. If a 503 was encountered, retry after the suggested delay.
+); continuing without object type.
+2026-12-10 15:25:56.580 | INFO     | quicklook.tql:get_lc:972 - All available lightcurves:
+      author         mission  t_exptime
+0       SPOC  TESS Sector 51      120.0
+1  TESS-SPOC  TESS Sector 51      600.0
+2        QLP  TESS Sector 51      600.0
+3       TARS  TESS Sector 51      600.0
+2026-12-10 15:25:56.580 | INFO     | quicklook.tql:get_lc:981 - Available sectors: [51]
+2026-12-10 15:25:56.611 | INFO     | quicklook.tql:get_lc:1053 - Filtered lightcurves based on query ({'author': 'spoc', 'exptime': 120, 'sector': None}):
+  author         mission  t_exptime
+0   SPOC  TESS Sector 51      120.0
+2026-12-10 15:25:56.611 | INFO     | quicklook.tql:get_lc:1058 - Downloading all spoc lcs...
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/cli/app.py │
+│ :819 in run                                                                  │
+│                                                                              │
+│    816 │   │   │   raise typer.Exit(1)                                       │
+│    817 │   │   raise typer.Exit()                                            │
+│    818 │                                                                     │
+│ ❱  819 │   ql = TessQuickLook(                                               │
+│    820 │   │   target_name=target_name, sector=sector_arg,                   │
+│        pipeline=pipeline_lower, **ql_kwargs                                  │
+│    821 │   )                                                                 │
+│    822 │   _ = ql.plot_tql()                                                 │
+│                                                                              │
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/tql.py:523 │
+│ in __init__                                                                  │
+│                                                                              │
+│    520 │   │   # False skips the TESS TPF/Gaia/DSS neighbor panel (e.g.      │
+│        non-TESS light curves).                                               │
+│    521 │   │   self.neighbor_check = neighbor_check                          │
+│    522 │   │   self._check_cancel("before light-curve download")             │
+│ ❱  523 │   │   self.raw_lc = self.get_lc(                                    │
+│    524 │   │   │   author=pipeline,                                          │
+│    525 │   │   │   sector=sector,                                            │
+│    526 │   │   │   exptime=self.exptime,  # cadence=cadence                  │
+│                                                                              │
+│ /raid_ut2/home/jerome/github/research/project/quicklook/quicklook/tql.py:106 │
+│ 1 in get_lc                                                                  │
+│                                                                              │
+│   1058 │   │   │   │   logger.info(msg)                                      │
+│   1059 │   │   │   filtered_sectors = self.get_unique_sectors(search_result) │
+│   1060 │   │   │   if len(filtered_sectors) <= 1:                            │
+│ ❱ 1061 │   │   │   │   raise NoDataError(f"Only {len(filtered_sectors)}      │
+│        sector is available.")                                                │
+│   1062 │   │   │   lc = self._download_with_retry(                           │
+│   1063 │   │   │   │   lambda: self._stitch_masked(search_result,            │
+│        kwargs["author"])                                                     │
+│   1064 │   │   │   )                                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+NoDataError: Only 1 sector is available.

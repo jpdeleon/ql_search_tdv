@@ -1,0 +1,1 @@
+/mnt_ut2/raid_ut2/home/jerome/github/research/project/quicklook/.venv/bin/quicklook run --name TIC22529346 --sector all --exptime 120 --period-limits 1.21118 1.33867 --tdv-search --tdv-mode planet --flatten-method notch --cores 1 --verbose --save --outdir benchmarks/precession_nexsci/rerun_notch_gp/WASP-121_b
