@@ -1,0 +1,35 @@
+# Expanded search for duration trends
+
+The December 10 baseline contains 7,299 frozen candidate signals and 321 measured duration slopes. The archive lookup covered 6,697 signals with fewer than three measured seasons. The observation index, per-signal coverage decisions and selected product paths are retained here. The 8,565 distinct requested files cover 1,937 candidate signals on 1,838 hosts. A predicted transit only establishes an opportunity to measure a duration. Gaps, quality flags, depth and duration precision determine whether a season actually contributes.
+
+The selection uses Kepler long-cadence light curves and TESS SPOC 120-second products. Within each archive season, candidate products must cover a transit and both baseline wings. Select missing products in descending order of predicted events until the combined files cover at least two even and two odd transits. For a previously unmeasured season with sufficient predicted events in the cache, a new product must add at least one distinct event. A target must have three qualifying seasons before any downloads are selected.
+
+## Timing check
+
+Repeat each fit on the flux samples common to the original and timing-adjusted windows. Scan event time over the smaller of 0.1 day, a quarter period and 0.6 catalog durations. Require an interior peak, a chi-squared improvement of at least 16 and three in-transit cadences. Use the median measured offset for unconstrained events. Record each offset, the slopes from omitting individual seasons, and the even/odd slopes for both fits. A survivor needs a measurable offset and must pass the original three-sigma, omission and parity criteria in both fits, in the same direction.
+
+The three original leads were checked before the expansion. TOI-4505.01 retained a positive timing-adjusted slope at 6.07σ. TOI-2192.01 and TOI-3475.01 fell to 1.77σ and 1.87σ. Neither retained the slope direction under every season omission. [Original timing checks](../original_timing/timing_checks.csv) · [Season omissions](../original_timing/timing_seasons.csv)
+
+## Reproduction
+
+Run from the repository root with the Quicklook environment. The products CSV freezes the download decision against the pre-expansion cache. The screening manifest freezes the full file list used, including previously cached photometry. The half-year season grouping, duration fits, minimum significance, parity and season-omission criteria are shared with the baseline.
+
+```sh
+export PYTHONPATH=.
+py=../quicklook/.venv/bin/python
+base=survey/candidate_extension
+out=$base/expanded
+run=runs/extension_expansion
+mkdir -p "$run"
+scripts/limits.sh 4 "$py" -m scripts.candidate_extension.fetch "$out/products.csv" "$run/downloads.csv" --resume
+scripts/limits.sh 1 "$py" -m scripts.candidate_extension.retry "$out/products.csv" "$run/downloads.csv" "$run/retried.csv" "$run/listings"
+scripts/limits.sh 12 "$py" scripts/search_candidate_extension.py --inputs "$out/inputs.csv.gz" --out "$run/replay" --workers 12
+scripts/limits.sh 5 "$py" -m scripts.candidate_extension.timing "$run/replay/leads.csv" "$run/replay" --inputs "$out/inputs.csv.gz" --workers 5
+scripts/limits.sh 1 "$py" -m scripts.candidate_extension.accounting "$base" "$run/replay"
+```
+
+To replay the coverage plan, use the pre-expansion cache and run the following command with the frozen observation index.
+
+```sh
+scripts/limits.sh 1 "$py" -m scripts.candidate_extension.plan "$out/observations.csv.gz" "$run/plan_replay" --cache /path/to/pre-expansion/mastDownload
+```

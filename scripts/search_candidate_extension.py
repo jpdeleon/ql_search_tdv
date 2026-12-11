@@ -16,12 +16,34 @@ SURVEY = ROOT / "survey"
 YEAR = 365.25
 
 
-def catalog(cache):
+def cached_products(cache, manifest=None):
+    """Index mission light curves once, optionally replaying an exact file list."""
     hosts = defaultdict(list)
-    for directory in (cache / "Kepler").glob("kplr*_lc_*"):
-        hosts["Kepler", int(directory.name[4:13])].append(directory)
-    for directory in (cache / "TESS").glob("tess*-s*-*-*-s"):
-        hosts["TESS", int(directory.name.split("-")[2])].append(directory)
+    if manifest is None:
+        paths = (
+            p
+            for pattern in (
+                "Kepler/kplr*_lc_*/*_llc.fits",
+                "TESS/tess*-s*-*-*-s/*_lc.fits",
+            )
+            for p in cache.glob(pattern)
+        )
+    else:
+        paths = (cache / rel for rel in pd.read_csv(manifest).path)
+    for path in paths:
+        directory = path.parent.name
+        mission = path.parent.parent.name
+        host = (
+            int(directory[4:13])
+            if mission == "Kepler"
+            else int(directory.split("-")[2])
+        )
+        hosts[mission, host].append(path)
+    return hosts
+
+
+def catalog(cache, manifest=None, save_manifest=None):
+    hosts = cached_products(cache, manifest)
     kois = pd.read_csv(SURVEY / "sample/koi_candidates.csv")
     tois = pd.read_csv(SURVEY / "sample/toi_candidates.csv")
     controls = pd.read_csv(SURVEY / "controls/controls.csv")
@@ -40,8 +62,26 @@ def catalog(cache):
             known_periods[mission, int(getattr(row, key))].append(
                 (row.period, row.epoch_bjd, row.duration_d)
             )
+    gallery = pd.read_csv(SURVEY / "sample/gallery_hot_star.csv")
+    for g in gallery.itertuples():
+        known_periods["TESS", int(g.tic_id)].append((g.period_days, np.nan, np.nan))
+    if save_manifest:
+        wanted = {("Kepler", h) for h in kois.kepid} | {("TESS", h) for h in tois.tid}
+        paths = sorted(
+            str(path.relative_to(cache)) for key in wanted for path in hosts[key]
+        )
+        pd.DataFrame({"path": paths}).to_csv(
+            save_manifest, index=False, compression={"method": "gzip", "mtime": 0}
+        )
     jobs = []
-    names = set(controls.signal)
+    names = set(controls.signal) | set(gallery.pl_name)
+    # Agol includes an unmatched TOI designation without a planet ephemeris.
+    # Hold candidates on that host until the control identity can be resolved.
+    unresolved_toi = set(
+        controls.loc[controls.status.eq("unmatched"), "signal"]
+        .str.extract(r"^(TOI-\d+)(?: [b-z])?$", expand=False)
+        .dropna()
+    )
     for frame, mission in [(kois, "Kepler"), (tois, "TESS")]:
         for r in frame.itertuples():
             if mission == "Kepler":
@@ -60,7 +100,6 @@ def catalog(cache):
                     r.pl_tranmid,
                     r.pl_trandurh / 24,
                 )
-            directories = hosts[mission, host]
             files = []
             others = known_periods[mission, host]
             near = (abs(known.dec - r.dec) < 4 / 3600) & (
@@ -72,23 +111,20 @@ def catalog(cache):
             periods = [p for p, _, _ in others] + list(
                 known.loc[near, "pl_orbper"].dropna()
             )
-            if label in names or any(
-                abs(period / p - factor) < 0.002 * factor
-                for p in periods
-                for factor in (0.5, 1, 2)
+            if (
+                label in names
+                or label.partition(".")[0] in unresolved_toi
+                or any(
+                    abs(period / p - factor) < 0.002 * factor
+                    for p in periods
+                    for factor in (0.5, 1, 2)
+                )
             ):
                 status = "known_or_alias"
             elif not np.isfinite(period + epoch + dur) or not 0 < dur < period / 5:
                 status = "invalid_or_high_duty_ephemeris"
-            elif not directories or (mission == "TESS" and len(directories) < 3):
-                status = "insufficient_cached_segments"
             else:
-                pattern = "*_llc.fits" if mission == "Kepler" else "*_lc.fits"
-                files = [
-                    path
-                    for directory in directories
-                    for path in directory.glob(pattern)
-                ]
+                files = hosts[mission, host]
                 status = "queued" if len(files) >= 3 else "insufficient_cached_segments"
             jobs.append(
                 (
@@ -262,54 +298,60 @@ def search(job):
     measurements = []
     try:
         parts = list(seasons(event_series(files, mission, p, e, d, others)))
-        if len(parts) < 3:
-            return dict(row, status="under_three_seasons"), []
-        splits = [[], []]
-        for group in parts:
-            t = np.mean([(s[0] + s[1]) / 2 for s in group])
-            data = np.concatenate([s[3] for s in group])
-            cad = np.median([s[2] for s in group])
-            m = measure(data, d, cad)
-            if m is None:
-                continue
-            measurements.append(
-                dict(
-                    signal=label,
-                    bjd=t,
-                    t14_min=m[0],
-                    error_min=m[1],
-                    depth=m[2],
-                    n_transits=len(set(data[:, 3])),
-                )
-            )
-            for parity in (0, 1):
-                v = measure(data, d, cad, parity)
-                if v:
-                    splits[parity].append((t, *v[:2]))
-        values = [(r["bjd"], r["t14_min"], r["error_min"]) for r in measurements]
-        if len(values) < 3:
-            return dict(row, status="under_three_measured_seasons"), measurements
-        slope, err = trend(values)
-        parity = [trend(v)[0] if len(v) >= 3 else np.nan for v in splits]
-        drop = [trend(values[:i] + values[i + 1 :])[0] for i in range(len(values))]
-        same_drop = all(s * slope > 0 for s in drop)
-        same_split = all(s * slope > 0 for s in parity)
-        sig = abs(slope) / err
-        return dict(
-            row,
-            status="screened",
-            seasons=len(values),
-            slope_min_yr=slope,
-            slope_error=err,
-            sigma=sig,
-            drop_season_same_sign=same_drop,
-            even_slope=parity[0],
-            odd_slope=parity[1],
-            split_same_sign=same_split,
-            lead=sig >= 3 and same_drop and same_split,
-        ), measurements
+        return screen_seasons(parts, d, row)
     except (ValueError, OSError, KeyError, np.linalg.LinAlgError) as exc:
         return dict(row, status="error", detail=str(exc)), measurements
+
+
+def screen_seasons(parts, d, row):
+    label = row["signal"]
+    measurements = []
+    if len(parts) < 3:
+        return dict(row, status="under_three_seasons"), []
+    splits = [[], []]
+    for group in parts:
+        t = np.mean([(s[0] + s[1]) / 2 for s in group])
+        data = np.concatenate([s[3] for s in group])
+        cad = np.median([s[2] for s in group])
+        m = measure(data, d, cad)
+        if m is None:
+            continue
+        measurements.append(
+            dict(
+                signal=label,
+                bjd=t,
+                t14_min=m[0],
+                error_min=m[1],
+                depth=m[2],
+                n_transits=len(set(data[:, 3])),
+            )
+        )
+        for parity in (0, 1):
+            v = measure(data, d, cad, parity)
+            if v:
+                splits[parity].append((t, *v[:2]))
+    values = [(r["bjd"], r["t14_min"], r["error_min"]) for r in measurements]
+    if len(values) < 3:
+        return dict(row, status="under_three_measured_seasons"), measurements
+    slope, err = trend(values)
+    parity = [trend(v)[0] if len(v) >= 3 else np.nan for v in splits]
+    drop = [trend(values[:i] + values[i + 1 :])[0] for i in range(len(values))]
+    same_drop = all(s * slope > 0 for s in drop)
+    same_split = all(s * slope > 0 for s in parity)
+    sig = abs(slope) / err
+    return dict(
+        row,
+        status="screened",
+        seasons=len(values),
+        slope_min_yr=slope,
+        slope_error=err,
+        sigma=sig,
+        drop_season_same_sign=same_drop,
+        even_slope=parity[0],
+        odd_slope=parity[1],
+        split_same_sign=same_split,
+        lead=sig >= 3 and same_drop and same_split,
+    ), measurements
 
 
 if __name__ == "__main__":
@@ -318,12 +360,15 @@ if __name__ == "__main__":
         "--cache", type=Path, default=Path.home() / ".lightkurve/cache/mastDownload"
     )
     ap.add_argument("--workers", type=int, default=1)
+    ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--inputs", type=Path, help="Replay a cached product manifest")
+    ap.add_argument("--write-inputs", type=Path, help="Freeze catalog paths as CSV.gz")
     args = ap.parse_args()
     import os
 
     if not 1 <= args.workers <= min(30, len(os.sched_getaffinity(0))):
         ap.error("workers must fit the pinned CPU ceiling")
-    jobs = catalog(args.cache)
+    jobs = catalog(args.cache, args.inputs, args.write_inputs)
     ledger = [search(j)[0] for j in jobs if j[-1] != "queued"]
     todo = [j for j in jobs if j[-1] == "queued"]
     print(f"{len(todo)} queued of {len(jobs)} frozen candidates", flush=True)
@@ -334,11 +379,11 @@ if __name__ == "__main__":
             rows.extend(m)
             if i % 100 == 0:
                 print(f"{i}/{len(todo)}", flush=True)
-    OUT.mkdir(exist_ok=True, parents=True)
+    args.out.mkdir(exist_ok=True, parents=True)
     df = pd.DataFrame(ledger).sort_values("signal")
-    df.to_csv(OUT / "ledger.csv", index=False)
-    pd.DataFrame(rows).to_csv(OUT / "season_durations.csv", index=False)
+    df.to_csv(args.out / "ledger.csv", index=False)
+    pd.DataFrame(rows).to_csv(args.out / "season_durations.csv", index=False)
     leads = df[df.lead.eq(True)].sort_values("sigma", ascending=False)
-    leads.to_csv(OUT / "leads.csv", index=False)
+    leads.to_csv(args.out / "leads.csv", index=False)
     print(df.status.value_counts().to_string(), flush=True)
     print(leads.to_string(index=False), flush=True)

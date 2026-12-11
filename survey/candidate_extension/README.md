@@ -28,4 +28,4 @@ Of 7,299 input signals, 1,135 entered the photometry search. Of these, 490 lacke
 | TOI-3475.01 | +3.25 ± 0.97 | 3.35σ |
 | TOI-2192.01 | +4.45 ± 1.36 | 3.27σ |
 
-With three seasons, removing one tests only the direction between the remaining pair. The duration uncertainties and significances are conditional on this photometric model. The confirmed-planet survey's recovery statistics apply to its Quicklook pipeline. This exploratory trapezoid screen has not been calibrated on the published-TDV control sample.
+With three seasons, removing one tests only the direction between the remaining pair. The duration uncertainties and significances are conditional on this photometric model. The confirmed-planet survey's recovery statistics apply to its Quicklook pipeline. For subsequent calibration and control runs, see [the Agol recovery benchmark](../../benchmarks/agol_recovery/) and [native CLI results](../../benchmarks/agol_cli/). The candidate expansion and its paired timing checks are documented [here](expanded/README.md).
