@@ -4,6 +4,8 @@ The December 10 baseline contains 7,299 frozen candidate signals and 321 measure
 
 The selection uses Kepler long-cadence light curves and TESS SPOC 120-second products. Within each archive season, candidate products must cover a transit and both baseline wings. Select missing products in descending order of predicted events until the combined files cover at least two even and two odd transits. For a previously unmeasured season with sufficient predicted events in the cache, a new product must add at least one distinct event. A target must have three qualifying seasons before any downloads are selected.
 
+The acquisition audit matched all 8,565 planned products to the frozen screen manifest. It records 5,412 downloaded Kepler light curves, 3,147 downloaded TESS light curves, and six cached Kepler files. Fourteen partial Kepler quarters had nonstandard archive filenames. The bucket listings resolved all fourteen. The complete input manifest contains 19,580 distinct paths, including other previously cached photometry. [Acquisition ledger](acquisition.csv.gz) · [Partial-quarter retry results](retried.csv) · [Full screen inputs](inputs.csv.gz)
+
 ## Timing check
 
 Repeat each fit on the flux samples common to the original and timing-adjusted windows. Scan event time over the smaller of 0.1 day, a quarter period and 0.6 catalog durations. Require an interior peak, a chi-squared improvement of at least 16 and three in-transit cadences. Use the median measured offset for unconstrained events. Record each offset, the slopes from omitting individual seasons, and the even/odd slopes for both fits. A survivor needs a measurable offset and must pass the original three-sigma, omission and parity criteria in both fits, in the same direction.
