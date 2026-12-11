@@ -61,6 +61,8 @@ def outcome(row, root):
         ),
         db_dt_per_yr=d.get("tdv_db_dt"),
         db_dt_error_per_yr=d.get("tdv_db_dt_err"),
+        ttv_detected=d.get("ttv_detected"),
+        ttv_robust_pvalue=d.get("ttv_pvalue_robust"),
         baseline_yr=d.get("tdv_baseline_yr"),
         delta_bic=d.get("tdv_delta_bic"),
         geometry_flag=d.get("tdv_candidate"),
