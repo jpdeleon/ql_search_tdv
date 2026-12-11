@@ -1,0 +1,1 @@
+/mnt_ut2/raid_ut2/home/jerome/github/research/project/quicklook/.venv/bin/quicklook run --name TIC204698337 --sectors 63,90,101 --exptime 120 --period-limits 7.82401513 8.647595670000001 --tdv-mode planet --tdv-search --flatten-method biweight --cores 1 --save --verbose --outdir benchmarks/agol_cli/native/TOI-2535_b --ttv-search

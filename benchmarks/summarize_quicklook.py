@@ -24,9 +24,7 @@ def summarize(folder, clean):
     tic = cmd[cmd.index("--name") + 1]
     log = (folder / "run.log").read_text()
     timestamps = re.findall(r"^(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d\.\d+)", log, re.M)
-    if not timestamps:
-        raise ValueError(f"No timestamped run log in {folder}")
-    start = datetime.fromisoformat(timestamps[0]).timestamp()
+    start = datetime.fromisoformat(timestamps[0]).timestamp() if timestamps else None
     saved = {Path(p.strip()).name for p in re.findall(r" - Saved: (.+)", log)}
     current = sorted(p for p in folder.iterdir() if p.name in saved and p.is_file())
     missing = saved - {p.name for p in current}
@@ -45,6 +43,7 @@ def summarize(folder, clean):
             and not p.is_symlink()
             and p.is_file()
             and p.name not in saved
+            and start is not None
             and p.stat().st_mtime < start
         ):
             p.unlink()
