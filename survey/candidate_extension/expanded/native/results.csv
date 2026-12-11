@@ -1,0 +1,5 @@
+target,method,exptime_s,status,result,duration_slope_min_yr,impact_parameter_slope_per_yr,flags,error,missing_products
+TOI-1114.01,notch,120,candidate,b drifts at 3.9 sigma (dBIC=55.9),1.161 ± 0.2992,-0.004866 ± 0.001246,,,
+TOI-211.01,notch,120,TDV diagnostic,"no significant trend (0.2 sigma, dBIC=-1.5)",0.03729 ± 0.4585,0.0003448 ± 0.001409,"grazing_degeneracy,shape_sign_mismatch",,
+TOI-4505.01,notch,120,TDV diagnostic,"no significant trend (1.1 sigma, dBIC=34.6); excluded: S33 mid_time_at_bound, S68 mid_time_at_bound, S98 mid_time_at_bound",1.284 ± 8.104,0.006845 ± 0.006449,"excluded_sectors,grazing_degeneracy,contamination_varies,t0_offset,shape_sign_mismatch,nonlinear",,
+TOI-502.01,notch,120,candidate,b drifts at 3.9 sigma (dBIC=14.2),2.662 ± 0.3103,-0.003751 ± 0.0009508,"t0_offset,depth_change",,

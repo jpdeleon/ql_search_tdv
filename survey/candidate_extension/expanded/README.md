@@ -22,6 +22,19 @@ The frozen population remains 7,299. Of 3,088 signals with enough files to attem
 
 ¹ Both fits use identical flux samples. The initial screen can use more samples. All seven leads passed the parity direction test in both timing modes. For a three-season lead, omitting one season leaves a slope between two measurements. [Paired checks](timing_checks.csv) · [Season durations and omission slopes](timing_seasons.csv) · [Event offsets](timing_offsets.csv)
 
+## Native Quicklook validation
+
+All four timing survivors were run with the native planet TDV and TTV searches on the pinned 120-second SPOC sectors. The catalog period set the ±5% TLS search interval. The recovered TLS period and the duration sign and significance were audited from the saved HDF5. Positive duration slopes mean that the fitted transits lengthen.
+
+| Signal | TLS period (d) | Relative period error | Native duration slope (min/yr) | Duration σ | Geometry flag | TTV flag | Manual vetting |
+|---|---:|---:|---:|---:|---|---|---|
+| [TOI-502.01](native/TOI-502.01/summary.md) | 2.9412498 | 0.00067% | +2.66 ± 0.31 | 8.58 | Yes | No | [Packet](../../../for_manual_vetting/TOI-502.01/TESS_120_pdcsap/README.md) |
+| [TOI-1114.01](native/TOI-1114.01/summary.md) | 2.4887732 | 0.00006% | +1.16 ± 0.30 | 3.88 | Yes | No | [Packet](../../../for_manual_vetting/TOI-1114.01/TESS_120_pdcsap/README.md) |
+| [TOI-4505.01](native/TOI-4505.01/summary.md) | 19.4726989 | 0.00164% | +1.28 ± 8.10 | 0.16 | No | Yes | Below native cut |
+| [TOI-211.01](native/TOI-211.01/summary.md) | 6.5638665 | 0.00002% | +0.04 ± 0.46 | 0.08 | No | Yes | Below native cut |
+
+The duration and geometry columns use separate native fit outputs. The TTV flag records the final native timing verdict. For TOI-502.01 the raw timing test was significant, but Quicklook rejected the TTV flag because the median per-transit signal-to-noise ratio was 9.0, below its threshold of 10. TOI-211.01 illustrates why both fits matter. Its paired seasonal slope passed at 3.53σ, but its native duration slope was consistent with zero while the timing test detected variations. TOI-4505.01 retained its positive trend in the paired screen at 6.07σ, while the native fit measured +1.28 ± 8.10 min/yr across 27 fitted sectors over 5.17 years and detected timing variations. The packet links identify discovery leads for manual review. [Machine-readable outcomes](native/outcomes.csv) · [CLI input manifest](native/targets.csv)
+
 ## Timing check
 
 Repeat each fit on the flux samples common to the original and timing-adjusted windows. Scan event time over the smaller of 0.1 day, a quarter period and 0.6 catalog durations. Require an interior peak, a chi-squared improvement of at least 16 and three in-transit cadences. Use the median measured offset for unconstrained events. Record each offset, the slopes from omitting individual seasons, and the even/odd slopes for both fits. A survivor needs a measurable offset and must pass the original three-sigma, omission and parity criteria in both fits, in the same direction.
