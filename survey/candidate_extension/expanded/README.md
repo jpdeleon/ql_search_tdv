@@ -6,6 +6,22 @@ The selection uses Kepler long-cadence light curves and TESS SPOC 120-second pro
 
 The acquisition audit matched all 8,565 planned products to the frozen screen manifest. It records 5,412 downloaded Kepler light curves, 3,147 downloaded TESS light curves, and six cached Kepler files. Fourteen partial Kepler quarters had nonstandard archive filenames. The bucket listings resolved all fourteen. The complete input manifest contains 19,580 distinct paths, including other previously cached photometry. [Acquisition ledger](acquisition.csv.gz) · [Partial-quarter retry results](retried.csv) · [Full screen inputs](inputs.csv.gz)
 
+## Expanded screen results
+
+The frozen population remains 7,299. Of 3,088 signals with enough files to attempt a duration fit, 862 yielded a slope. The archive expansion added 103 measurable KOIs and 438 measurable TOIs, retaining every previous slope. Seven TESS signals passed the unchanged screen. Four appeared for the first time. None of the 113 measurable KOIs passed. [Counts by mission](counts.csv) · [Signal-by-signal changes](changes.csv.gz) · [Initial leads](leads.csv)
+
+| Signal | Screen membership | Seasons | Fixed σ¹ | Adjusted σ¹ | Adjusted slope (min/yr) | Paired checks |
+|---|---|---:|---:|---:|---:|---|
+| TOI-502.01 | New | 3 | 7.79 | 6.81 | +4.91 ± 0.72 | Passed |
+| TOI-4505.01 | Original | 3 | 4.69 | 6.07 | +17.66 ± 2.91 | Passed |
+| TOI-1114.01 | New | 5 | 4.24 | 5.25 | +2.25 ± 0.43 | Passed |
+| TOI-211.01 | New | 4 | 3.20 | 3.53 | +2.55 ± 0.72 | Passed |
+| TOI-2954.01 | New | 3 | 3.14 | 2.74 | +3.84 ± 1.40 | Below 3σ |
+| TOI-3475.01 | Original | 3 | 3.34 | 1.87 | +2.24 ± 1.20 | Below 3σ, season omission changes sign |
+| TOI-2192.01 | Original | 3 | 3.25 | 1.77 | +2.02 ± 1.14 | Below 3σ, season omission changes sign |
+
+¹ Both fits use identical flux samples. The initial screen can use more samples. All seven leads passed the parity direction test in both timing modes. For a three-season lead, omitting one season leaves a slope between two measurements. [Paired checks](timing_checks.csv) · [Season durations and omission slopes](timing_seasons.csv) · [Event offsets](timing_offsets.csv)
+
 ## Timing check
 
 Repeat each fit on the flux samples common to the original and timing-adjusted windows. Scan event time over the smaller of 0.1 day, a quarter period and 0.6 catalog durations. Require an interior peak, a chi-squared improvement of at least 16 and three in-transit cadences. Use the median measured offset for unconstrained events. Record each offset, the slopes from omitting individual seasons, and the even/odd slopes for both fits. A survivor needs a measurable offset and must pass the original three-sigma, omission and parity criteria in both fits, in the same direction.

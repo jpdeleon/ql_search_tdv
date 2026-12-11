@@ -53,7 +53,8 @@ def outcome(row, root):
             d["ticid"] == tic
             and (row["mission"] != "TESS" or tic == int(row["host_id"]))
             and d["exptime"] == int(option("--exptime"))
-            and d["pipeline"] == "spoc"
+            and d["pipeline"].lower()
+            == (option("--pipeline").lower() if "--pipeline" in cmd else "spoc")
             and d["flatten_method"] == option("--flatten-method")
             and sorted(d["sector"]) == expected_sectors
         ),

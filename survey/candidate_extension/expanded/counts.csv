@@ -1,0 +1,7 @@
+mission,measure,before,after,gained,lost,retained
+Kepler,measured,10,113,103,0,10
+TESS,measured,311,749,438,0,311
+all,measured,321,862,541,0,321
+Kepler,lead,0,0,0,0,0
+TESS,lead,3,7,4,0,3
+all,lead,3,7,4,0,3
