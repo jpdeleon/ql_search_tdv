@@ -62,3 +62,45 @@ def test_accounting_separates_gains_from_losses():
     assert counts.set_index(["mission", "measure"]).loc[
         ("all", "lead"), ["gained", "lost"]
     ].tolist() == [2, 1]
+
+
+def test_native_duration_and_geometry_are_reported_independently(tmp_path):
+    import json
+    import h5py
+    from scripts.candidate_extension.native import outcome
+
+    lead = dict(
+        signal="TOI-test",
+        mission="TESS",
+        host_id="42",
+        period_days="10",
+        slope_min_yr="1",
+    )
+    folder = tmp_path / lead["signal"]
+    folder.mkdir()
+    (folder / "exit.txt").write_text("0")
+    (folder / "command.sh").write_text(
+        "quicklook run --name TIC42 --sectors 1,9,35 --exptime 120 --flatten-method notch"
+    )
+    scalars = dict(
+        ticid=42,
+        period=10.0,
+        sector=[1, 9, 35],
+        exptime=120,
+        pipeline="spoc",
+        flatten_method="notch",
+        tdv_candidate=False,
+        tdv_dt14_dt=0.002,
+        tdv_dt14_dt_err=0.0004,
+    )
+    with h5py.File(folder / "test_tls.h5", "w") as h:
+        h.attrs["_scalar_data"] = json.dumps(scalars)
+    assert not outcome(lead, tmp_path)["eligible_for_vetting"]
+    (folder / "test_tdv.png").write_bytes(b"\x89PNG\r\n\x1a\n")
+    match = outcome(lead, tmp_path)
+    assert match["eligible_for_vetting"] and match["geometry_flag"] is False
+    assert match["duration_sigma"] == 5.0
+    wrong = outcome(dict(lead, period_days="20"), tmp_path)
+    assert not wrong["eligible_for_vetting"] and not wrong["period_matches"]
+    assert not outcome(dict(lead, host_id="11"), tmp_path)["input_matches"]
+    assert not outcome(dict(lead, slope_min_yr="-1"), tmp_path)["eligible_for_vetting"]
