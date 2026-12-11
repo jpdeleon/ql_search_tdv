@@ -1,0 +1,5 @@
+signal,screen_mission,expected_period_d,timing_slope_min_yr,eligible_for_vetting,exit_code,tic,hdf5,tdv_png,fitted_sectors,period_d,period_fractional_error,period_matches,input_matches,db_dt_per_yr,db_dt_error_per_yr,baseline_yr,delta_bic,geometry_flag,geometry_reason,flags,duration_min_yr,error_min_yr,duration_sigma,same_sign,status
+TOI-1114.01,TESS,2.4887717,2.2507337902759263,True,0,409934330,TIC409934330_s13+27+67+93+101_pdcsap_sc_tls.h5,TIC409934330_s13+27+67+93+101_pdcsap_sc_tdv.png,"13.0,27.0,67.0,93.0,101.0",2.488773206984166,6.05513220008902e-07,True,True,-0.004865980342526284,0.0012464745384111109,6.6844954116591015,55.938568852388556,True,b drifts at 3.9 sigma (dBIC=55.9),,1.16139960568138,0.2992162793425111,3.8814719848579253,True,native duration trend confirmed
+TOI-211.01,TESS,6.5638651,2.552024128101944,False,,,,,,,,,,,,,,,,,,,,,pending native run
+TOI-4505.01,TESS,19.4723789,17.66229433795583,False,,,,,,,,,,,,,,,,,,,,,pending native run
+TOI-502.01,TESS,2.9412694,4.907858960217762,False,,,,,,,,,,,,,,,,,,,,,pending native run

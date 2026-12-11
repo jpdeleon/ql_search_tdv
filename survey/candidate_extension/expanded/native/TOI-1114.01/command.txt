@@ -1,0 +1,1 @@
+MEMORY_PER_CPU_GB=20 scripts/limits.sh 1 ../quicklook/.venv/bin/quicklook run --name TIC409934330 --sectors 13,27,67,93,101 --exptime 120 --pipeline spoc --period-limits 2.364333115 2.613210285 --tdv-mode planet --tdv-search --ttv-search --pg-method ls --flatten-method notch --cores 1 --save --verbose --outdir survey/candidate_extension/expanded/native/TOI-1114.01
