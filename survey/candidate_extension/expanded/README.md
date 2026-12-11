@@ -12,6 +12,8 @@ The three original leads were checked before the expansion. TOI-4505.01 retained
 
 ## Reproduction
 
+The timing scan and native CLI used Quicklook commit [64fbc081](https://github.com/jpdeleon/quicklook/commit/64fbc0814b4335a11a664748659a52cfcad32a9c) with Python 3.10.20. Package versions were numpy 2.2.6, scipy 1.15.3, astropy 6.1.7, lightkurve 2.6.0, pandas 2.3.3, h5py 3.16.0, transitleastsquares 2.3.0.
+
 Run from the repository root with the Quicklook environment. The products CSV freezes the download decision against the pre-expansion cache. The screening manifest freezes the full file list used, including previously cached photometry. The half-year season grouping, duration fits, minimum significance, parity and season-omission criteria are shared with the baseline.
 
 ```sh
@@ -27,6 +29,8 @@ scripts/limits.sh 12 "$py" scripts/search_candidate_extension.py --inputs "$out/
 scripts/limits.sh 5 "$py" -m scripts.candidate_extension.timing "$run/replay/leads.csv" "$run/replay" --inputs "$out/inputs.csv.gz" --workers 5
 scripts/limits.sh 1 "$py" -m scripts.candidate_extension.accounting "$base" "$run/replay"
 ```
+
+The native CLI commands are recorded in each target directory as `command.txt` and can be replayed with Bash from the repository root. The native audit requires the saved TIC, sectors, cadence, pipeline and detrending to match. The TLS period must agree to within 0.05%. A three-sigma native duration slope in the same direction qualifies a target for manual duration vetting. The independent impact-parameter flag and its slope describe the geometric evidence.
 
 To replay the coverage plan, use the pre-expansion cache and run the following command with the frozen observation index.
 

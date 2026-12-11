@@ -79,7 +79,7 @@ def test_native_duration_and_geometry_are_reported_independently(tmp_path):
     folder = tmp_path / lead["signal"]
     folder.mkdir()
     (folder / "exit.txt").write_text("0")
-    (folder / "command.sh").write_text(
+    (folder / "command.txt").write_text(
         "quicklook run --name TIC42 --sectors 1,9,35 --exptime 120 --flatten-method notch"
     )
     scalars = dict(
@@ -104,3 +104,26 @@ def test_native_duration_and_geometry_are_reported_independently(tmp_path):
     assert not wrong["eligible_for_vetting"] and not wrong["period_matches"]
     assert not outcome(dict(lead, host_id="11"), tmp_path)["input_matches"]
     assert not outcome(dict(lead, slope_min_yr="-1"), tmp_path)["eligible_for_vetting"]
+
+
+def test_acquisition_tracks_partial_quarter_and_shared_product_once():
+    import pytest
+
+    products = pd.DataFrame(
+        [("a", "Kepler", 1, 4), ("a", "Kepler", 1, 4), ("b", "TESS", 2, 3)],
+        columns=["path", "mission", "host", "segment"],
+    )
+    first = pd.DataFrame(
+        [("a", "failed", 0, "404"), ("b", "downloaded", 8, "")],
+        columns=["path", "status", "bytes", "detail"],
+    )
+    retry_log = pd.DataFrame(
+        [("a", "replacement", "downloaded", 6, "")],
+        columns=["planned_path", "path", "status", "bytes", "detail"],
+    )
+    inputs = pd.DataFrame({"path": ["replacement", "b", "previously_cached"]})
+    actual = accounting.acquired(products, first, retry_log, inputs)
+    assert list(actual.path) == ["replacement", "b"]
+    assert actual.bytes.sum() == 14
+    with pytest.raises(ValueError, match="missing from the screen"):
+        accounting.acquired(products, first, retry_log, inputs.iloc[1:])

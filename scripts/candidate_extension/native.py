@@ -26,7 +26,7 @@ def outcome(row, root):
     result["exit_code"] = int((folder / "exit.txt").read_text())
     if result["exit_code"]:
         return dict(result, status="native process failed")
-    cmd = shlex.split((folder / "command.sh").read_text())
+    cmd = shlex.split((folder / "command.txt").read_text())
 
     def option(name):
         return cmd[cmd.index(name) + 1]
