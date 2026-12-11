@@ -8,6 +8,7 @@ from pathlib import Path
 import shlex
 
 import h5py
+from PIL import Image
 
 from tdvsurvey.runner import PERIOD_MATCH
 
@@ -79,9 +80,16 @@ def outcome(row, root):
             duration_sigma=abs(slope) / error,
             same_sign=slope * float(row["slope_min_yr"]) > 0,
         )
-    if not diag.is_file() or diag.stat().st_size == 0:
-        status = "missing native TDV PNG"
-    elif not result["input_matches"] or not result["period_matches"]:
+    if not diag.is_file():
+        return dict(result, status="missing native TDV PNG")
+    try:
+        with Image.open(diag) as image:
+            if image.format != "PNG":
+                return dict(result, status="invalid native TDV PNG")
+            image.verify()
+    except (OSError, SyntaxError):
+        return dict(result, status="invalid native TDV PNG")
+    if not result["input_matches"] or not result["period_matches"]:
         status = "input or period mismatch"
     elif result.get("duration_sigma", 0) < 3 or not result.get("same_sign"):
         status = "native duration trend unconfirmed"

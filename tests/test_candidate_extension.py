@@ -97,6 +97,10 @@ def test_native_duration_and_geometry_are_reported_independently(tmp_path):
         h.attrs["_scalar_data"] = json.dumps(scalars)
     assert not outcome(lead, tmp_path)["eligible_for_vetting"]
     (folder / "test_tdv.png").write_bytes(b"\x89PNG\r\n\x1a\n")
+    assert outcome(lead, tmp_path)["status"] == "invalid native TDV PNG"
+    from PIL import Image
+
+    Image.new("RGB", (3, 2)).save(folder / "test_tdv.png")
     match = outcome(lead, tmp_path)
     assert match["eligible_for_vetting"] and match["geometry_flag"] is False
     assert match["duration_sigma"] == 5.0
